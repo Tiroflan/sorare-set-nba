@@ -1,6 +1,48 @@
 [
  {
   "date": "2026-11-30",
+  "type": "note",
+  "titre": "Note du lundi",
+  "texte": "Deux corrections appliquées : fourchette des joueurs avec props resserrée, totaux de match rapprochés de la moyenne de la ligue. TEAM_SHRINK gardé à 0,87, la pente remesurée vaut 0,875. Deux propositions attendent ton oui ou non.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-11-30.md"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "correction",
+  "titre": "Fourchette des props resserrée",
+  "texte": "Depuis le 24/11, 75 % des joueurs avec props tombaient dans ±1 écart-type (274 joueurs) pour 68 % attendus. SD_WIDEN_PROPS 1,1 passe à 0,97 ; hors échantillon, 76 % ramenés à 68 % sur 155 joueurs. Les joueurs sans props (66 %) ne changent pas.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/model.py"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "correction",
+  "titre": "Totaux de match rapprochés de la ligue",
+  "texte": "Nos totaux faisaient 1,2 pt d'erreur de plus que les cotes (81 matchs, z 3,06). SHRINK_GAMES 6 passe à 12 ; hors échantillon, l'erreur sur le total passe de 15,10 à 14,77 pts sur 38 matchs. Gain modeste, contrôle le 07/12.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/team_ratings.py"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "proposition",
+  "titre": "Suivre la queue basse des joueurs sans props",
+  "texte": "Rejoués, 17 % des joueurs sans props finissent sous le 10e centile depuis le 24/11 (246 joueurs), pour 10 % attendus. Proposition : un verdict suivi, avec l'action DISP_HIST bas 1,2 vers 1,4 (10,2 % en test).",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-11-30.md"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "proposition",
+  "titre": "Compter le biais à partir du 24/11",
+  "texte": "Le biais des joueurs avec props est passé de +1,06 pt (avant le 24/11, z 2,6) à +0,09 (depuis, z 0,1). Le verdict actuel (z 1,85) est porté par les vieilles nuits et pourrait conclure à tort. Proposition : le faire partir du 24/11.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-11-30.md"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "refute",
+  "titre": "Titulaires promus : pas d'écart",
+  "texte": "Les titulaires promus font leur projection : +0,1 pt sur 113 joueurs jusqu'au 23/11, -0,3 sur 44 depuis. Ils jouent 2 à 3 min de moins que prévu, mais leur rendement compense. Rien à changer.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-11-30",
   "type": "etabli",
   "titre": "Nos totaux de match font moins bien que les cotes",
   "texte": "Sur 83 matchs, notre total de points estimé la veille se trompe de 1,3 pt de plus que les cotes du coup d'envoi (z = 3,39, contre 2,26 hier). Action écrite à l'avance : la passe du lundi augmentera SHRINK_GAMES si le test hors échantillon confirme.",
