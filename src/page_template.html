@@ -396,22 +396,24 @@ function playerLine(p, action) {
 
 let teamNight = store.get("tnight", "all");
 let teamSort = store.get("tsort", "p");
+let planB = [];
 function renderTeams() {
   const next = D.targets[D.targets.indexOf(target) + 1];
   const nightsAll = [...new Set(P.map(p => p.night))].sort();
-  if (teamNight !== "all" && !nightsAll.includes(teamNight)) teamNight = "all";
-  const oneNight = t => t.ids.every(id => byId[id].night === teamNight);
+  // Une équipe appartient au soir où elle se fige (son premier match), même si des joueurs jouent le lendemain.
+  const lockNight = t => lockOf(t.ids.map(id => byId[id])).night;
+  if (!nightsAll.includes(teamNight)) teamNight = nightsAll.find(n => D.teams.some(t => lockNight(t) === n)) || nightsAll[0];
+  const oneNight = t => lockNight(t) === teamNight;
   const bySort = teamSort === "p90" ? (a, b) => (b.p90 || 0) - (a.p90 || 0) || b.p[target] - a.p[target]
     : (a, b) => b.p[target] - a.p[target];
-  const list = [...D.teams].filter(t => teamNight === "all" || oneNight(t)).sort(bySort).slice(0, 8);
+  const pool = [...D.teams].filter(oneNight).sort(bySort);
+  const list = pool.slice(0, 6);
   const sortChips = `<div class="paliers">${[["p", `Trier : chance pour ${target}`], ["p90", "Trier : plafond"]]
     .map(([k, l]) => `<button data-ts="${k}" class="${k === teamSort ? "on" : ""}">${l}</button>`).join("")}</div>`;
   // Équipes sans joueur commun à jouer en parallèle (une nuit choisie).
-  const sets = teamNight !== "all" && D.parallel && D.parallel[teamNight] ? D.parallel[teamNight][String(target)] || [] : [];
-  const rec = teamNight !== "all" && D.reco && D.reco[teamNight] ? D.reco[teamNight][String(target)] : null;
-  const parCard = teamNight === "all"
-    ? `<div class="card small muted">Pour jouer plusieurs équipes en parallèle (sans joueur commun), choisis une nuit ci-dessus.</div>`
-    : sets.length ? `<div class="card"><b>Plusieurs équipes en parallèle</b>
+  const sets = D.parallel && D.parallel[teamNight] ? D.parallel[teamNight][String(target)] || [] : [];
+  const rec = D.reco && D.reco[teamNight] ? D.reco[teamNight][String(target)] : null;
+  const parCard = sets.length ? `<div class="card"><b>Plusieurs vies le même soir : équipes sans joueur commun</b> <span class="small muted">(cherchées parmi les seuls joueurs de ce soir)</span>
       <div class="small muted">Chaque équipe ratée coûte une vie, mais il suffit qu'une passe pour monter d'un palier avec 4 vies neuves. Combien en jouer pour ${target}, selon tes vies :</div>
       ${rec ? [4, 3, 2, 1].map(l => { const r = rec[String(l)]; return `<div class="row small"><div class="grow">${l} vie${l > 1 ? "s" : ""}</div><div>${r.m
         ? `<b>${r.m} équipe${r.m > 1 ? "s" : ""}</b> · <span class="${pClass(r.p)}">${fmtP(r.p)}</span> de passer ce soir` : "attends un meilleur soir"}</div></div>`; }).join("") : ""}
@@ -422,7 +424,7 @@ function renderTeams() {
         <div class="small">${ps.map(p => `<span class="tap" data-detail="${p.id}">${esc(p.name)}</span> ${stars(p.stars)}${earlyMark(p)}`).join(" · ")}</div></div>`; }).join("")}
       <div class="src">Équipes choisies l'une après l'autre parmi les joueurs restants ; chances supposées indépendantes (aucun joueur commun). Nombre d'équipes calculé en simulant toute la fin du set (gain espéré : 100 € à 270, 1000 € à 290), avec 4 tentatives par palier et retour au palier 1 après 4 échecs.</div></div>`
     : "";
-  const nightChips = `<div class="paliers">${[["all", "Sur les 2 nuits"], ...nightsAll.map(n => [n, `Seulement la ${nightLabel(n)}`])]
+  const nightChips = `<div class="paliers">${nightsAll.map(n => [n, nightLabel(n)])
     .map(([k, l]) => `<button data-tn="${k}" class="${k === teamNight ? "on" : ""}">${l}</button>`).join("")}</div>`;
   // Quel soir jouer : la meilleure équipe de chaque soir de verrouillage.
   const best = {};
@@ -438,16 +440,42 @@ function renderTeams() {
       <div><b class="${pClass(best[n].p)}">${fmtP(best[n].p)}</b> · ${best[n].p >= min ? "à jouer" : "soir creux"}</div></div>`).join("")}
     <div class="src">4 tentatives par palier, et 4 échecs renvoient au palier 1. Mais on remonte à 240 en 4 à 5 soirs, et il en reste une cinquantaine jusqu'au 6 janvier : mieux vaut jouer chaque bon soir que garder une vie. Seuils calculés le 16/11 en simulant toute la fin du set.</div></div>` : "";
   const empty = list.length ? "" : `<div class="card muted small">Pas encore d'équipe calculée avec seulement des joueurs de cette nuit : elles apparaissent à la prochaine mise à jour.</div>`;
-  document.getElementById("teams").innerHTML = whenCard + nightChips + parCard + sortChips + empty +
+  document.getElementById("teams").innerHTML = whenCard + nightChips + sortChips + empty +
     (D.capUntil && Date.now() < Date.parse(D.capUntil) ? `<div class="card small"><b>Étoile bonus : équipes à ${D.extraCap}★</b> jusqu'au jeu. 4 déc. à 10h30. Une équipe validée avant reste valable même si elle joue après, tant que tu ne la modifies pas.</div>` : "") +
-    `<p class="small muted">Les 8 équipes sous ${capFor()}★ qui ont le plus de chances d'atteindre ${target} points. Sous chaque score : <span class="srcpill books">cotes</span> = projection tirée des bookmakers, <span class="srcpill hist">historique</span> = pas encore de cotes, projection sur ses 10 derniers matchs. Touche un joueur pour le détail ; glossaire dans Méthode.</p>` +
-    list.map((t, i) => {
+    `<p class="small muted">Sous chaque score : <span class="srcpill books">cotes</span> = projection tirée des bookmakers, <span class="srcpill hist">historique</span> = pas encore de cotes, projection sur ses 10 derniers matchs. Touche un joueur pour le détail ; glossaire dans Méthode.</p>` +
+    (list.length ? teamCard(list[0], 0, true) : "") + parCard +
+    (list.length > 1 ? `<details class="card"><summary><b>Variantes de l'équipe n°1</b> <span class="small muted">(${list.length - 1}, un ou deux joueurs changés : même tirage, pas une chance de plus)</span></summary>
+      ${list.slice(1).map((t, i) => teamCard(t, i + 1, false)).join("")}</details>` : "");
+  function teamCard(t, i, big) {
       const ps = t.ids.map(id => byId[id]).sort((a, b) => a.tip.localeCompare(b.tip));
       const lock = lockOf(ps);
       const st = ps.reduce((a, p) => a + p.stars, 0);
-      return `<div class="card">
+      // Plan B : pour chaque joueur vraiment incertain (sous 97 % : 97 % = simple risque de forfait tardif sans compo),
+      // la meilleure équipe calculée qui garde les 4 autres ; à défaut, le meilleur remplaçant simulé ici.
+      const plan = big ? ps.filter(p => p.pct < 0.97).map(x => {
+        const rest = t.ids.filter(id => id !== x.id);
+        let alt = pool.find(u => !u.ids.includes(x.id) && rest.every(id => u.ids.includes(id)));
+        if (!alt) {
+          const restP = rest.map(id => byId[id]), budget = capFor() - restP.reduce((a, p) => a + p.stars, 0);
+          const cands = P.filter(c => c.pct > 0 && !t.ids.includes(c.id) && c.stars <= budget)
+            .sort((a, b) => b.exp * b.pct - a.exp * a.pct).slice(0, 8);
+          for (const c of cands) {
+            const r = simulate([...restP, c], 1500);
+            if (!alt || r[target] > alt.p[target]) alt = { ids: [...rest, c.id], p: r, sim: true };
+          }
+        }
+        return { x, alt, inn: alt ? byId[alt.ids.find(id => !rest.includes(id))] : null };
+      }) : [];
+      planB = plan;
+      const late = big ? ps.filter(p => p.pct >= 0.97 && p.pct < 1) : [];
+      const planHtml = plan.length || late.length ? `<div style="border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><b class="small">Plan B si un joueur est forfait</b>
+        ${late.length ? `<div class="src">${late.map(p => esc(p.name.split(" ").slice(-1)[0])).join(", ")} : pas encore de compo du jour, 3 % de risque de forfait tardif. Revérifie avant de valider.</div>` : ""}
+        ${plan.map((b, k) => `<div class="row small" style="padding:4px 0"><div class="grow">${esc(b.x.name)} <span class="muted">(joue ${fmtP(b.x.pct)})</span> →
+          ${b.inn ? `<b class="tap" data-detail="${b.inn.id}">${esc(b.inn.name)}</b> <span class="stars">${stars(b.inn.stars)}</span> <span class="muted">· ${b.inn.when}</span>` : `<span class="muted">pas de variante calculée : onglet Ma compo, « Un seul changement »</span>`}</div>
+          ${b.alt ? `<div class="num"><b class="${pClass(b.alt.p[target])}">${fmtP(b.alt.p[target])}</b></div><button class="act" data-bload="${k}">Charger</button>` : ""}</div>`).join("")}</div>` : "";
+      return `<div class="${big ? "card" : "pl"}"${big ? "" : ` style="border-top:1px solid var(--line);padding:8px 0"`}>
         <div class="row">
-          <div class="grow"><span class="rank">#${i + 1}</span><span class="big ${pClass(t.p[target])}">${fmtP(t.p[target])}</span>
+          <div class="grow">${big ? `<b>Équipe n°1</b> ` : `<span class="rank">#${i + 1}</span>`}<span class="big ${pClass(t.p[target])}">${fmtP(t.p[target])}</span>
             <span class="muted small"> pour ${target}${next ? ` · ${fmtP(t.p[next])} pour ${next}` : ""}</span></div>
           <button class="act primary" data-load="${i}">Charger</button>
         </div>
@@ -455,10 +483,14 @@ function renderTeams() {
         <div class="chips"><span>Moyenne <b>${t.mu.toFixed(0)}</b></span>${t.p90 ? `<span title="${esc(tagInfo("plafond"))}">Plafond <b>${t.p90}</b></span>` : ""}
           <span><b>${stars(st)}</b></span><span>🔒 <b>${esc(lock.when)}</b></span><span>${ps.filter(p => p.usesProps).length}/5 aux cotes</span></div>
         <div class="plist" style="margin-top:6px">${ps.map(p => playerLine(p)).join("")}</div>
+        ${planHtml}
       </div>`;
-    }).join("");
+  }
   document.querySelectorAll("[data-ts]").forEach(b => b.onclick = () => {
     teamSort = b.dataset.ts; store.set("tsort", teamSort); renderTeams();
+  });
+  document.querySelectorAll("[data-bload]").forEach(b => b.onclick = () => {
+    mine = planB[+b.dataset.bload].alt.ids.slice(); store.set("mine", mine); show("mine");
   });
   document.querySelectorAll("[data-pload]").forEach(b => b.onclick = () => {
     mine = sets[+b.dataset.pload].ids.slice(); store.set("mine", mine); show("mine");
@@ -803,7 +835,7 @@ document.addEventListener("click", e => {
 // ---- Bilan : projections figées avant match contre vrais scores ----
 let bilanNight = "all";
 const nightLabel = n => { const d = new Date(n + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + 1);
-  return `nuit du ${n.slice(8, 10)} au ${String(d.getUTCDate()).padStart(2, "0")}/${n.slice(5, 7)}`; };
+  return `nuit du ${n.slice(8, 10)} au ${String(d.getUTCDate()).padStart(2, "0")}/${String(d.getUTCMonth() + 1).padStart(2, "0")}`; };
 const sgn = x => (x >= 0 ? "+" : "−") + n1(Math.abs(x));
 const mean = a => a.length ? a.reduce((s, x) => s + x, 0) / a.length : NaN;
 const STAT = [["pts", "Points", 1], ["tpm", "Paniers à 3", 1], ["reb", "Rebonds", 1.2], ["ast", "Passes", 1.5],
@@ -836,8 +868,8 @@ function renderBilan() {
     return `<tr><td>${l}</td><td class="r">${n1(pr)}</td><td class="r">${n1(re)}</td><td class="r">${n1(ab)}</td>
       <td class="r">${n1(ab * Math.abs(w))}</td></tr>`; }).join("");
 
-  // Équipes : les 8 meilleures pour le palier choisi, chaque nuit.
-  const teams = sel.flatMap(b => [...b.teams].sort((a, c) => c.p[target] - a.p[target]).slice(0, 8)
+  // Équipes : la n°1 pour le palier choisi, chaque nuit (les suivantes en sont des variantes : un seul tirage).
+  const teams = sel.flatMap(b => [...b.teams].sort((a, c) => c.p[target] - a.p[target]).slice(0, 1)
     .map(t => ({ ...t, night: b.night })));
   const fin = teams.filter(t => t.score !== null);
   const teamHtml = teams.map(t => {
@@ -884,8 +916,8 @@ function renderBilan() {
         Fourchette proche de 68 % : les probabilités d'équipe partent d'une dispersion juste.
         ${pl.length < 200 ? "Moins de 200 joueurs : à lire comme une tendance, pas une preuve." : ""}</div></div>
     <div class="card"><b>Équipes proposées par la page</b>
-      <div class="small muted">Les 8 meilleures pour ${target} pts (palier ${palierOf(target)}), avec leur score réel.
-        ${fin.length ? `${fin.filter(t => t.score >= target).length} sur ${fin.length} finies ont passé, ${n1(fin.reduce((s, t) => s + t.p[target], 0))} attendues d'après les probas.` : ""}</div>
+      <div class="small muted">L'équipe n°1 de chaque nuit pour ${target} pts (palier ${palierOf(target)}), avec son score réel. Les suivantes n'en changeaient qu'un ou deux joueurs : on ne les compte pas.
+        ${fin.length ? `Palier passé : ${fin.filter(t => t.score >= target).length} sur ${fin.length} (${n1(fin.reduce((s, t) => s + t.p[target], 0))} attendu d'après les probas) ; écart moyen au projeté ${sgn(mean(fin.filter(t => t.mu).map(t => t.score - t.mu)))} pts.` : ""}</div>
       <div class="plist">${teamHtml || `<div class="muted small">Pas d'équipe enregistrée.</div>`}</div></div>
     ${(() => {
       const gl = sel.flatMap(b => b.games || []), est = gl.filter(x => x.est && x.odds), od = gl.filter(x => x.odds);

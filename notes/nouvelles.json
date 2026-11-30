@@ -2,6 +2,13 @@
  {
   "date": "2026-11-30",
   "type": "note",
+  "titre": "Onglet Équipes recentré",
+  "texte": "Une seule équipe n°1 par soir (celle qui se fige ce soir-là, joueurs du lendemain compris), son plan B pour chaque joueur vraiment incertain, puis les équipes sans joueur commun pour jouer plusieurs vies. Les variantes sont repliées : elles ne changent qu'un ou deux joueurs, donc pas une chance de plus. Le bilan ne compte plus que l'équipe n°1 de chaque nuit.",
+  "lien": ""
+ },
+ {
+  "date": "2026-11-30",
+  "type": "note",
   "titre": "Note du lundi",
   "texte": "Deux corrections appliquées : fourchette des joueurs avec props resserrée, totaux de match rapprochés de la moyenne de la ligue. TEAM_SHRINK gardé à 0,87, la pente remesurée vaut 0,875. Deux propositions attendent ton oui ou non.",
   "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-11-30.md"

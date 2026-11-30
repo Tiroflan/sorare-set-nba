@@ -17,6 +17,7 @@ from espn import PARIS
 URL = "https://tiroflan.github.io/sorare-set-nba/"
 LOCAL = Path(__file__).resolve().parent.parent / "site" / "index.html"
 JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
+VISE = 270  # palier où en est Romain (240 passé la nuit du 29 au 30/11) : plan B et équipes en parallèle
 
 
 def load(local: bool) -> dict:
@@ -69,31 +70,61 @@ def bilan_block(rows, title):
     return out
 
 
+def top1(b, t="240"):
+    """Équipe n°1 d'une nuit pour un palier (les suivantes n'en changent qu'un ou deux joueurs)."""
+    return max(b["teams"], key=lambda x: x["p"][t]) if b["teams"] else None
+
+
 def teams_block(B):
-    """Les équipes proposées font-elles ce qu'on leur prédit ? En choisissant les plus hautes
+    """L'équipe n°1 de chaque nuit fait-elle ce qu'on lui prédit ? En choisissant les plus hautes
     projections, l'outil attrape aussi les joueurs surestimés par hasard : on le surveille."""
     out, nights, sel, oth = [], [], [], []
     for b in sorted(B, key=lambda b: b["night"]):
-        done = [t for t in b["teams"] if t["score"] is not None and t.get("mu")]
-        if not done:
+        t = top1(b)
+        if not t or t["score"] is None or not t.get("mu"):
             continue
-        mu, sc = mean([t["mu"] for t in done]), mean([t["score"] for t in done])
-        hit, exp = sum(t["score"] >= 240 for t in done), sum(t["p"]["240"] for t in done)
-        nights.append((mu, sc, hit, exp))
-        out.append(f"- {night_label(b['night'])} : projetées {mu:.0f} pts en moyenne, réel {sc:.0f} ({sc - mu:+.0f}) ; "
-                   f"{hit} sur {len(done)} au-dessus de 240 pour {exp:.1f} attendues")
-        names = {n for t in b["teams"] for n in t["names"]}
+        nights.append((t["mu"], t["score"], t["score"] >= 240, t["p"]["240"]))
+        out.append(f"- {night_label(b['night'])} : projetée {t['mu']:.0f}, réel {t['score']:.0f} ({t['score'] - t['mu']:+.0f}), "
+                   f"{'passe' if t['score'] >= 240 else 'rate'} 240 (prévu {pct(t['p']['240'])})")
+        names = {n for x in b["teams"] for n in x["names"]}
         for r in b["rows"]:
             if r["pl"]:
                 (sel if r["n"] in names else oth).append(r["a"] - r["e"])
     if not nights:
         return []
-    head = [f"\n**Équipes proposées, projeté contre réel** ({len(nights)} nuits)"]
-    tail = [f"- cumul : {mean([n[1] - n[0] for n in nights]):+.0f} pts par équipe et par nuit ; "
-            f"{sum(n[2] for n in nights)} au-dessus de 240 pour {sum(n[3] for n in nights):.1f} attendues",
-            f"- joueurs retenus dans les équipes : {mean(sel):+.1f} pts contre leur projection ({len(sel)} joueurs), "
+    head = [f"\n**Équipe n°1 de chaque nuit, projeté contre réel** ({len(nights)} nuits)"]
+    tail = [f"- cumul : {mean([n[1] - n[0] for n in nights]):+.0f} pts par nuit ; 240 passé {sum(n[2] for n in nights)} nuits "
+            f"sur {len(nights)}, {sum(n[3] for n in nights):.1f} attendues",
+            f"- joueurs retenus dans les équipes proposées : {mean(sel):+.1f} pts contre leur projection ({len(sel)} joueurs), "
             f"les autres {mean(oth):+.1f} ({len(oth)}). Un écart qui se creuse = les équipes sont trop optimistes"]
     return head + out + tail
+
+
+def team_line(x, P, t):
+    ps = [P[i] for i in x["ids"]]
+    lock = min(ps, key=lambda p: p["tip"])
+    return (f"{pct(x['p'][str(t)])} : " + ", ".join(f"{p['name']} {p['stars']:g}★" for p in ps)
+            + f" · {sum(p['stars'] for p in ps):g}★ · figée {when(lock['tip'])}")
+
+
+def plan_b(x, pool, P, t):
+    """Pour chaque joueur vraiment incertain (sous 97 % ; 97 % = simple risque de forfait tardif sans compo) :
+    la meilleure équipe calculée qui garde les 4 autres."""
+    late = [P[i]["name"].split()[-1] for i in x["ids"] if 0.97 <= P[i]["pct"] < 1]
+    out = [f"  - {', '.join(late)} : pas encore de compo du jour, 3 % de risque de forfait tardif"] if late else []
+    for i in x["ids"]:
+        if P[i]["pct"] >= 0.97:
+            continue
+        rest = [j for j in x["ids"] if j != i]
+        alt = next((u for u in pool if i not in u["ids"] and all(j in u["ids"] for j in rest)), None)
+        if alt:
+            inn = P[next(j for j in alt["ids"] if j not in rest)]
+            out.append(f"  - si {P[i]['name']} (joue {pct(P[i]['pct'])}) est forfait : {inn['name']} {inn['stars']:g}★, "
+                       f"{pct(alt['p'][str(t)])}")
+        else:
+            out.append(f"  - si {P[i]['name']} (joue {pct(P[i]['pct'])}) est forfait : pas de variante calculée, "
+                       "voir Ma compo sur la page")
+    return out
 
 
 def main():
@@ -120,17 +151,12 @@ def main():
         print("- plus gros écarts : " + " ; ".join(
             f"{r['n']} {r['a']:.0f} pour {r['e']:.0f} prévus ({r['em']:.0f} → {r['m']} min)" for r in top if r["pl"]))
         for b in B[:2]:
-            done = [t for t in b["teams"] if t["score"] is not None]
-            if not done:
+            t = top1(b)
+            if not t or t["score"] is None:
                 continue
-            best = sorted(done, key=lambda t: -t["p"]["240"])[:5]
-            print(f"\nÉquipes figées la {night_label(b['night'])}, les 5 mieux classées pour 240 :")
-            for t in best:
-                print(f"- {t['score']:.1f} pts (prévu {pct(t['p']['240'])}) : "
-                      + ", ".join(f"{n.split()[-1]} {x:.0f}" for n, x in zip(t["names"], t["pts"])))
-            hit = sum(t["score"] >= 240 for t in done)
-            print(f"- {hit} sur {len(done)} ont passé 240, {sum(t['p']['240'] for t in done):.1f} attendues "
-                  "(équipes très liées entre elles : à lire comme un seul tirage)")
+            print(f"\nÉquipe n°1 figée la {night_label(b['night'])} : {t['score']:.1f} pts "
+                  f"({'passe' if t['score'] >= 240 else 'rate'} 240, prévu {pct(t['p']['240'])}) : "
+                  + ", ".join(f"{n.split()[-1]} {x:.0f}" for n, x in zip(t["names"], t["pts"])))
         print("\n".join(teams_block(B)))
         print()
 
@@ -151,25 +177,30 @@ def main():
         no = [f"{g['away']}@{g['home']}" for g in gs if not g.get("book") or g["book"].startswith("estimation")]
         if no:
             print(f"  sans cotes pour l'instant (estimés d'après les matchs joués) : {', '.join(no)}")
-    for t in (240, 270, 290):
-        teams = sorted(D["teams"], key=lambda x: -x["p"][str(t)])[:3]
-        print(f"\n**Meilleures équipes pour {t} pts**")
-        for x in teams:
-            ps = [P[i] for i in x["ids"]]
-            lock = min(ps, key=lambda p: p["tip"])
-            flags = [f"{p['name'].split()[-1]} joue {pct(p['pct'])}" for p in ps if p["pct"] < 1]
-            print(f"- {pct(x['p'][str(t)])} : " + ", ".join(f"{p['name']} {p['stars']:g}★" for p in ps)
-                  + f" · {sum(p['stars'] for p in ps):g}★ · figée {when(lock['tip'])}"
-                  + (f" · attention : {', '.join(flags)}" if flags else ""))
-        best = {}
-        for x in D["teams"]:
-            n = min((P[i] for i in x["ids"]), key=lambda p: p["tip"])["night"]
-            best[n] = max(best.get(n, 0), x["p"][str(t)])
-        mn = (D.get("playMin") or {}).get(str(t), 0)
-        if best:
-            print(f"- jouer ? (seuil {pct(mn) if mn else 'aucun'}) : " + " ; ".join(
-                f"{night_label(n)} {pct(v)} {'à jouer' if v >= mn else 'soir creux'}" for n, v in sorted(best.items())))
-
+    # Une équipe appartient au soir où elle se fige (son premier match), même avec des joueurs du lendemain.
+    lock_night = lambda x: min((P[i] for i in x["ids"]), key=lambda p: p["tip"])["night"]
+    for n in sorted(nights):
+        pool_n = [x for x in D["teams"] if lock_night(x) == n]
+        print(f"\n**{night_label(n)}**")
+        if not pool_n:
+            print("- pas encore d'équipe calculée sur cette seule nuit")
+            continue
+        for t in (240, 270, 290):
+            mn = (D.get("playMin") or {}).get(str(t), 0)
+            x = max(pool_n, key=lambda u: u["p"][str(t)])
+            print(f"- équipe n°1 pour {t} : {team_line(x, P, t)} · "
+                  f"{'à jouer' if x['p'][str(t)] >= mn else 'soir creux'} (seuil {pct(mn) if mn else 'aucun'})")
+        pool_n.sort(key=lambda u: -u["p"][str(VISE)])
+        print(f"- plan B de l'équipe n°1 pour {VISE} :")
+        print("\n".join(plan_b(pool_n[0], pool_n, P, VISE)) or "  - les 5 joueurs sont annoncés sûrs")
+        sets = ((D.get("parallel") or {}).get(n) or {}).get(str(VISE)) or []
+        rec = (((D.get("reco") or {}).get(n) or {}).get(str(VISE)) or {}).get("4")
+        if len(sets) > 1:
+            print(f"- équipes sans joueur commun pour {VISE} (plusieurs vies le même soir, joueurs de ce soir seulement) :"
+                  + (f" avec 4 vies, en jouer {rec['m']} ({pct(rec['p'])} de passer ce soir)" if rec and rec["m"]
+                     else " avec 4 vies, attendre un meilleur soir" if rec else ""))
+            for k, x in enumerate(sets, 1):
+                print(f"  {k}. {team_line(x, P, VISE)}")
 
 if __name__ == "__main__":
     main()
