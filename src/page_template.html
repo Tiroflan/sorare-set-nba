@@ -397,6 +397,7 @@ function playerLine(p, action) {
 let teamNight = store.get("tnight", "all");
 let teamSort = store.get("tsort", "p");
 let planB = [];
+let teamOnly = store.get("tonly", false);  // true : seulement des joueurs qui jouent le soir choisi
 function renderTeams() {
   const next = D.targets[D.targets.indexOf(target) + 1];
   const nightsAll = [...new Set(P.map(p => p.night))].sort();
@@ -404,9 +405,16 @@ function renderTeams() {
   const lockNight = t => lockOf(t.ids.map(id => byId[id])).night;
   if (!nightsAll.includes(teamNight)) teamNight = nightsAll.find(n => D.teams.some(t => lockNight(t) === n)) || nightsAll[0];
   const oneNight = t => lockNight(t) === teamNight;
+  // Équipe « de ce soir » : ses 5 joueurs jouent le soir choisi (cotes de tous connues avant le verrouillage).
+  const sameNight = t => t.ids.every(id => byId[id].night === teamNight);
+  const hasMixed = D.teams.some(t => oneNight(t) && !sameNight(t));
+  if (!hasMixed) teamOnly = false;
   const bySort = teamSort === "p90" ? (a, b) => (b.p90 || 0) - (a.p90 || 0) || b.p[target] - a.p[target]
     : (a, b) => b.p[target] - a.p[target];
-  const pool = [...D.teams].filter(oneNight).sort(bySort);
+  const pool = [...D.teams].filter(t => oneNight(t) && (!teamOnly || sameNight(t))).sort(bySort);
+  // Meilleure équipe de l'autre option, pour comparer les deux.
+  const other = hasMixed ? [...D.teams].filter(t => oneNight(t) && (teamOnly ? !sameNight(t) : sameNight(t)))
+    .sort((a, b) => b.p[target] - a.p[target])[0] : null;
   const list = pool.slice(0, 6);
   const sortChips = `<div class="paliers">${[["p", `Trier : chance pour ${target}`], ["p90", "Trier : plafond"]]
     .map(([k, l]) => `<button data-ts="${k}" class="${k === teamSort ? "on" : ""}">${l}</button>`).join("")}</div>`;
@@ -425,19 +433,24 @@ function renderTeams() {
       <div class="src">Équipes choisies l'une après l'autre parmi les joueurs restants ; chances supposées indépendantes (aucun joueur commun). Nombre d'équipes calculé en simulant toute la fin du set (gain espéré : 100 € à 270, 1000 € à 290), avec 4 tentatives par palier et retour au palier 1 après 4 échecs.</div></div>`
     : "";
   const nightChips = `<div class="paliers">${nightsAll.map(n => [n, nightLabel(n)])
-    .map(([k, l]) => `<button data-tn="${k}" class="${k === teamNight ? "on" : ""}">${l}</button>`).join("")}</div>`;
+    .map(([k, l]) => `<button data-tn="${k}" class="${k === teamNight ? "on" : ""}">${l}</button>`).join("")}</div>` +
+    (hasMixed ? `<div class="paliers">${[[false, "Avec le lendemain"], [true, "Ce soir seulement"]]
+      .map(([k, l]) => `<button data-to="${k}" class="${k === teamOnly ? "on" : ""}">${l}</button>`).join("")}</div>` : "");
   // Quel soir jouer : la meilleure équipe de chaque soir de verrouillage.
-  const best = {};
+  const best = {}, bestSame = {};
   for (const t of D.teams) {
     const lk = lockOf(t.ids.map(id => byId[id]));
     if (!best[lk.night] || t.p[target] > best[lk.night].p) best[lk.night] = { p: t.p[target], when: lk.when };
+    if (t.ids.every(id => byId[id].night === lk.night) && (!bestSame[lk.night] || t.p[target] > bestSame[lk.night]))
+      bestSame[lk.night] = t.p[target];
   }
   const nights = Object.keys(best).sort(), min = (D.playMin || {})[target] || 0;
   const whenCard = nights.length ? `<div class="card"><b>Faut-il jouer ce soir ?</b>
     <div class="small muted">${min ? `Pour ${target}, joue dès que la meilleure équipe atteint <b>${fmtP(min)}</b>. En dessous, c'est un soir creux : attends le suivant.`
       : `Pour ${target}, joue tous les soirs : la chance est assez haute pour ne pas attendre.`}</div>
     ${nights.map(n => `<div class="row small"><div class="grow">${nightLabel(n)}</div>
-      <div><b class="${pClass(best[n].p)}">${fmtP(best[n].p)}</b> · ${best[n].p >= min ? "à jouer" : "soir creux"}</div></div>`).join("")}
+      <div><b class="${pClass(best[n].p)}">${fmtP(best[n].p)}</b> · ${best[n].p >= min ? "à jouer" : "soir creux"}</div></div>
+      ${bestSame[n] !== undefined && bestSame[n] < best[n].p - 0.0005 ? `<div class="row small muted"><div class="grow">&nbsp;&nbsp;joueurs de ce soir seulement</div><div>${fmtP(bestSame[n])}</div></div>` : ""}`).join("")}
     <div class="src">4 tentatives par palier, et 4 échecs renvoient au palier 1. Mais on remonte à 240 en 4 à 5 soirs, et il en reste une cinquantaine jusqu'au 6 janvier : mieux vaut jouer chaque bon soir que garder une vie. Seuils calculés le 16/11 en simulant toute la fin du set.</div></div>` : "";
   const empty = list.length ? "" : `<div class="card muted small">Pas encore d'équipe calculée avec seulement des joueurs de cette nuit : elles apparaissent à la prochaine mise à jour.</div>`;
   document.getElementById("teams").innerHTML = whenCard + nightChips + sortChips + empty +
@@ -483,6 +496,9 @@ function renderTeams() {
         <div class="chips"><span>Moyenne <b>${t.mu.toFixed(0)}</b></span>${t.p90 ? `<span title="${esc(tagInfo("plafond"))}">Plafond <b>${t.p90}</b></span>` : ""}
           <span><b>${stars(st)}</b></span><span>🔒 <b>${esc(lock.when)}</b></span><span>${ps.filter(p => p.usesProps).length}/5 aux cotes</span></div>
         <div class="plist" style="margin-top:6px">${ps.map(p => playerLine(p)).join("")}</div>
+        ${big && other ? `<div class="src" style="margin-top:8px">${teamOnly ? "Avec des joueurs du lendemain" : "Avec seulement des joueurs de ce soir"}, la meilleure équipe fait
+          <b class="${pClass(other.p[target])}">${fmtP(other.p[target])}</b> (${other.ids.map(id => esc(byId[id].name.split(" ").slice(-1)[0])).join(", ")}, ${other.ids.filter(id => byId[id].usesProps).length}/5 aux cotes).
+          <button class="act" data-to="${!teamOnly}">Voir</button></div>` : ""}
         ${planHtml}
       </div>`;
   }
@@ -494,6 +510,9 @@ function renderTeams() {
   });
   document.querySelectorAll("[data-pload]").forEach(b => b.onclick = () => {
     mine = sets[+b.dataset.pload].ids.slice(); store.set("mine", mine); show("mine");
+  });
+  document.querySelectorAll("[data-to]").forEach(b => b.onclick = () => {
+    teamOnly = b.dataset.to === "true"; store.set("tonly", teamOnly); renderTeams();
   });
   document.querySelectorAll("[data-tn]").forEach(b => b.onclick = () => {
     teamNight = b.dataset.tn; store.set("tnight", teamNight); renderTeams();

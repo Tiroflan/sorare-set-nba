@@ -191,6 +191,9 @@ def main():
             print(f"- équipe n°1 pour {t} : {team_line(x, P, t)} · "
                   f"{'à jouer' if x['p'][str(t)] >= mn else 'soir creux'} (seuil {pct(mn) if mn else 'aucun'})")
         pool_n.sort(key=lambda u: -u["p"][str(VISE)])
+        same = [u for u in pool_n if all(P[i]["night"] == n for i in u["ids"])]
+        if same and same[0] is not pool_n[0]:
+            print(f"- joueurs de ce soir seulement (cotes de tous connues), pour {VISE} : {team_line(same[0], P, VISE)}")
         print(f"- plan B de l'équipe n°1 pour {VISE} :")
         print("\n".join(plan_b(pool_n[0], pool_n, P, VISE)) or "  - les 5 joueurs sont annoncés sûrs")
         sets = ((D.get("parallel") or {}).get(n) or {}).get(str(VISE)) or []
