@@ -1,5 +1,26 @@
 [
  {
+  "date": "2026-11-30",
+  "type": "etabli",
+  "titre": "Nos totaux de match font moins bien que les cotes",
+  "texte": "Sur 83 matchs, notre total de points estimé la veille se trompe de 1,3 pt de plus que les cotes du coup d'envoi (z = 3,39, contre 2,26 hier). Action écrite à l'avance : la passe du lundi augmentera SHRINK_GAMES si le test hors échantillon confirme.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "echeance",
+  "titre": "Trois pistes du 24/11 relues",
+  "texte": "Petit total : le sens s'inverse (+0,11 écart-type contre -0,08, 270 joueurs, z = +2,45) ; la passe du lundi retire ADJ_LOW_TOTAL si le z passe 2,5. Outsider (z = -0,64) et élan des props (+3,7 pts encore au-dessus, 15 joueurs, z = 1,06) : trop tôt, gardés, revus le 07/12.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "echeance",
+  "titre": "Équipes surestimées : le trou se resserre",
+  "texte": "Sur 15 soirs, -22 pts par soir (joueurs -6, glissement -16) ; depuis le 18/11, les joueurs choisis ne font plus que -1,8 pt sous leur projection (z = -1,6, pas significatif). Depuis LATE_NEWS_OUT (23/11), glissement de -3 en moyenne sur 4 soirs : gardé. TEAM_SHRINK : décision à la passe du lundi, avec test hors échantillon.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
   "date": "2026-11-26",
   "type": "etabli",
   "titre": "Fourchette trop large : c'est établi",
