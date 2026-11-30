@@ -29,6 +29,8 @@ SOLID, TREND = 2.5, 1.5
 RECAL_DATE = "2026-11-16"  # premier soir projeté avec la simulation élargie
 SD_RECAL = "2026-11-30"  # premier soir avec SD_WIDEN_PROPS 0,97 (passe du lundi 30/11) : la fourchette repart de là
 MATCH_RECAL = "2026-11-30"  # premier soir avec SHRINK_GAMES 12 (passe du lundi 30/11) : verdicts de match repartent de là
+BIAS_FROM = "2026-11-24"  # biais moyen compté depuis les réglages du 24/11 (oui de Romain le 30/11)
+LOWTAIL_FROM = "2026-11-30"  # verdict queue basse ajouté le 30/11 : jugé seulement sur les nuits suivantes
 BENCH_RECAL = "2026-11-24"  # premier soir avec la règle des fins de banc du 24/11 (mi-chemin)
 
 
@@ -167,13 +169,40 @@ def compute():
             "relancer python src/calib_check.py sur les soirs depuis le recalage et réajuster DISP_PROPS, DISP_HIST, SD_WIDEN"))
 
     # 3. Biais global : les projections sont-elles trop basses ou trop hautes ?
-    d = [r["actual"] - p["exp"] for _, r, p in played if "exp" in p]
+    # Compté depuis le 24/11 (oui de Romain le 30/11) : avec props, +1,06 pt avant (760 joueurs, z 2,6),
+    # +0,09 depuis (274, z 0,1). Les vieilles nuits pouvaient faire conclure à un biais disparu.
+    d = [r["actual"] - p["exp"] for n, r, p in played if "exp" in p and n >= BIAS_FROM]
     if len(d) > 2:
         z = st.mean(d) / (st.stdev(d) / math.sqrt(len(d)))
         out.append(_item(
             "biais", "Nos projections sont-elles trop basses ou trop hautes en moyenne ?",
-            f"{st.mean(d):+.1f} pt par joueur sur {len(d)} joueurs", z, len(d), per_night,
+            f"{st.mean(d):+.1f} pt par joueur sur {len(d)} joueurs depuis le {BIAS_FROM[8:]}/{BIAS_FROM[5:7]}", z, len(d),
+            len(d) / max(1, len({n for n, _, _ in played if n >= BIAS_FROM})),
             "corriger le niveau moyen des projections (par source : props ou historique)"))
+
+    # 3 bis. Queue basse des joueurs sans props (proposé par la passe du lundi 30/11, oui de Romain le 30/11).
+    # Rejoué avec calib_check : 17,1 % sous le 10e centile depuis le 24/11 (246 joueurs), 12,6 % avant (508),
+    # pour 10 % attendus. Trouvé en fouillant le passé : jugé seulement sur les nuits à partir du 30/11.
+    try:
+        import calib_check
+        cs = [c for c in calib_check.cases() if not c["props"] and c["night"] >= LOWTAIL_FROM]
+        rk = calib_check.ranks(cs) if cs else []
+    except Exception:  # historique absent : la question attend
+        rk = []
+    act_low = ("élargir la fourchette basse des joueurs sans props : DISP_HIST bas de 1,2 à 1,4 "
+               "(calib_check du 30/11 : ramène à 8,3 % depuis le 24/11 et 10,2 % avant)")
+    if len(rk) < 10:
+        out.append(_item("queue_basse", "Les joueurs sans props tombent-ils trop souvent sous leur plancher (10e centile) ?",
+                         f"piste du 30/11 (17 % sous le 10e centile depuis le 24/11, 246 joueurs), jugée sur les nuits "
+                         f"à partir du {LOWTAIL_FROM[8:]}/{LOWTAIL_FROM[5:7]} : pas encore assez de joueurs ({len(rk)})",
+                         None, 0, 1, act_low))
+    else:
+        frac = sum(x < 0.1 for x in rk) / len(rk)
+        z = (frac - 0.10) / math.sqrt(0.10 * 0.90 / len(rk))
+        nn = len({c["night"] for c in cs})
+        out.append(_item("queue_basse", "Les joueurs sans props tombent-ils trop souvent sous leur plancher (10e centile) ?",
+                         f"{frac:.0%} sous le 10e centile sur {len(rk)} joueurs depuis le {LOWTAIL_FROM[8:]}/{LOWTAIL_FROM[5:7]} "
+                         f"(10 % attendus)", z, len(rk), len(rk) / max(1, nn), act_low))
 
     # 4. Props contre historique (mêmes joueurs).
     pr = [abs(r["actual"] - p["hist"]) - abs(r["actual"] - p["exp"]) for _, r, p in played

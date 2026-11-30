@@ -2,6 +2,13 @@
  {
   "date": "2026-11-30",
   "type": "note",
+  "titre": "Deux propositions du lundi acceptées",
+  "texte": "Le verdict biais ne compte plus que les nuits depuis le 24/11 : -0,1 pt par joueur sur 638 joueurs, plus rien à corriger. Nouveau verdict suivi : les joueurs sans props tombent-ils trop souvent sous leur 10e centile (17 % sur le passé, 10 % attendus) ? Jugé seulement sur les nuits à partir du 30/11 ; s'il se confirme, la fourchette basse de ces joueurs sera élargie un lundi.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "note",
   "titre": "Onglet Équipes recentré",
   "texte": "Une seule équipe n°1 par soir (celle qui se fige ce soir-là, joueurs du lendemain compris), son plan B pour chaque joueur vraiment incertain, puis les équipes sans joueur commun pour jouer plusieurs vies. Les variantes sont repliées : elles ne changent qu'un ou deux joueurs, donc pas une chance de plus. Le bilan ne compte plus que l'équipe n°1 de chaque nuit.",
   "lien": ""
