@@ -33,7 +33,11 @@ BENCH_PCT_B = 0.86
 DISP_PROPS = (1.15, 1.0)
 DISP_HIST = (1.6, 1.2)
 # Même chose pour l'écart-type affiché (±) : 68 % des joueurs dans ±1 écart-type.
-SD_WIDEN_PROPS = 1.1
+# Le 30/11 (verdict fourchette conclu, z = 2,65) : depuis VOL_SHRINK (24/11), les joueurs avec props tombaient
+# à 75 % dans ±1 écart-type (274 joueurs), ceux sans props à 66 % (198). Test hors échantillon : facteur 0,88
+# appris sur les 24 et 25/11, vérifié sur les 27 et 28/11 (155 joueurs avec props : 76 % -> 68 %) ; sans props,
+# le même test dégradait (62 % -> 55 %), donc inchangé. 1,1 x 0,88 = 0,97.
+SD_WIDEN_PROPS = 0.97
 SD_WIDEN_HIST = 1.4
 # Équipes surestimées (établi le 18/11, 5 soirs sur 5 sous la projection) :
 # 1. avant de choisir et simuler les équipes, chaque projection est rapprochée de la moyenne de son niveau

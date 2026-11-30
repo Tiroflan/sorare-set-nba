@@ -19,7 +19,11 @@ import espn
 DATA = Path(__file__).resolve().parent.parent / "data"
 CACHE = DATA / "espn_scores.json"
 SEASON_START = date(2026, 10, 20)  # premier soir où chercher des matchs
-SHRINK_GAMES = 6  # poids de la moyenne ligue, en matchs, dans l'attaque et la défense d'une équipe
+# Poids de la moyenne ligue, en matchs, dans l'attaque et la défense d'une équipe. 6 -> 12 le 30/11 (verdict
+# matchs_total conclu, z 3,06 : nos totaux +1,2 pt d'erreur de plus que les cotes sur 81 matchs). Test hors
+# échantillon : appris sur les matchs d'avant le 24/11 (optimum 10 à 15 ; erreur 15,33 -> 15,16), vérifié sur les
+# 38 matchs depuis (15,10 -> 14,77 pts d'erreur moyenne sur le total).
+SHRINK_GAMES = 12
 
 
 def results(until: date) -> list[dict]:

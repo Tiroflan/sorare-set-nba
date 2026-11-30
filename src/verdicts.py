@@ -27,6 +27,8 @@ ROOT = Path(__file__).resolve().parent.parent
 J = ROOT / "journal"
 SOLID, TREND = 2.5, 1.5
 RECAL_DATE = "2026-11-16"  # premier soir projeté avec la simulation élargie
+SD_RECAL = "2026-11-30"  # premier soir avec SD_WIDEN_PROPS 0,97 (passe du lundi 30/11) : la fourchette repart de là
+MATCH_RECAL = "2026-11-30"  # premier soir avec SHRINK_GAMES 12 (passe du lundi 30/11) : verdicts de match repartent de là
 BENCH_RECAL = "2026-11-24"  # premier soir avec la règle des fins de banc du 24/11 (mi-chemin)
 
 
@@ -148,15 +150,20 @@ def compute():
         "TEAM_SHRINK ; si ce sont les forfaits après le choix, revoir LATE_NEWS_OUT"))
 
     # 2. Fourchette depuis l'élargissement : 68 % des joueurs dans ±1 écart-type.
-    rec = [(r, p) for n, r, p in played if n >= RECAL_DATE and p.get("sd", 0) > 0]
+    rec = [(r, p) for n, r, p in played if n >= SD_RECAL and p.get("sd", 0) > 0]
+    if not rec:
+        out.append(_item("fourchette", "La fourchette ±1 écart-type est-elle bien réglée (68 %) ?",
+                         "fourchette des joueurs avec props resserrée le 30/11 (75 % dedans depuis le 24/11) : "
+                         "pas encore de soir joué avec le nouveau réglage", None, 0, 1,
+                         "relancer python src/calib_check.py et réajuster SD_WIDEN_PROPS, SD_WIDEN_HIST"))
     if rec:
         k = sum(abs(r["actual"] - p["exp"]) <= p["sd"] for r, p in rec)
         frac = k / len(rec)
         z = (frac - 0.68) / math.sqrt(0.68 * 0.32 / len(rec))
         out.append(_item(
             "fourchette", "La fourchette ±1 écart-type est-elle bien réglée (68 %) ?",
-            f"{frac:.0%} dans la fourchette sur {len(rec)} joueurs depuis le {RECAL_DATE[8:]}/{RECAL_DATE[5:7]}",
-            z, len(rec), len(rec) / max(1, len({n for n, _, _ in played if n >= RECAL_DATE})),
+            f"{frac:.0%} dans la fourchette sur {len(rec)} joueurs depuis le {SD_RECAL[8:]}/{SD_RECAL[5:7]}",
+            z, len(rec), len(rec) / max(1, len({n for n, _, _ in played if n >= SD_RECAL})),
             "relancer python src/calib_check.py sur les soirs depuis le recalage et réajuster DISP_PROPS, DISP_HIST, SD_WIDEN"))
 
     # 3. Biais global : les projections sont-elles trop basses ou trop hautes ?
@@ -290,8 +297,13 @@ def compute():
                              z, len(g), len(g) / n_nights, act))
 
     # 9. Nos estimations de match (sans cotes) contre les vraies cotes, sur l'écart final.
-    gl = [x for b, _ in nights for x in (b.get("matchs") or {}).get("lignes", [])
+    gl = [x for b, _ in nights if b["night"] >= MATCH_RECAL for x in (b.get("matchs") or {}).get("lignes", [])
           if x.get("est") and x.get("odds") and x.get("real_spread") is not None]
+    if len(gl) <= 2:
+        out.append(_item("matchs_total", "Notre total de points d'un match vaut-il celui des bookmakers ?",
+                         "estimations de match rapprochées de la moyenne de la ligue le 30/11 (SHRINK_GAMES 6 -> 12 ; "
+                         "avant : +1,2 pt d'erreur de plus que les cotes, 81 matchs, z 3,06) : pas encore assez de matchs",
+                         None, 0, 1, "rapprocher encore nos totaux de la moyenne de la ligue (SHRINK_GAMES)"))
     if len(gl) > 2:
         per = len(gl) / max(1, len({b['night'] for b, _ in nights if (b.get('matchs') or {}).get('lignes')}))
         win = lambda sp, real: (sp < 0) == (real < 0)
@@ -469,27 +481,20 @@ def _fresh_absences(nights):
 # résultat dans CONNAISSANCES.md, puis retire l'échéance d'ici ou la redate. Une correction du modèle qui
 # en découle attend la passe du lundi (sauf bug).
 ECHEANCES = [
-    {"date": "2026-11-30", "verdict": None, "sujet": "Équipes surestimées : correction",
-     "contexte": "diagnostic relu le 30/11 au matin (15 soirs) : trou -22,3 pts par soir = joueurs -6,1 + glissement "
-                 "-16,2 ; depuis le 18/11 joueurs -1,7, choisis -1,8 pt contre leur projection (185 cas, z -1,6) ; "
-                 "glissement depuis le 23/11 : -3 en moyenne sur 4 soirs, LATE_NEWS_OUT 3 % gardé (CONNAISSANCES.md)",
-     "analyse": "passe du lundi : remesurer la pente de TEAM_SHRINK (0,87) sur les soirs depuis le 18/11 et ne la "
-                "renforcer que si le test hors échantillon confirme (le biais n'est plus significatif, z -1,6) ; "
-                "sinon garder 0,87 et retirer l'échéance. Ne pas toucher LATE_NEWS_OUT"},
-    {"date": "2026-11-30", "verdict": "petit_total", "sujet": "Petit total inversé (ADJ_LOW_TOTAL)",
-     "contexte": "relu le 30/11 au matin : depuis le 24/11, +0,11 écart-type contre -0,08 (270 joueurs), z +2,45",
-     "analyse": "passe du lundi : si le verdict petit_total atteint z ≥ 2,5 dans ce sens, retirer ADJ_LOW_TOTAL "
-                "(remettre 1,0) comme écrit dans le verdict ; sinon redater au 07/12"},
+    {"date": "2026-12-07", "verdict": "petit_total", "sujet": "Petit total inversé (ADJ_LOW_TOTAL)",
+     "contexte": "relu le 30/11 : depuis le 24/11, +0,11 écart-type contre -0,08 (270 joueurs), z +2,45, juste sous le seuil",
+     "analyse": "si le verdict petit_total atteint z ≥ 2,5 dans ce sens, retirer ADJ_LOW_TOTAL (remettre 1,0) à la "
+                "passe du lundi, comme écrit dans le verdict ; sinon redater au lundi suivant"},
     {"date": "2026-12-07", "verdict": None, "sujet": "Outsider et élan des props appliqués à moitié le 24/11",
      "contexte": "relu le 30/11 : outsider z -0,64 (110 joueurs) ; élan props +3,7 pts au-dessus de la projection "
                  "relevée depuis le 24/11 (15 joueurs, z 1,06) : trop tôt, ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés",
      "analyse": "relire les verdicts outsider et props_hausse sur les nuits depuis le 24/11 : garder, pousser à "
                 "l'effet plein ou retirer ; redater au lundi suivant si trop tôt"},
-    {"date": "2026-11-30", "verdict": "matchs_total", "sujet": "Totaux de match moins bons que les cotes",
-     "contexte": "verdict matchs_total à « on peut conclure » le 30/11 : +1,3 pt d'erreur en plus que les cotes, "
-                 "83 matchs, z 3,39",
-     "analyse": "passe du lundi : augmenter SHRINK_GAMES dans team_ratings.py (rapprocher nos totaux de la moyenne "
-                "de la ligue), appliquer si le test hors échantillon confirme"},
+    {"date": "2026-12-07", "verdict": None, "sujet": "Fourchette et totaux de match après les corrections du 30/11",
+     "contexte": "SD_WIDEN_PROPS 1,1 -> 0,97 (joueurs avec props à 75 % dans ±1 écart-type depuis le 24/11) ; "
+                 "SHRINK_GAMES 6 -> 12 (totaux +1,2 pt d'erreur de plus que les cotes)",
+     "analyse": "relire les verdicts fourchette et matchs_total sur les nuits depuis le 30/11 : si la fourchette des "
+                "joueurs avec props retombe sous 62 % ou si les totaux se dégradent, revenir en arrière"},
     {"date": "2026-12-05", "verdict": "explosif", "sujet": "Irrégularité rapprochée de la moyenne (VOL_SHRINK)",
      "contexte": "le tag explosif en dépend",
      "analyse": "si le verdict explosif ne fait toujours pas mieux que le hasard, retirer le tag"},
