@@ -270,7 +270,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.1,
    "pct": 0.904,
@@ -319,15 +319,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 2.11,
-   "sd": 2.32,
-   "raw": 2.11,
-   "hist": 2.03,
+   "exp": 2.06,
+   "sd": 2.28,
+   "raw": 2.06,
+   "hist": 2.02,
    "usesProps": false,
    "estMin": 10.2,
    "sdMin": 8.3,
@@ -335,10 +335,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
     "banc, joue 56% des matchs",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.26,
@@ -353,13 +354,13 @@
     "tov": 0.72
    },
    "histComps": {
-    "pts": 0.7,
+    "pts": 0.69,
     "tpm": 0.23,
-    "reb": 1.16,
+    "reb": 1.15,
     "ast": 0.35,
     "stl": 0.23,
     "blk": 0.0,
-    "tov": 0.7
+    "tov": 0.69
    }
   },
   "alijah-martin-20011226": {
@@ -744,15 +745,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 35.0,
-   "sd": 13.84,
-   "raw": 35.0,
-   "hist": 31.69,
+   "exp": 33.71,
+   "sd": 13.4,
+   "raw": 33.71,
+   "hist": 31.53,
    "usesProps": true,
    "estMin": 34.2,
    "sdMin": 3.7,
@@ -760,38 +761,39 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
-   "blow": 0.984,
+   "pace": 1.01,
+   "blow": 0.982,
    "reasons": [
-    "props +10% vs historique"
+    "props +9% vs historique",
+    "petit total -2%"
    ],
    "upside": 0.158,
    "sorare": 32.81,
    "comps": {
-    "pts": 20.12,
+    "pts": 19.94,
     "tpm": 2.25,
-    "reb": 4.65,
-    "ast": 5.25,
+    "reb": 4.45,
+    "ast": 5.2,
     "stl": 1.55,
     "blk": 0.21,
     "tov": 2.99
    },
    "histComps": {
-    "pts": 20.22,
-    "tpm": 3.08,
-    "reb": 3.6,
-    "ast": 3.29,
+    "pts": 20.12,
+    "tpm": 3.06,
+    "reb": 3.58,
+    "ast": 3.27,
     "stl": 1.54,
     "blk": 0.21,
-    "tov": 2.98
+    "tov": 2.96
    },
    "lines": {
     "pts": [
      [
       19.5,
-      0.542,
-      "-138",
-      "104"
+      0.53,
+      "-131",
+      "-101"
      ]
     ],
     "tpm": [
@@ -799,23 +801,23 @@
       2.5,
       0.391,
       "139",
-      "-187"
+      "-186"
      ]
     ],
     "reb": [
      [
       4.5,
-      0.492,
-      "-111",
-      "-119"
+      0.461,
+      "103",
+      "-136"
      ]
     ],
     "ast": [
      [
       5.5,
-      0.431,
-      "117",
-      "-156"
+      0.416,
+      "125",
+      "-166"
      ]
     ]
    }
@@ -826,7 +828,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -1100,15 +1102,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 28.14,
-   "sd": 13.02,
-   "raw": 26.8,
-   "hist": 31.43,
+   "exp": 27.06,
+   "sd": 12.55,
+   "raw": 25.77,
+   "hist": 31.34,
    "usesProps": true,
    "estMin": 24.3,
    "sdMin": 4.4,
@@ -1116,11 +1118,12 @@
    "starter": true,
    "promoted": true,
    "b2b": false,
-   "pace": 1.013,
+   "pace": 1.01,
    "blow": 1.015,
    "reasons": [
     "PROMU titulaire",
-    "props -10% vs historique"
+    "props -12% vs historique",
+    "petit total -2%"
    ],
    "upside": 0.237,
    "sorare": 32.61,
@@ -1128,17 +1131,17 @@
     "pts": 14.31,
     "tpm": 2.65,
     "reb": 2.27,
-    "ast": 4.6,
+    "ast": 4.25,
     "stl": 0.94,
     "blk": 0.4,
     "tov": 1.87
    },
    "histComps": {
-    "pts": 16.5,
-    "tpm": 3.17,
+    "pts": 16.45,
+    "tpm": 3.16,
     "reb": 2.33,
-    "ast": 4.81,
-    "stl": 0.97,
+    "ast": 4.8,
+    "stl": 0.96,
     "blk": 0.41,
     "tov": 1.92
    },
@@ -1162,9 +1165,9 @@
     "ast": [
      [
       4.5,
-      0.49,
-      "-110",
-      "-120"
+      0.423,
+      "121",
+      "-162"
      ]
     ]
    }
@@ -1223,7 +1226,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -1248,9 +1251,9 @@
    "upside": 0.15,
    "sorare": 31.39,
    "comps": {
-    "pts": 15.72,
+    "pts": 15.75,
     "tpm": 2.6,
-    "reb": 5.35,
+    "reb": 5.3,
     "ast": 3.95,
     "stl": 0.93,
     "blk": 0.62,
@@ -1269,25 +1272,25 @@
     "pts": [
      [
       15.5,
-      0.519,
-      "-125",
-      "-106"
+      0.521,
+      "-126",
+      "-105"
      ]
     ],
     "tpm": [
      [
       2.5,
-      0.486,
+      0.485,
       "-108",
-      "-122"
+      "-123"
      ]
     ],
     "reb": [
      [
       5.5,
-      0.445,
-      "110",
-      "-146"
+      0.439,
+      "113",
+      "-150"
      ]
     ],
     "ast": [
@@ -1306,14 +1309,14 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 31.98,
-   "sd": 10.61,
-   "raw": 31.98,
+   "exp": 31.77,
+   "sd": 10.54,
+   "raw": 31.77,
    "hist": 24.04,
    "usesProps": true,
    "estMin": 25,
@@ -1325,7 +1328,7 @@
    "pace": 0.962,
    "blow": 1.02,
    "reasons": [
-    "props +27% vs historique",
+    "props +26% vs historique",
     "petit total -2%",
     "élan props +7%"
    ],
@@ -1335,7 +1338,7 @@
     "pts": 19.38,
     "tpm": 1.55,
     "reb": 5.0,
-    "ast": 3.85,
+    "ast": 3.75,
     "stl": 1.0,
     "blk": 0.0,
     "tov": 2.67
@@ -1377,9 +1380,9 @@
     "ast": [
      [
       3.5,
-      0.54,
-      "-137",
-      "103"
+      0.514,
+      "-122",
+      "-108"
      ]
     ]
    }
@@ -1390,7 +1393,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.474,
@@ -1582,7 +1585,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -1941,14 +1944,14 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 22.83,
-   "sd": 9.92,
-   "raw": 22.83,
+   "exp": 23.03,
+   "sd": 10.01,
+   "raw": 23.03,
    "hist": 25.81,
    "usesProps": true,
    "estMin": 25,
@@ -1961,15 +1964,15 @@
    "blow": 1.02,
    "reasons": [
     "PROMU titulaire",
-    "props -10% vs historique",
+    "props -9% vs historique",
     "petit total -2%"
    ],
    "upside": 0.212,
    "sorare": 11.59,
    "comps": {
-    "pts": 10.93,
+    "pts": 11.03,
     "tpm": 0.0,
-    "reb": 7.75,
+    "reb": 7.8,
     "ast": 1.24,
     "stl": 0.62,
     "blk": 1.11,
@@ -1988,17 +1991,17 @@
     "pts": [
      [
       11.5,
-      0.443,
-      "111",
-      "-147"
+      0.453,
+      "106",
+      "-141"
      ]
     ],
     "reb": [
      [
       8.5,
-      0.371,
-      "152",
-      "-206"
+      0.38,
+      "146",
+      "-196"
      ]
     ]
    }
@@ -2229,14 +2232,14 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 1.03,
-   "sd": 1.78,
-   "raw": 1.03,
+   "exp": 1.01,
+   "sd": 1.74,
+   "raw": 1.01,
    "hist": 1.03,
    "usesProps": false,
    "estMin": 6.2,
@@ -2245,10 +2248,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
+   "pace": 1.01,
    "blow": 1.015,
    "reasons": [
-    "banc, joue 56% des matchs"
+    "banc, joue 56% des matchs",
+    "petit total -2%"
    ],
    "upside": 0.412,
    "sorare": 9.89,
@@ -2494,15 +2498,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
-   "exp": 3.83,
-   "sd": 4.42,
-   "raw": 3.83,
-   "hist": 3.68,
+   "exp": 3.73,
+   "sd": 4.33,
+   "raw": 3.73,
+   "hist": 3.66,
    "usesProps": false,
    "estMin": 7.2,
    "sdMin": 7.7,
@@ -2510,10 +2514,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
     "banc, joue 65% des matchs",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.334,
@@ -2528,7 +2533,7 @@
     "tov": 0.39
    },
    "histComps": {
-    "pts": 2.63,
+    "pts": 2.62,
     "tpm": 0.56,
     "reb": 0.47,
     "ast": 0.1,
@@ -2674,15 +2679,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 38.06,
-   "sd": 16.19,
-   "raw": 38.06,
-   "hist": 34.43,
+   "exp": 37.3,
+   "sd": 16.0,
+   "raw": 37.3,
+   "hist": 34.14,
    "usesProps": true,
    "estMin": 36.6,
    "sdMin": 3.0,
@@ -2690,10 +2695,11 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
-   "blow": 0.984,
+   "pace": 0.948,
+   "blow": 0.982,
    "reasons": [
-    "props +6% vs historique",
+    "props +7% vs historique",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.189,
@@ -2708,13 +2714,13 @@
     "tov": 3.9
    },
    "histComps": {
-    "pts": 22.05,
-    "tpm": 2.72,
-    "reb": 3.0,
-    "ast": 7.04,
-    "stl": 0.75,
+    "pts": 21.86,
+    "tpm": 2.7,
+    "reb": 2.98,
+    "ast": 6.98,
+    "stl": 0.74,
     "blk": 0.19,
-    "tov": 3.66
+    "tov": 3.63
    },
    "lines": {
     "pts": [
@@ -2757,14 +2763,14 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 3.0,
    "bonus": 0.15,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 34.82,
-   "sd": 14.42,
-   "raw": 30.28,
+   "exp": 34.49,
+   "sd": 14.28,
+   "raw": 29.99,
    "hist": 37.05,
    "usesProps": true,
    "estMin": 33.4,
@@ -2776,16 +2782,16 @@
    "pace": 0.962,
    "blow": 1.0,
    "reasons": [
-    "props -4% vs historique",
+    "props -5% vs historique",
     "petit total -2%"
    ],
    "upside": 0.207,
    "sorare": 31.03,
    "comps": {
-    "pts": 18.58,
+    "pts": 18.21,
     "tpm": 2.6,
     "reb": 2.45,
-    "ast": 6.55,
+    "ast": 6.6,
     "stl": 0.61,
     "blk": 0.51,
     "tov": 3.16
@@ -2803,17 +2809,17 @@
     "pts": [
      [
       18.5,
-      0.506,
-      "-118",
-      "-112"
+      0.479,
+      "-105",
+      "-126"
      ]
     ],
     "tpm": [
      [
       2.5,
-      0.476,
+      0.477,
       "-104",
-      "-128"
+      "-127"
      ]
     ],
     "reb": [
@@ -2827,9 +2833,9 @@
     "ast": [
      [
       6.5,
-      0.484,
-      "-107",
-      "-123"
+      0.488,
+      "-109",
+      "-121"
      ]
     ]
    }
@@ -3136,15 +3142,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.87,
-   "sd": 13.19,
-   "raw": 27.87,
-   "hist": 26.46,
+   "exp": 27.31,
+   "sd": 13.03,
+   "raw": 27.31,
+   "hist": 26.23,
    "usesProps": true,
    "estMin": 38.4,
    "sdMin": 3.0,
@@ -3152,10 +3158,11 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
-   "blow": 0.984,
+   "pace": 0.948,
+   "blow": 0.982,
    "reasons": [
-    "props +1% vs historique",
+    "props +2% vs historique",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.166,
@@ -3170,13 +3177,13 @@
     "tov": 1.23
    },
    "histComps": {
-    "pts": 15.37,
-    "tpm": 1.92,
-    "reb": 4.62,
-    "ast": 2.69,
-    "stl": 0.48,
+    "pts": 15.24,
+    "tpm": 1.91,
+    "reb": 4.58,
+    "ast": 2.67,
+    "stl": 0.47,
     "blk": 0.19,
-    "tov": 1.15
+    "tov": 1.14
    },
    "lines": {
     "pts": [
@@ -3260,7 +3267,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -3482,14 +3489,14 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 16.86,
-   "sd": 8.29,
-   "raw": 16.86,
+   "exp": 16.95,
+   "sd": 8.34,
+   "raw": 16.95,
    "hist": 17.37,
    "usesProps": true,
    "estMin": 26,
@@ -3501,13 +3508,13 @@
    "pace": 0.962,
    "blow": 1.02,
    "reasons": [
-    "props -1% vs historique",
+    "props -0% vs historique",
     "petit total -2%"
    ],
    "upside": 0.234,
    "sorare": 17.44,
    "comps": {
-    "pts": 7.8,
+    "pts": 7.89,
     "tpm": 1.16,
     "reb": 3.38,
     "ast": 1.06,
@@ -3528,9 +3535,9 @@
     "pts": [
      [
       7.5,
-      0.53,
-      "-131",
-      "-101"
+      0.539,
+      "-136",
+      "103"
      ]
     ]
    }
@@ -3757,15 +3764,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 34.63,
-   "sd": 14.88,
-   "raw": 34.63,
-   "hist": 32.27,
+   "exp": 34.14,
+   "sd": 14.8,
+   "raw": 34.14,
+   "hist": 32.0,
    "usesProps": true,
    "estMin": 33,
    "sdMin": 4.7,
@@ -3773,10 +3780,11 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
-   "blow": 0.984,
+   "pace": 0.948,
+   "blow": 0.982,
    "reasons": [
-    "props +3% vs historique",
+    "props +5% vs historique",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.174,
@@ -3785,19 +3793,19 @@
     "pts": 14.57,
     "tpm": 0.41,
     "reb": 12.4,
-    "ast": 4.9,
+    "ast": 5.0,
     "stl": 0.31,
     "blk": 0.1,
     "tov": 2.55
    },
    "histComps": {
-    "pts": 14.76,
+    "pts": 14.63,
     "tpm": 0.38,
-    "reb": 11.89,
-    "ast": 4.41,
+    "reb": 11.78,
+    "ast": 4.37,
     "stl": 0.29,
     "blk": 0.09,
-    "tov": 2.39
+    "tov": 2.37
    },
    "lines": {
     "pts": [
@@ -3812,16 +3820,16 @@
      [
       12.5,
       0.468,
-      "100",
+      "-100",
       "-132"
      ]
     ],
     "ast": [
      [
       4.5,
-      0.546,
-      "-140",
-      "106"
+      0.563,
+      "-152",
+      "114"
      ]
     ]
    }
@@ -3980,14 +3988,14 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 21.2,
-   "sd": 8.1,
-   "raw": 20.19,
+   "exp": 20.58,
+   "sd": 7.87,
+   "raw": 19.6,
    "hist": 21.74,
    "usesProps": true,
    "estMin": 26,
@@ -3999,16 +4007,16 @@
    "pace": 0.98,
    "blow": 1.02,
    "reasons": [
-    "props -1% vs historique",
+    "props -3% vs historique",
     "petit total -2%"
    ],
    "upside": 0.173,
    "sorare": 25.82,
    "comps": {
-    "pts": 5.2,
+    "pts": 5.15,
     "tpm": 0.71,
-    "reb": 4.85,
-    "ast": 5.45,
+    "reb": 4.6,
+    "ast": 5.35,
     "stl": 0.81,
     "blk": 0.81,
     "tov": 2.03
@@ -4026,25 +4034,25 @@
     "pts": [
      [
       5.5,
-      0.47,
-      "-101",
-      "-131"
+      0.465,
+      "101",
+      "-134"
      ]
     ],
     "reb": [
      [
       4.5,
-      0.532,
-      "-132",
-      "100"
+      0.485,
+      "-108",
+      "-123"
      ]
     ],
     "ast": [
      [
       5.5,
-      0.465,
-      "101",
-      "-134"
+      0.445,
+      "110",
+      "-146"
      ]
     ]
    }
@@ -4152,15 +4160,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 8.99,
-   "sd": 7.54,
-   "raw": 8.56,
-   "hist": 8.64,
+   "exp": 8.75,
+   "sd": 7.39,
+   "raw": 8.34,
+   "hist": 8.59,
    "usesProps": false,
    "estMin": 9.8,
    "sdMin": 6.6,
@@ -4168,9 +4176,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.295,
@@ -4185,12 +4194,12 @@
     "tov": 0.87
    },
    "histComps": {
-    "pts": 2.32,
+    "pts": 2.31,
     "tpm": 0.0,
-    "reb": 3.22,
+    "reb": 3.2,
     "ast": 0.77,
     "stl": 0.19,
-    "blk": 0.65,
+    "blk": 0.64,
     "tov": 0.84
    }
   },
@@ -4324,15 +4333,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 16.82,
-   "sd": 12.28,
-   "raw": 16.82,
-   "hist": 16.17,
+   "exp": 16.38,
+   "sd": 12.03,
+   "raw": 16.38,
+   "hist": 16.07,
    "usesProps": false,
    "estMin": 27,
    "sdMin": 6.9,
@@ -4340,10 +4349,11 @@
    "starter": true,
    "promoted": true,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
     "PROMU titulaire",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.27,
@@ -4358,13 +4368,13 @@
     "tov": 1.25
    },
    "histComps": {
-    "pts": 7.55,
-    "tpm": 1.67,
-    "reb": 1.97,
-    "ast": 1.36,
-    "stl": 1.51,
+    "pts": 7.5,
+    "tpm": 1.65,
+    "reb": 1.95,
+    "ast": 1.35,
+    "stl": 1.5,
     "blk": 0.15,
-    "tov": 1.21
+    "tov": 1.2
    }
   },
   "gary-payton-ii-19921201": {
@@ -4373,7 +4383,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -4422,7 +4432,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -4519,11 +4529,11 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
-   "pct": 0.5,
-   "pctSrc": "RotoWire : incertain (Ques), probabilité affichée 50%",
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 16.72,
    "sd": 12.57,
    "raw": 16.72,
@@ -4869,14 +4879,14 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 1.03,
-   "sd": 0.86,
-   "raw": 1.03,
+   "exp": 1.01,
+   "sd": 0.84,
+   "raw": 1.01,
    "hist": 1.03,
    "usesProps": false,
    "estMin": 3.8,
@@ -4885,10 +4895,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
+   "pace": 1.01,
    "blow": 1.015,
    "reasons": [
-    "banc, joue 47% des matchs"
+    "banc, joue 47% des matchs",
+    "petit total -2%"
    ],
    "upside": 0.335,
    "sorare": 4.16,
@@ -4917,7 +4928,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.904,
@@ -5129,15 +5140,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 4.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 40.01,
-   "sd": 16.34,
-   "raw": 38.1,
-   "hist": 42.49,
+   "exp": 39.0,
+   "sd": 16.01,
+   "raw": 37.14,
+   "hist": 42.27,
    "usesProps": true,
    "estMin": 35.2,
    "sdMin": 3.8,
@@ -5145,38 +5156,39 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
-   "blow": 0.984,
+   "pace": 1.01,
+   "blow": 0.982,
    "reasons": [
-    "props -6% vs historique"
+    "props -6% vs historique",
+    "petit total -2%"
    ],
    "upside": 0.146,
    "sorare": 35.7,
    "comps": {
-    "pts": 20.0,
+    "pts": 20.07,
     "tpm": 1.8,
-    "reb": 6.15,
+    "reb": 5.9,
     "ast": 3.81,
     "stl": 1.65,
     "blk": 1.13,
     "tov": 2.57
    },
    "histComps": {
-    "pts": 21.13,
-    "tpm": 2.05,
-    "reb": 6.98,
-    "ast": 3.8,
+    "pts": 21.02,
+    "tpm": 2.04,
+    "reb": 6.94,
+    "ast": 3.78,
     "stl": 1.64,
-    "blk": 1.13,
-    "tov": 2.56
+    "blk": 1.12,
+    "tov": 2.55
    },
    "lines": {
     "pts": [
      [
       20.5,
-      0.468,
-      "-100",
-      "-132"
+      0.472,
+      "-102",
+      "-130"
      ]
     ],
     "tpm": [
@@ -5189,10 +5201,10 @@
     ],
     "reb": [
      [
-      6.5,
-      0.414,
-      "126",
-      "-168"
+      5.5,
+      0.537,
+      "-135",
+      "102"
      ]
     ]
    }
@@ -5467,7 +5479,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -6062,15 +6074,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 13.89,
-   "sd": 7.8,
-   "raw": 13.89,
-   "hist": 13.89,
+   "exp": 13.57,
+   "sd": 7.65,
+   "raw": 13.57,
+   "hist": 13.85,
    "usesProps": false,
    "estMin": 17.6,
    "sdMin": 5.9,
@@ -6078,10 +6090,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
+   "pace": 1.01,
    "blow": 1.015,
    "reasons": [
-    "RotoWire Out"
+    "RotoWire Out",
+    "petit total -2%"
    ],
    "upside": 0.266,
    "sorare": 0.0,
@@ -6095,8 +6108,8 @@
     "tov": 0.6
    },
    "histComps": {
-    "pts": 5.79,
-    "tpm": 0.99,
+    "pts": 5.77,
+    "tpm": 0.98,
     "reb": 2.33,
     "ast": 0.74,
     "stl": 1.23,
@@ -6346,15 +6359,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 15.94,
-   "sd": 9.49,
-   "raw": 15.94,
-   "hist": 15.94,
+   "exp": 15.58,
+   "sd": 9.3,
+   "raw": 15.58,
+   "hist": 15.9,
    "usesProps": false,
    "estMin": 15.8,
    "sdMin": 4.1,
@@ -6362,9 +6375,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
+   "pace": 1.01,
    "blow": 1.015,
-   "reasons": [],
+   "reasons": [
+    "petit total -2%"
+   ],
    "upside": 0.267,
    "sorare": 17.96,
    "comps": {
@@ -6377,9 +6392,9 @@
     "tov": 0.46
    },
    "histComps": {
-    "pts": 3.1,
+    "pts": 3.09,
     "tpm": 0.0,
-    "reb": 5.07,
+    "reb": 5.06,
     "ast": 0.09,
     "stl": 0.66,
     "blk": 1.88,
@@ -6564,15 +6579,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.2,
-   "sd": 14.07,
-   "raw": 27.2,
-   "hist": 24.02,
+   "exp": 26.36,
+   "sd": 13.71,
+   "raw": 26.36,
+   "hist": 23.9,
    "usesProps": true,
    "estMin": 34.8,
    "sdMin": 5.1,
@@ -6580,30 +6595,31 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
-   "blow": 0.984,
+   "pace": 1.01,
+   "blow": 0.982,
    "reasons": [
-    "props +13% vs historique"
+    "props +13% vs historique",
+    "petit total -2%"
    ],
    "upside": 0.237,
    "sorare": 29.56,
    "comps": {
     "pts": 16.15,
     "tpm": 1.6,
-    "reb": 6.3,
+    "reb": 6.05,
     "ast": 2.56,
     "stl": 0.75,
     "blk": 0.53,
     "tov": 2.88
    },
    "histComps": {
-    "pts": 14.79,
-    "tpm": 0.96,
-    "reb": 5.42,
-    "ast": 2.55,
-    "stl": 0.75,
+    "pts": 14.72,
+    "tpm": 0.95,
+    "reb": 5.39,
+    "ast": 2.54,
+    "stl": 0.74,
     "blk": 0.53,
-    "tov": 2.87
+    "tov": 2.86
    },
    "lines": {
     "pts": [
@@ -6617,17 +6633,17 @@
     "tpm": [
      [
       1.5,
-      0.481,
-      "-106",
-      "-125"
+      0.479,
+      "-105",
+      "-126"
      ]
     ],
     "reb": [
      [
-      6.5,
-      0.441,
-      "112",
-      "-149"
+      5.5,
+      0.559,
+      "-149",
+      "112"
      ]
     ]
    }
@@ -6638,15 +6654,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
-   "exp": 11.78,
-   "sd": 8.99,
-   "raw": 11.78,
-   "hist": 11.33,
+   "exp": 11.47,
+   "sd": 8.81,
+   "raw": 11.47,
+   "hist": 11.26,
    "usesProps": false,
    "estMin": 15.7,
    "sdMin": 9.3,
@@ -6654,10 +6670,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
     "banc, joue 22% des matchs",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.302,
@@ -6672,12 +6689,12 @@
     "tov": 0.33
    },
    "histComps": {
-    "pts": 2.59,
+    "pts": 2.57,
     "tpm": 0.0,
-    "reb": 2.59,
-    "ast": 0.97,
-    "stl": 0.97,
-    "blk": 0.65,
+    "reb": 2.57,
+    "ast": 0.96,
+    "stl": 0.96,
+    "blk": 0.64,
     "tov": 0.32
    }
   },
@@ -7358,15 +7375,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 30.36,
-   "sd": 13.59,
-   "raw": 28.91,
-   "hist": 28.07,
+   "exp": 29.75,
+   "sd": 13.43,
+   "raw": 28.33,
+   "hist": 27.83,
    "usesProps": true,
    "estMin": 38.6,
    "sdMin": 7.9,
@@ -7374,10 +7391,11 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
-   "blow": 0.984,
+   "pace": 0.948,
+   "blow": 0.982,
    "reasons": [
-    "props +4% vs historique",
+    "props +5% vs historique",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.191,
@@ -7392,13 +7410,13 @@
     "tov": 1.66
    },
    "histComps": {
-    "pts": 13.74,
-    "tpm": 1.44,
-    "reb": 5.14,
-    "ast": 2.04,
-    "stl": 0.96,
+    "pts": 13.63,
+    "tpm": 1.42,
+    "reb": 5.1,
+    "ast": 2.02,
+    "stl": 0.95,
     "blk": 0.83,
-    "tov": 1.56
+    "tov": 1.54
    },
    "lines": {
     "pts": [
@@ -7878,7 +7896,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -7926,7 +7944,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8118,7 +8136,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -8167,15 +8185,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 35.88,
-   "sd": 17.93,
-   "raw": 35.88,
-   "hist": 35.88,
+   "exp": 34.98,
+   "sd": 17.57,
+   "raw": 34.98,
+   "hist": 35.7,
    "usesProps": false,
    "estMin": 31.4,
    "sdMin": 3.4,
@@ -8183,10 +8201,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
-   "blow": 0.984,
+   "pace": 1.01,
+   "blow": 0.982,
    "reasons": [
-    "RotoWire Out"
+    "RotoWire Out",
+    "petit total -2%"
    ],
    "upside": 0.272,
    "sorare": 0.0,
@@ -8200,13 +8219,13 @@
     "tov": 2.8
    },
    "histComps": {
-    "pts": 17.97,
-    "tpm": 3.41,
-    "reb": 5.37,
-    "ast": 5.78,
-    "stl": 1.45,
+    "pts": 17.88,
+    "tpm": 3.39,
+    "reb": 5.34,
+    "ast": 5.75,
+    "stl": 1.44,
     "blk": 0.21,
-    "tov": 2.79
+    "tov": 2.78
    }
   },
   "landry-shamet-19970313": {
@@ -8568,7 +8587,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -8617,15 +8636,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 12.99,
-   "sd": 10.56,
-   "raw": 12.99,
-   "hist": 12.49,
+   "exp": 12.65,
+   "sd": 10.35,
+   "raw": 12.65,
+   "hist": 12.41,
    "usesProps": false,
    "estMin": 14.8,
    "sdMin": 6.7,
@@ -8633,9 +8652,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.291,
@@ -8650,13 +8670,13 @@
     "tov": 1.52
    },
    "histComps": {
-    "pts": 6.6,
+    "pts": 6.56,
     "tpm": 0.78,
-    "reb": 0.96,
-    "ast": 3.21,
+    "reb": 0.95,
+    "ast": 3.19,
     "stl": 0.52,
     "blk": 0.17,
-    "tov": 1.47
+    "tov": 1.46
    }
   },
   "mario-hezonja-19950225": {
@@ -8803,7 +8823,7 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10150,15 +10170,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 17.14,
-   "sd": 11.64,
-   "raw": 17.14,
-   "hist": 12.2,
+   "exp": 16.47,
+   "sd": 11.25,
+   "raw": 16.47,
+   "hist": 12.12,
    "usesProps": true,
    "estMin": 14.8,
    "sdMin": 8.0,
@@ -10166,10 +10186,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
+   "pace": 0.948,
    "blow": 1.015,
    "reasons": [
-    "props +26% vs historique",
+    "props +25% vs historique",
+    "petit total -2%",
     "outsider +4%",
     "élan props +7%"
    ],
@@ -10178,20 +10199,20 @@
    "comps": {
     "pts": 6.56,
     "tpm": 0.29,
-    "reb": 4.9,
+    "reb": 4.65,
     "ast": 0.73,
     "stl": 0.44,
     "blk": 0.73,
     "tov": 1.02
    },
    "histComps": {
-    "pts": 4.92,
+    "pts": 4.89,
     "tpm": 0.28,
-    "reb": 3.73,
-    "ast": 0.71,
-    "stl": 0.43,
-    "blk": 0.71,
-    "tov": 0.99
+    "reb": 3.7,
+    "ast": 0.7,
+    "stl": 0.42,
+    "blk": 0.7,
+    "tov": 0.98
    },
    "lines": {
     "pts": [
@@ -10205,9 +10226,9 @@
     "reb": [
      [
       4.5,
-      0.542,
-      "-138",
-      "104"
+      0.498,
+      "-114",
+      "-116"
      ]
     ]
    }
@@ -10615,15 +10636,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.5,
-   "pctSrc": "RotoWire : titulaire probable (Ques), probabilité affichée 50%",
-   "exp": 28.7,
-   "sd": 12.71,
-   "raw": 28.7,
-   "hist": 26.71,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 50%",
+   "exp": 28.03,
+   "sd": 12.48,
+   "raw": 28.03,
+   "hist": 26.57,
    "usesProps": true,
    "estMin": 32.6,
    "sdMin": 4.3,
@@ -10631,29 +10652,30 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
-   "blow": 0.984,
+   "pace": 1.01,
+   "blow": 0.982,
    "reasons": [
-    "props +7% vs historique"
+    "props +8% vs historique",
+    "petit total -2%"
    ],
    "upside": 0.18,
    "sorare": 27.28,
    "comps": {
     "pts": 9.6,
     "tpm": 0.0,
-    "reb": 10.4,
+    "reb": 10.35,
     "ast": 2.49,
     "stl": 1.08,
     "blk": 0.97,
     "tov": 1.62
    },
    "histComps": {
-    "pts": 8.96,
+    "pts": 8.91,
     "tpm": 0.0,
-    "reb": 9.28,
-    "ast": 2.48,
-    "stl": 1.08,
-    "blk": 0.97,
+    "reb": 9.23,
+    "ast": 2.47,
+    "stl": 1.07,
+    "blk": 0.96,
     "tov": 1.61
    },
    "lines": {
@@ -10668,9 +10690,9 @@
     "reb": [
      [
       10.5,
-      0.47,
-      "-101",
-      "-131"
+      0.46,
+      "103",
+      "-137"
      ]
     ]
    }
@@ -10681,14 +10703,14 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.49,
-   "sd": 11.94,
-   "raw": 24.99,
+   "exp": 27.38,
+   "sd": 11.89,
+   "raw": 24.89,
    "hist": 32.47,
    "usesProps": true,
    "estMin": 33.6,
@@ -10707,8 +10729,8 @@
    "sorare": 25.35,
    "comps": {
     "pts": 13.03,
-    "tpm": 2.05,
-    "reb": 5.3,
+    "tpm": 2.0,
+    "reb": 5.35,
     "ast": 2.45,
     "stl": 0.67,
     "blk": 0.33,
@@ -10735,17 +10757,17 @@
     "tpm": [
      [
       1.5,
-      0.601,
-      "-180",
-      "134"
+      0.597,
+      "-177",
+      "132"
      ]
     ],
     "reb": [
      [
       5.5,
-      0.437,
-      "114",
-      "-152"
+      0.445,
+      "110",
+      "-146"
      ]
     ]
    }
@@ -11350,15 +11372,15 @@
    "opp": "SAC",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 24.5,
-   "sd": 10.07,
+   "sd": 10.11,
    "raw": 24.5,
-   "hist": 21.43,
+   "hist": 21.34,
    "usesProps": true,
    "estMin": 24.8,
    "sdMin": 4.9,
@@ -11366,46 +11388,47 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.013,
-   "blow": 1.012,
+   "pace": 1.01,
+   "blow": 1.011,
    "reasons": [
-    "props +14% vs historique"
+    "props +17% vs historique",
+    "petit total -2%"
    ],
    "upside": 0.185,
    "sorare": 27.27,
    "comps": {
-    "pts": 16.3,
+    "pts": 17.07,
     "tpm": 0.9,
-    "reb": 4.0,
+    "reb": 3.75,
     "ast": 3.4,
     "stl": 0.4,
     "blk": 0.0,
     "tov": 1.9
    },
    "histComps": {
-    "pts": 13.84,
+    "pts": 13.78,
     "tpm": 0.92,
-    "reb": 3.38,
-    "ast": 3.49,
+    "reb": 3.37,
+    "ast": 3.47,
     "stl": 0.41,
     "blk": 0.0,
-    "tov": 1.95
+    "tov": 1.94
    },
    "lines": {
     "pts": [
      [
       16.5,
-      0.484,
-      "-107",
-      "-123"
+      0.546,
+      "-140",
+      "106"
      ]
     ],
     "reb": [
      [
       3.5,
-      0.567,
-      "-154",
-      "116"
+      0.519,
+      "-125",
+      "-106"
      ]
     ]
    }
@@ -12242,7 +12265,7 @@
    "opp": "LAC",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -12338,11 +12361,11 @@
    "opp": "GSW",
    "game": "LAC@GSW:2026-11-29",
    "tip": "2026-11-30T01:30Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 1.5,
    "bonus": 0.0,
-   "pct": 0.5,
-   "pctSrc": "RotoWire : incertain (Ques), probabilité affichée 50%",
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
    "exp": 8.39,
    "sd": 6.95,
    "raw": 8.39,
@@ -12357,6 +12380,7 @@
    "pace": 0.962,
    "blow": 1.012,
    "reasons": [
+    "RotoWire Out",
     "petit total -2%"
    ],
    "upside": 0.184,
@@ -12502,15 +12526,15 @@
    "opp": "MIN",
    "game": "MIN@SAC:2026-11-29",
    "tip": "2026-11-30T02:00Z",
-   "recorded": "2026-11-29T20:13Z",
+   "recorded": "2026-11-30T01:28Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 29.95,
-   "sd": 15.36,
-   "raw": 29.95,
-   "hist": 28.8,
+   "exp": 29.1,
+   "sd": 15.05,
+   "raw": 29.1,
+   "hist": 28.56,
    "usesProps": false,
    "estMin": 34,
    "sdMin": 3.9,
@@ -12518,10 +12542,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.954,
-   "blow": 0.984,
+   "pace": 0.948,
+   "blow": 0.982,
    "reasons": [
     "RotoWire Out",
+    "petit total -2%",
     "outsider +4%"
    ],
    "upside": 0.23,
@@ -12536,13 +12561,13 @@
     "tov": 2.38
    },
    "histComps": {
-    "pts": 17.89,
-    "tpm": 2.63,
-    "reb": 4.18,
-    "ast": 2.23,
+    "pts": 17.74,
+    "tpm": 2.6,
+    "reb": 4.15,
+    "ast": 2.21,
     "stl": 0.87,
     "blk": 0.58,
-    "tov": 2.23
+    "tov": 2.21
    }
   },
   "ziaire-williams-20010912": {
@@ -13273,1086 +13298,573 @@
   }
  },
  "teams": {
-  "recorded": "2026-11-29T20:13Z",
+  "recorded": "2026-11-30T01:28Z",
   "list": [
    {
     "slugs": [
-     "kris-murray-20000819",
-     "jrue-holiday-19900612",
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
      "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
+     "stephon-castle-20041101",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Kris Murray",
-     "Jrue Holiday",
+     "Brandin Podziemski",
+     "Isaiah Joe",
      "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
+     "Stephon Castle",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 208.7,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 221.8,
     "p": {
-     "150": 0.8563,
-     "180": 0.6343,
-     "210": 0.3823,
-     "240": 0.1845,
-     "270": 0.0722,
-     "290": 0.0333
+     "150": 0.8738,
+     "180": 0.7083,
+     "210": 0.4948,
+     "240": 0.307,
+     "270": 0.1745,
+     "290": 0.1135
     }
    },
    {
     "slugs": [
-     "coby-white-20000216",
-     "jrue-holiday-19900612",
-     "donovan-clingan-20040223",
+     "brandon-ingram-19970902",
+     "isaiah-joe-19990702",
      "shai-gilgeous-alexander-19980712",
+     "stephon-castle-20041101",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Coby White",
-     "Jrue Holiday",
-     "Donovan Clingan",
+     "Brandon Ingram",
+     "Isaiah Joe",
      "Shai Gilgeous-Alexander",
+     "Stephon Castle",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 206.4,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 219.2,
     "p": {
-     "150": 0.8372,
-     "180": 0.6212,
-     "210": 0.3762,
-     "240": 0.1822,
-     "270": 0.065,
-     "290": 0.0292
+     "150": 0.877,
+     "180": 0.7023,
+     "210": 0.4883,
+     "240": 0.3055,
+     "270": 0.1753,
+     "290": 0.1117
     }
    },
    {
     "slugs": [
-     "kris-murray-20000819",
-     "donovan-clingan-20040223",
+     "ayo-dosunmu-20000117",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "stephon-castle-20041101",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ayo Dosunmu",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Stephon Castle",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 220.9,
+    "p": {
+     "150": 0.87,
+     "180": 0.707,
+     "210": 0.4857,
+     "240": 0.3048,
+     "270": 0.1712,
+     "290": 0.1113
+    }
+   },
+   {
+    "slugs": [
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "ausar-thompson-20030130",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Ausar Thompson",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 219.4,
+    "p": {
+     "150": 0.8602,
+     "180": 0.6847,
+     "210": 0.486,
+     "240": 0.3037,
+     "270": 0.1695,
+     "290": 0.106
+    }
+   },
+   {
+    "slugs": [
+     "ayo-dosunmu-20000117",
+     "isaiah-joe-19990702",
      "shai-gilgeous-alexander-19980712",
      "naz-reid-19990826",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Kris Murray",
-     "Donovan Clingan",
+     "Ayo Dosunmu",
+     "Isaiah Joe",
      "Shai Gilgeous-Alexander",
      "Naz Reid",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 208.0,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 221.1,
     "p": {
-     "150": 0.8543,
-     "180": 0.6322,
-     "210": 0.3653,
-     "240": 0.1748,
-     "270": 0.0582,
-     "290": 0.0228
+     "150": 0.8825,
+     "180": 0.7152,
+     "210": 0.4975,
+     "240": 0.3025,
+     "270": 0.1705,
+     "290": 0.1063
     }
    },
    {
     "slugs": [
-     "kris-murray-20000819",
-     "jakob-poeltl-19951015",
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
      "shai-gilgeous-alexander-19980712",
-     "donovan-mitchell-19960907",
+     "naz-reid-19990826",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Kris Murray",
-     "Jakob Poeltl",
+     "Brandin Podziemski",
+     "Isaiah Joe",
      "Shai Gilgeous-Alexander",
-     "Donovan Mitchell",
+     "Naz Reid",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.6,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 221.9,
     "p": {
-     "150": 0.86,
-     "180": 0.6273,
-     "210": 0.3657,
-     "240": 0.174,
-     "270": 0.0538,
-     "290": 0.0248
+     "150": 0.8742,
+     "180": 0.7087,
+     "210": 0.4915,
+     "240": 0.3012,
+     "270": 0.1743,
+     "290": 0.1098
     }
    },
    {
     "slugs": [
-     "kris-murray-20000819",
-     "jakob-poeltl-19951015",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "cooper-flagg-20061221",
+     "stephon-castle-20041101",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Kris Murray",
-     "Jakob Poeltl",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Cooper Flagg",
+     "Stephon Castle",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 210.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 217.7,
     "p": {
-     "150": 0.8637,
-     "180": 0.6357,
-     "210": 0.376,
-     "240": 0.1738,
-     "270": 0.0662,
-     "290": 0.0265
+     "150": 0.8487,
+     "180": 0.679,
+     "210": 0.4703,
+     "240": 0.2952,
+     "270": 0.1625,
+     "290": 0.1028
     }
    },
    {
     "slugs": [
-     "kris-murray-20000819",
-     "jrue-holiday-19900612",
-     "shai-gilgeous-alexander-19980712",
-     "donovan-mitchell-19960907",
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "anthony-davis-19930311",
+     "stephon-castle-20041101",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Kris Murray",
-     "Jrue Holiday",
-     "Shai Gilgeous-Alexander",
-     "Donovan Mitchell",
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Anthony Davis",
+     "Stephon Castle",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 208.3,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 218.8,
+    "p": {
+     "150": 0.8602,
+     "180": 0.6862,
+     "210": 0.4818,
+     "240": 0.2928,
+     "270": 0.1702,
+     "290": 0.111
+    }
+   },
+   {
+    "slugs": [
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "darius-acuff-20061116",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Darius Acuff Jr.",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 220.0,
+    "p": {
+     "150": 0.879,
+     "180": 0.6957,
+     "210": 0.4718,
+     "240": 0.2888,
+     "270": 0.1582,
+     "290": 0.0995
+    }
+   },
+   {
+    "slugs": [
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "walker-kessler-20010726",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Walker Kessler",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 220.2,
+    "p": {
+     "150": 0.8717,
+     "180": 0.6925,
+     "210": 0.4788,
+     "240": 0.2883,
+     "270": 0.1592,
+     "290": 0.1018
+    }
+   },
+   {
+    "slugs": [
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "anthony-davis-19930311",
+     "naz-reid-19990826",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Anthony Davis",
+     "Naz Reid",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 219.0,
+    "p": {
+     "150": 0.8558,
+     "180": 0.6855,
+     "210": 0.4747,
+     "240": 0.2883,
+     "270": 0.1587,
+     "290": 0.0995
+    }
+   },
+   {
+    "slugs": [
+     "julius-randle-19941129",
+     "darius-garland-20000126",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Julius Randle",
+     "Darius Garland",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 217.8,
+    "p": {
+     "150": 0.8665,
+     "180": 0.686,
+     "210": 0.4708,
+     "240": 0.2878,
+     "270": 0.1512,
+     "290": 0.0957
+    }
+   },
+   {
+    "slugs": [
+     "brandin-podziemski-20030225",
+     "isaiah-joe-19990702",
+     "cooper-flagg-20061221",
+     "naz-reid-19990826",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Brandin Podziemski",
+     "Isaiah Joe",
+     "Cooper Flagg",
+     "Naz Reid",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 217.9,
+    "p": {
+     "150": 0.85,
+     "180": 0.6697,
+     "210": 0.46,
+     "240": 0.2868,
+     "270": 0.1573,
+     "290": 0.1017
+    }
+   },
+   {
+    "slugs": [
+     "brandon-ingram-19970902",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "ausar-thompson-20030130",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Brandon Ingram",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Ausar Thompson",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 216.8,
+    "p": {
+     "150": 0.8583,
+     "180": 0.677,
+     "210": 0.4658,
+     "240": 0.2868,
+     "270": 0.1592,
+     "290": 0.0985
+    }
+   },
+   {
+    "slugs": [
+     "ayo-dosunmu-20000117",
+     "isaiah-joe-19990702",
+     "cooper-flagg-20061221",
+     "naz-reid-19990826",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ayo Dosunmu",
+     "Isaiah Joe",
+     "Cooper Flagg",
+     "Naz Reid",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 217.0,
+    "p": {
+     "150": 0.8515,
+     "180": 0.673,
+     "210": 0.4667,
+     "240": 0.286,
+     "270": 0.1568,
+     "290": 0.1032
+    }
+   },
+   {
+    "slugs": [
+     "ayo-dosunmu-20000117",
+     "isaiah-joe-19990702",
+     "cooper-flagg-20061221",
+     "stephon-castle-20041101",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ayo Dosunmu",
+     "Isaiah Joe",
+     "Cooper Flagg",
+     "Stephon Castle",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 216.8,
     "p": {
      "150": 0.8508,
-     "180": 0.6262,
-     "210": 0.3635,
-     "240": 0.1697,
-     "270": 0.0575,
-     "290": 0.0257
+     "180": 0.6742,
+     "210": 0.4688,
+     "240": 0.286,
+     "270": 0.1638,
+     "290": 0.1048
     }
    },
    {
     "slugs": [
-     "kris-murray-20000819",
-     "jrue-holiday-19900612",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Jrue Holiday",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 204.7,
-    "p": {
-     "150": 0.8227,
-     "180": 0.5847,
-     "210": 0.3465,
-     "240": 0.1697,
-     "270": 0.0633,
-     "290": 0.027
-    }
-   },
-   {
-    "slugs": [
-     "coby-white-20000216",
-     "jrue-holiday-19900612",
-     "naz-reid-19990826",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Coby White",
-     "Jrue Holiday",
-     "Naz Reid",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 204.4,
-    "p": {
-     "150": 0.8235,
-     "180": 0.594,
-     "210": 0.3398,
-     "240": 0.167,
-     "270": 0.0653,
-     "290": 0.0298
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
      "ayo-dosunmu-20000117",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
+     "isaiah-joe-19990702",
+     "anthony-davis-19930311",
+     "stephon-castle-20041101",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Kris Murray",
      "Ayo Dosunmu",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
+     "Isaiah Joe",
+     "Anthony Davis",
+     "Stephon Castle",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.7,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 218.0,
     "p": {
-     "150": 0.8628,
-     "180": 0.6298,
-     "210": 0.3647,
-     "240": 0.1668,
-     "270": 0.0585,
-     "290": 0.0232
-    }
-   },
-   {
-    "slugs": [
-     "kelel-ware-20040420",
-     "jrue-holiday-19900612",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kel'el Ware",
-     "Jrue Holiday",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 205.3,
-    "p": {
-     "150": 0.8375,
-     "180": 0.61,
-     "210": 0.357,
-     "240": 0.1653,
-     "270": 0.0613,
-     "290": 0.0273
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "brandin-podziemski-20030225",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Brandin Podziemski",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.5,
-    "p": {
-     "150": 0.863,
-     "180": 0.6308,
-     "210": 0.367,
-     "240": 0.165,
-     "270": 0.0553,
-     "290": 0.025
-    }
-   },
-   {
-    "slugs": [
-     "jakob-poeltl-19951015",
-     "brandin-podziemski-20030225",
-     "jrue-holiday-19900612",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Jakob Poeltl",
-     "Brandin Podziemski",
-     "Jrue Holiday",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 207.0,
-    "p": {
-     "150": 0.8532,
-     "180": 0.623,
-     "210": 0.3578,
-     "240": 0.165,
-     "270": 0.0587,
-     "290": 0.027
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "ayo-dosunmu-20000117",
-     "shai-gilgeous-alexander-19980712",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Ayo Dosunmu",
-     "Shai Gilgeous-Alexander",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.3,
-    "p": {
-     "150": 0.8648,
-     "180": 0.6398,
-     "210": 0.363,
-     "240": 0.1647,
-     "270": 0.0535,
-     "290": 0.0237
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "brandin-podziemski-20030225",
-     "shai-gilgeous-alexander-19980712",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Brandin Podziemski",
-     "Shai Gilgeous-Alexander",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.1,
-    "p": {
-     "150": 0.858,
-     "180": 0.6172,
-     "210": 0.3558,
-     "240": 0.1643,
-     "270": 0.055,
-     "290": 0.0218
-    }
-   },
-   {
-    "slugs": [
-     "jakob-poeltl-19951015",
-     "miles-bridges-19980321",
-     "jrue-holiday-19900612",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Jakob Poeltl",
-     "Miles Bridges",
-     "Jrue Holiday",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 206.6,
-    "p": {
-     "150": 0.8497,
-     "180": 0.6295,
-     "210": 0.36,
-     "240": 0.1633,
-     "270": 0.053,
-     "290": 0.022
-    }
-   },
-   {
-    "slugs": [
-     "jakob-poeltl-19951015",
-     "jrue-holiday-19900612",
-     "donovan-clingan-20040223",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Jakob Poeltl",
-     "Jrue Holiday",
-     "Donovan Clingan",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.8,
-    "p": {
-     "150": 0.8615,
-     "180": 0.6317,
-     "210": 0.3555,
-     "240": 0.162,
-     "270": 0.0508,
-     "290": 0.021
-    }
-   },
-   {
-    "slugs": [
-     "jakob-poeltl-19951015",
-     "ayo-dosunmu-20000117",
-     "jrue-holiday-19900612",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Jakob Poeltl",
-     "Ayo Dosunmu",
-     "Jrue Holiday",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 207.3,
-    "p": {
-     "150": 0.8518,
-     "180": 0.6165,
-     "210": 0.3543,
-     "240": 0.1617,
-     "270": 0.0587,
-     "290": 0.023
-    }
-   },
-   {
-    "slugs": [
-     "coby-white-20000216",
-     "jakob-poeltl-19951015",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Coby White",
-     "Jakob Poeltl",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 207.7,
-    "p": {
-     "150": 0.8468,
-     "180": 0.6242,
-     "210": 0.357,
-     "240": 0.1615,
-     "270": 0.0568,
-     "290": 0.0247
-    }
-   },
-   {
-    "slugs": [
-     "coby-white-20000216",
-     "brandin-podziemski-20030225",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Coby White",
-     "Brandin Podziemski",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 207.2,
-    "p": {
-     "150": 0.8568,
-     "180": 0.6205,
-     "210": 0.3632,
-     "240": 0.1615,
-     "270": 0.056,
-     "290": 0.0227
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "miles-bridges-19980321",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Miles Bridges",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.1,
-    "p": {
-     "150": 0.8555,
-     "180": 0.6173,
-     "210": 0.3578,
-     "240": 0.1613,
-     "270": 0.0547,
-     "290": 0.0235
+     "150": 0.8673,
+     "180": 0.6792,
+     "210": 0.4668,
+     "240": 0.284,
+     "270": 0.1595,
+     "290": 0.1025
     }
    },
    {
     "slugs": [
      "keegan-murray-20000819",
-     "jrue-holiday-19900612",
-     "donovan-clingan-20040223",
+     "isaiah-joe-19990702",
      "shai-gilgeous-alexander-19980712",
+     "stephon-castle-20041101",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Keegan Murray",
-     "Jrue Holiday",
-     "Donovan Clingan",
+     "Isaiah Joe",
      "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 207.3,
-    "p": {
-     "150": 0.8422,
-     "180": 0.6103,
-     "210": 0.3537,
-     "240": 0.161,
-     "270": 0.0542,
-     "290": 0.0215
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "donovan-clingan-20040223",
-     "bam-adebayo-19970718",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Donovan Clingan",
-     "Bam Adebayo",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 211.9,
-    "p": {
-     "150": 0.8975,
-     "180": 0.6522,
-     "210": 0.3647,
-     "240": 0.1608,
-     "270": 0.0525,
-     "290": 0.0208
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "james-harden-19890826",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "James Harden",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 208.4,
-    "p": {
-     "150": 0.8548,
-     "180": 0.6288,
-     "210": 0.3595,
-     "240": 0.1608,
-     "270": 0.0557,
-     "290": 0.0243
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "brandin-podziemski-20030225",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Brandin Podziemski",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 205.4,
-    "p": {
-     "150": 0.833,
-     "180": 0.5938,
-     "210": 0.3455,
-     "240": 0.1602,
-     "270": 0.0543,
-     "290": 0.0215
-    }
-   },
-   {
-    "slugs": [
-     "coby-white-20000216",
-     "ayo-dosunmu-20000117",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Coby White",
-     "Ayo Dosunmu",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 207.4,
-    "p": {
-     "150": 0.8503,
-     "180": 0.6247,
-     "210": 0.3575,
-     "240": 0.1592,
-     "270": 0.0552,
-     "290": 0.0233
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "jrue-holiday-19900612",
-     "cooper-flagg-20061221",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Jrue Holiday",
-     "Cooper Flagg",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 204.3,
-    "p": {
-     "150": 0.8265,
-     "180": 0.5898,
-     "210": 0.3437,
-     "240": 0.1587,
-     "270": 0.0558,
-     "290": 0.022
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "jakob-poeltl-19951015",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Jakob Poeltl",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 205.9,
-    "p": {
-     "150": 0.8315,
-     "180": 0.5947,
-     "210": 0.349,
-     "240": 0.1585,
-     "270": 0.0553,
-     "290": 0.0217
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "brayden-burries-20050918",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Brayden Burries",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 204.8,
-    "p": {
-     "150": 0.8353,
-     "180": 0.5968,
-     "210": 0.338,
-     "240": 0.1583,
-     "270": 0.056,
-     "290": 0.0272
-    }
-   },
-   {
-    "slugs": [
-     "jakob-poeltl-19951015",
-     "jrue-holiday-19900612",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Jakob Poeltl",
-     "Jrue Holiday",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 209.4,
-    "p": {
-     "150": 0.8728,
-     "180": 0.6378,
-     "210": 0.3712,
-     "240": 0.157,
-     "270": 0.05,
-     "290": 0.0198
-    }
-   },
-   {
-    "slugs": [
-     "kelel-ware-20040420",
-     "brandin-podziemski-20030225",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kel'el Ware",
-     "Brandin Podziemski",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 206.0,
-    "p": {
-     "150": 0.8473,
-     "180": 0.6,
-     "210": 0.341,
-     "240": 0.1567,
-     "270": 0.0585,
-     "290": 0.0223
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "coby-white-20000216",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Coby White",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
+     "Stephon Castle",
      "Victor Wembanyama"
     ],
     "stars": 16.5,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 204.1,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 216.6,
     "p": {
-     "150": 0.8122,
-     "180": 0.578,
-     "210": 0.3283,
-     "240": 0.1557,
-     "270": 0.057,
-     "290": 0.0232
-    }
-   },
-   {
-    "slugs": [
-     "keegan-murray-20000819",
-     "brandin-podziemski-20030225",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Keegan Murray",
-     "Brandin Podziemski",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 208.1,
-    "p": {
-     "150": 0.862,
-     "180": 0.6263,
-     "210": 0.3448,
-     "240": 0.1553,
-     "270": 0.0513,
-     "290": 0.018
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "donovan-clingan-20040223",
-     "cooper-flagg-20061221",
-     "naz-reid-19990826",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Donovan Clingan",
-     "Cooper Flagg",
-     "Naz Reid",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 204.0,
-    "p": {
-     "150": 0.8183,
-     "180": 0.5857,
-     "210": 0.3357,
-     "240": 0.1553,
-     "270": 0.0557,
-     "290": 0.0255
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "jakob-poeltl-19951015",
-     "cooper-flagg-20061221",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Jakob Poeltl",
-     "Cooper Flagg",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 205.5,
-    "p": {
-     "150": 0.8313,
-     "180": 0.6042,
-     "210": 0.3452,
-     "240": 0.1543,
-     "270": 0.054,
-     "290": 0.02
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "miles-bridges-19980321",
-     "shai-gilgeous-alexander-19980712",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Miles Bridges",
-     "Shai Gilgeous-Alexander",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 208.7,
-    "p": {
-     "150": 0.8598,
-     "180": 0.6128,
-     "210": 0.3602,
-     "240": 0.154,
-     "270": 0.0535,
-     "290": 0.0237
-    }
-   },
-   {
-    "slugs": [
-     "bones-hyland-20000914",
-     "jrue-holiday-19900612",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Bones Hyland",
-     "Jrue Holiday",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 205.4,
-    "p": {
-     "150": 0.8407,
-     "180": 0.6055,
-     "210": 0.3473,
-     "240": 0.1538,
-     "270": 0.0557,
-     "290": 0.0237
-    }
-   },
-   {
-    "slugs": [
-     "kelel-ware-20040420",
-     "jakob-poeltl-19951015",
-     "donovan-clingan-20040223",
-     "shai-gilgeous-alexander-19980712",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kel'el Ware",
-     "Jakob Poeltl",
-     "Donovan Clingan",
-     "Shai Gilgeous-Alexander",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 206.5,
-    "p": {
-     "150": 0.8455,
-     "180": 0.6187,
-     "210": 0.3508,
-     "240": 0.1537,
-     "270": 0.055,
-     "290": 0.0227
-    }
-   },
-   {
-    "slugs": [
-     "kris-murray-20000819",
-     "brandon-ingram-19970902",
-     "shai-gilgeous-alexander-19980712",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kris Murray",
-     "Brandon Ingram",
-     "Shai Gilgeous-Alexander",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 207.1,
-    "p": {
-     "150": 0.8503,
-     "180": 0.6047,
-     "210": 0.3447,
-     "240": 0.1535,
-     "270": 0.0498,
-     "290": 0.0213
-    }
-   },
-   {
-    "slugs": [
-     "keegan-murray-20000819",
-     "jrue-holiday-19900612",
-     "naz-reid-19990826",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Keegan Murray",
-     "Jrue Holiday",
-     "Naz Reid",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-11-29T20:30Z",
-    "mu": 205.3,
-    "p": {
-     "150": 0.8395,
-     "180": 0.5893,
-     "210": 0.332,
-     "240": 0.1535,
-     "270": 0.0532,
-     "290": 0.023
+     "150": 0.8485,
+     "180": 0.667,
+     "210": 0.4543,
+     "240": 0.2833,
+     "270": 0.1547,
+     "290": 0.0995
     }
    },
    {
     "slugs": [
      "ayo-dosunmu-20000117",
-     "miles-bridges-19980321",
-     "jrue-holiday-19900612",
+     "isaiah-joe-19990702",
      "shai-gilgeous-alexander-19980712",
+     "ausar-thompson-20030130",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Ayo Dosunmu",
-     "Miles Bridges",
-     "Jrue Holiday",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Ausar Thompson",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 218.5,
+    "p": {
+     "150": 0.8598,
+     "180": 0.6758,
+     "210": 0.4617,
+     "240": 0.282,
+     "270": 0.1485,
+     "290": 0.0963
+    }
+   },
+   {
+    "slugs": [
+     "ayo-dosunmu-20000117",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "walker-kessler-20010726",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ayo Dosunmu",
+     "Isaiah Joe",
+     "Shai Gilgeous-Alexander",
+     "Walker Kessler",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-11-30T02:00Z",
+    "mu": 219.4,
+    "p": {
+     "150": 0.865,
+     "180": 0.6825,
+     "210": 0.4678,
+     "240": 0.2817,
+     "270": 0.1495,
+     "290": 0.0923
+    }
+   },
+   {
+    "slugs": [
+     "trey-murphy-iii-20000618",
+     "darius-garland-20000126",
+     "isaiah-joe-19990702",
+     "shai-gilgeous-alexander-19980712",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Trey Murphy III",
+     "Darius Garland",
+     "Isaiah Joe",
      "Shai Gilgeous-Alexander",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
-    "lock": "2026-11-29T21:00Z",
-    "mu": 206.4,
+    "lock": "2026-11-30T01:30Z",
+    "mu": 217.7,
     "p": {
-     "150": 0.8435,
-     "180": 0.6085,
-     "210": 0.3515,
-     "240": 0.1533,
-     "270": 0.0523,
-     "290": 0.0227
+     "150": 0.8703,
+     "180": 0.6957,
+     "210": 0.4765,
+     "240": 0.2812,
+     "270": 0.1447,
+     "290": 0.0887
     }
    }
   ]
@@ -14506,9 +14018,9 @@
     "spread_home": -3.0,
     "total": 216.5,
     "book": "Pinnacle",
-    "recorded": "2026-11-29T20:13Z",
-    "ml_home": -143,
-    "ml_away": 130
+    "recorded": "2026-11-30T01:28Z",
+    "ml_home": -141,
+    "ml_away": 127
    }
   },
   "MIN@SAC": {
@@ -14520,12 +14032,12 @@
     "recorded": "2026-11-29T00:47Z"
    },
    "odds": {
-    "spread_home": 9.5,
-    "total": 220.5,
+    "spread_home": 10.0,
+    "total": 219.0,
     "book": "Pinnacle",
-    "recorded": "2026-11-29T20:13Z",
-    "ml_home": 292,
-    "ml_away": -357
+    "recorded": "2026-11-30T01:28Z",
+    "ml_home": 319,
+    "ml_away": -396
    }
   }
  },
@@ -14600,6 +14112,7 @@
    "Shaedon Sharpe"
   ],
   "LAC": [
+   "Yanic Konan Niederhauser",
    "Bradley Beal",
    "Jordan Miller"
   ],
