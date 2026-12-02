@@ -7,15 +7,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.904,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
-   "exp": 8.58,
+   "exp": 8.61,
    "sd": 7.36,
-   "raw": 8.18,
-   "hist": 8.25,
+   "raw": 8.2,
+   "hist": 8.28,
    "usesProps": false,
    "estMin": 12,
    "sdMin": 7.4,
@@ -23,7 +23,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "banc, joue 90% des matchs",
@@ -41,7 +41,7 @@
     "tov": 0.32
    },
    "histComps": {
-    "pts": 4.72,
+    "pts": 4.73,
     "tpm": 1.37,
     "reb": 0.74,
     "ast": 0.94,
@@ -56,7 +56,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -102,14 +102,14 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 20.7,
-   "sd": 7.11,
-   "raw": 20.7,
+   "exp": 20.6,
+   "sd": 7.08,
+   "raw": 20.6,
    "hist": 30.69,
    "usesProps": true,
    "estMin": 27.2,
@@ -128,7 +128,7 @@
    "comps": {
     "pts": 8.25,
     "tpm": 0.11,
-    "reb": 6.4,
+    "reb": 6.3,
     "ast": 1.65,
     "stl": 0.0,
     "blk": 1.71,
@@ -179,21 +179,21 @@
     "reb": [
      [
       5.5,
-      0.592,
-      "-170",
-      "+130"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       6.5,
-      0.459,
-      "+105",
-      "-135"
+      0.446,
+      "+110",
+      "-145"
      ],
      [
       7.5,
-      0.335,
-      "+180",
-      "-245"
+      0.323,
+      "+190",
+      "-260"
      ]
     ],
     "ast": [
@@ -212,7 +212,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -260,7 +260,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -390,7 +390,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -439,7 +439,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 1.0,
@@ -506,7 +506,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -554,7 +554,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -600,7 +600,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -683,7 +683,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.5,
@@ -731,7 +731,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -842,7 +842,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -946,15 +946,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 29.55,
+   "exp": 29.65,
    "sd": 17.94,
-   "raw": 28.15,
-   "hist": 28.42,
+   "raw": 28.24,
+   "hist": 28.51,
    "usesProps": false,
    "estMin": 26.4,
    "sdMin": 6.0,
@@ -962,7 +962,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "outsider +4%"
@@ -979,13 +979,13 @@
     "tov": 2.0
    },
    "histComps": {
-    "pts": 13.87,
+    "pts": 13.92,
     "tpm": 1.36,
-    "reb": 5.92,
-    "ast": 3.01,
-    "stl": 1.16,
+    "reb": 5.94,
+    "ast": 3.02,
+    "stl": 1.17,
     "blk": 0.19,
-    "tov": 1.94
+    "tov": 1.95
    }
   },
   "brooks-barnhizer-20020302": {
@@ -994,7 +994,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -1042,7 +1042,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
@@ -1090,7 +1090,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -1139,7 +1139,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.25,
@@ -1187,7 +1187,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -1235,7 +1235,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -1281,15 +1281,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 6.56,
+   "exp": 6.58,
    "sd": 5.79,
-   "raw": 6.56,
-   "hist": 6.31,
+   "raw": 6.58,
+   "hist": 6.33,
    "usesProps": false,
    "estMin": 9.8,
    "sdMin": 3.3,
@@ -1297,7 +1297,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "banc, joue 73% des matchs",
@@ -1315,7 +1315,7 @@
     "tov": 0.14
    },
    "histComps": {
-    "pts": 2.85,
+    "pts": 2.86,
     "tpm": 0.14,
     "reb": 1.36,
     "ast": 0.82,
@@ -1330,7 +1330,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -1378,7 +1378,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -1427,7 +1427,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -1476,7 +1476,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 0.5,
@@ -1522,14 +1522,14 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.52,
-   "sd": 12.86,
-   "raw": 27.52,
+   "exp": 27.72,
+   "sd": 12.96,
+   "raw": 27.72,
    "hist": 30.76,
    "usesProps": true,
    "estMin": 28.6,
@@ -1548,7 +1548,7 @@
    "upside": 0.16,
    "sorare": null,
    "comps": {
-    "pts": 16.21,
+    "pts": 16.43,
     "tpm": 2.45,
     "reb": 3.01,
     "ast": 4.25,
@@ -1569,45 +1569,45 @@
     "pts": [
      [
       13.5,
-      0.653,
-      "-230",
-      "+170"
+      0.665,
+      "-245",
+      "+180"
      ],
      [
       14.5,
-      0.592,
-      "-170",
-      "+130"
+      0.609,
+      "-185",
+      "+140"
      ],
      [
       15.5,
-      0.541,
-      "-135",
-      "+105"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       16.5,
-      0.48,
-      "-105",
-      "-125"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       17.5,
-      0.425,
-      "+120",
-      "-160"
+      0.437,
+      "+115",
+      "-150"
      ],
      [
       18.5,
-      0.375,
-      "+150",
-      "-200"
+      0.384,
+      "+145",
+      "-190"
      ],
      [
       19.5,
-      0.323,
-      "+190",
-      "-260"
+      0.335,
+      "+180",
+      "-245"
      ]
     ],
     "tpm": [
@@ -1646,7 +1646,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 4.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -1721,7 +1721,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
@@ -1770,7 +1770,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -1838,7 +1838,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -1886,7 +1886,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -2005,7 +2005,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2053,7 +2053,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
@@ -2102,7 +2102,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2239,7 +2239,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2287,7 +2287,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2335,7 +2335,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.388,
@@ -2384,7 +2384,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -2433,7 +2433,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2479,7 +2479,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2527,14 +2527,14 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.05,
-   "sd": 11.24,
-   "raw": 27.05,
+   "exp": 27.15,
+   "sd": 11.29,
+   "raw": 27.15,
    "hist": 25.54,
    "usesProps": true,
    "estMin": 30,
@@ -2555,7 +2555,7 @@
     "pts": 12.27,
     "tpm": 2.05,
     "reb": 3.07,
-    "ast": 4.55,
+    "ast": 4.6,
     "stl": 0.89,
     "blk": 0.59,
     "tov": 0.89
@@ -2617,29 +2617,17 @@
     "tpm": [
      [
       1.5,
-      0.609,
-      "-185",
-      "+140"
+      0.602,
+      "-180",
+      "+135"
      ]
     ],
     "ast": [
      [
-      3.5,
-      0.653,
-      "-230",
-      "+170"
-     ],
-     [
       4.5,
-      0.48,
-      "-105",
-      "-125"
-     ],
-     [
-      5.5,
-      0.323,
-      "+190",
-      "-260"
+      0.49,
+      "-110",
+      "-120"
      ]
     ]
    }
@@ -2650,7 +2638,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -2717,7 +2705,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2765,7 +2753,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2813,7 +2801,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.302,
@@ -2862,7 +2850,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -2910,7 +2898,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -2958,7 +2946,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3006,7 +2994,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3131,7 +3119,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
@@ -3180,7 +3168,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3228,7 +3216,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 4.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3311,15 +3299,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
-   "exp": 10.7,
+   "exp": 10.73,
    "sd": 9.8,
-   "raw": 10.7,
-   "hist": 10.29,
+   "raw": 10.73,
+   "hist": 10.32,
    "usesProps": false,
    "estMin": 16,
    "sdMin": 8.7,
@@ -3327,7 +3315,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "banc, joue 65% des matchs",
@@ -3345,7 +3333,7 @@
     "tov": 0.29
    },
    "histComps": {
-    "pts": 4.99,
+    "pts": 5.0,
     "tpm": 1.0,
     "reb": 1.0,
     "ast": 0.28,
@@ -3360,7 +3348,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3409,7 +3397,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3457,7 +3445,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -3567,7 +3555,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -3617,7 +3605,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -3665,7 +3653,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.5,
@@ -3713,7 +3701,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -3762,7 +3750,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -3878,7 +3866,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -3926,7 +3914,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.388,
@@ -3975,15 +3963,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.5,
    "pctSrc": "RotoWire : titulaire probable (Ques), probabilité affichée 50%",
-   "exp": 26.48,
+   "exp": 26.57,
    "sd": 15.41,
-   "raw": 25.22,
-   "hist": 25.46,
+   "raw": 25.3,
+   "hist": 25.55,
    "usesProps": false,
    "estMin": 28.6,
    "sdMin": 4.3,
@@ -3991,7 +3979,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "outsider +4%"
@@ -4008,11 +3996,11 @@
     "tov": 1.83
    },
    "histComps": {
-    "pts": 13.52,
+    "pts": 13.57,
     "tpm": 1.68,
-    "reb": 4.35,
-    "ast": 3.07,
-    "stl": 0.89,
+    "reb": 4.36,
+    "ast": 3.08,
+    "stl": 0.9,
     "blk": 0.1,
     "tov": 1.78
    }
@@ -4023,7 +4011,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -4069,7 +4057,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -4144,7 +4132,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -4193,7 +4181,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -4323,7 +4311,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
@@ -4372,7 +4360,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -4420,7 +4408,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -4468,15 +4456,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 4.34,
+   "exp": 4.35,
    "sd": 3.82,
-   "raw": 4.34,
-   "hist": 4.17,
+   "raw": 4.35,
+   "hist": 4.19,
    "usesProps": false,
    "estMin": 11.6,
    "sdMin": 5.8,
@@ -4484,7 +4472,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "banc, joue 47% des matchs",
@@ -4504,7 +4492,7 @@
    "histComps": {
     "pts": 1.47,
     "tpm": 0.0,
-    "reb": 1.83,
+    "reb": 1.84,
     "ast": 0.49,
     "stl": 0.24,
     "blk": 0.13,
@@ -4517,7 +4505,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -4565,7 +4553,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -4613,7 +4601,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -4662,7 +4650,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -4710,7 +4698,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -4759,7 +4747,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -4808,7 +4796,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.5,
@@ -4856,7 +4844,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.388,
@@ -4904,7 +4892,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -5059,7 +5047,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -5108,15 +5096,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 17.46,
+   "exp": 17.52,
    "sd": 15.54,
-   "raw": 17.46,
-   "hist": 16.79,
+   "raw": 17.52,
+   "hist": 16.84,
    "usesProps": false,
    "estMin": 16,
    "sdMin": 8.2,
@@ -5124,7 +5112,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "RotoWire Out",
@@ -5142,11 +5130,11 @@
     "tov": 1.35
    },
    "histComps": {
-    "pts": 8.87,
-    "tpm": 1.21,
-    "reb": 2.22,
-    "ast": 2.73,
-    "stl": 0.91,
+    "pts": 8.9,
+    "tpm": 1.22,
+    "reb": 2.23,
+    "ast": 2.74,
+    "stl": 0.92,
     "blk": 0.0,
     "tov": 1.31
    }
@@ -5157,7 +5145,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -5205,7 +5193,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -5253,15 +5241,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 38.44,
+   "exp": 38.56,
    "sd": 23.83,
-   "raw": 38.44,
-   "hist": 36.96,
+   "raw": 38.56,
+   "hist": 37.08,
    "usesProps": false,
    "estMin": 29,
    "sdMin": 4.3,
@@ -5269,7 +5257,7 @@
    "starter": true,
    "promoted": true,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "PROMU titulaire",
@@ -5287,12 +5275,12 @@
     "tov": 1.1
    },
    "histComps": {
-    "pts": 14.84,
-    "tpm": 1.54,
-    "reb": 9.61,
+    "pts": 14.89,
+    "tpm": 1.55,
+    "reb": 9.64,
     "ast": 2.02,
     "stl": 0.95,
-    "blk": 1.78,
+    "blk": 1.79,
     "tov": 1.07
    }
   },
@@ -5302,7 +5290,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -5420,7 +5408,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -5505,7 +5493,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.5,
@@ -5553,7 +5541,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
@@ -5601,15 +5589,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 26.04,
+   "exp": 26.12,
    "sd": 14.32,
-   "raw": 26.04,
-   "hist": 25.04,
+   "raw": 26.12,
+   "hist": 25.12,
    "usesProps": false,
    "estMin": 30.6,
    "sdMin": 3.5,
@@ -5617,7 +5605,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 0.987,
    "reasons": [
     "outsider +4%"
@@ -5634,12 +5622,12 @@
     "tov": 1.7
    },
    "histComps": {
-    "pts": 14.06,
-    "tpm": 2.0,
-    "reb": 4.62,
-    "ast": 2.0,
-    "stl": 0.6,
-    "blk": 0.6,
+    "pts": 14.11,
+    "tpm": 2.01,
+    "reb": 4.64,
+    "ast": 2.01,
+    "stl": 0.61,
+    "blk": 0.61,
     "tov": 1.61
    }
   },
@@ -5649,7 +5637,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
@@ -5699,7 +5687,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -5747,7 +5735,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -5795,7 +5783,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.904,
@@ -5844,7 +5832,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -5893,7 +5881,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -5939,7 +5927,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 0.5,
@@ -5985,7 +5973,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -6045,7 +6033,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 1.0,
@@ -6188,7 +6176,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -6325,7 +6313,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 0.56,
@@ -6374,7 +6362,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -6422,7 +6410,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -6519,7 +6507,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.15,
    "pct": 1.0,
@@ -6629,15 +6617,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 24.82,
+   "exp": 24.9,
    "sd": 14.51,
-   "raw": 24.82,
-   "hist": 23.86,
+   "raw": 24.9,
+   "hist": 23.94,
    "usesProps": false,
    "estMin": 25.4,
    "sdMin": 4.5,
@@ -6645,7 +6633,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "RotoWire Out",
@@ -6663,12 +6651,12 @@
     "tov": 2.09
    },
    "histComps": {
-    "pts": 7.93,
+    "pts": 7.95,
     "tpm": 1.45,
-    "reb": 6.66,
-    "ast": 2.61,
+    "reb": 6.69,
+    "ast": 2.62,
     "stl": 0.39,
-    "blk": 1.83,
+    "blk": 1.84,
     "tov": 2.03
    }
   },
@@ -6678,7 +6666,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -6737,15 +6725,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 11.3,
+   "exp": 11.34,
    "sd": 7.82,
-   "raw": 11.3,
-   "hist": 10.87,
+   "raw": 11.34,
+   "hist": 10.9,
    "usesProps": false,
    "estMin": 19.4,
    "sdMin": 6.2,
@@ -6753,7 +6741,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "outsider +4%"
@@ -6770,9 +6758,9 @@
     "tov": 0.95
    },
    "histComps": {
-    "pts": 5.33,
+    "pts": 5.35,
     "tpm": 0.64,
-    "reb": 3.58,
+    "reb": 3.59,
     "ast": 0.64,
     "stl": 0.27,
     "blk": 0.18,
@@ -6785,7 +6773,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -6915,14 +6903,14 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 19.99,
-   "sd": 7.93,
-   "raw": 19.99,
+   "exp": 20.29,
+   "sd": 8.04,
+   "raw": 20.29,
    "hist": 25.16,
    "usesProps": true,
    "estMin": 26.6,
@@ -6934,7 +6922,7 @@
    "pace": 0.977,
    "blow": 1.006,
    "reasons": [
-    "props -19% vs historique",
+    "props -18% vs historique",
     "petit total -2%"
    ],
    "upside": 0.235,
@@ -6942,7 +6930,7 @@
    "comps": {
     "pts": 9.42,
     "tpm": 0.31,
-    "reb": 6.9,
+    "reb": 7.2,
     "ast": 2.35,
     "stl": 0.51,
     "blk": 1.02,
@@ -6993,21 +6981,21 @@
     "reb": [
      [
       5.5,
-      0.665,
-      "-245",
-      "+180"
+      0.702,
+      "-295",
+      "+215"
      ],
      [
       6.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       7.5,
-      0.408,
-      "+130",
-      "-170"
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -7018,7 +7006,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -7066,7 +7054,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.15,
    "pct": 0.732,
@@ -7115,7 +7103,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -7161,7 +7149,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -7274,7 +7262,7 @@
    "opp": "OKC",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.0,
@@ -7323,15 +7311,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 23.52,
+   "exp": 23.59,
    "sd": 17.71,
-   "raw": 23.52,
-   "hist": 22.61,
+   "raw": 23.59,
+   "hist": 22.69,
    "usesProps": false,
    "estMin": 21.4,
    "sdMin": 10.4,
@@ -7339,7 +7327,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "banc, joue 39% des matchs",
@@ -7357,13 +7345,13 @@
     "tov": 0.52
    },
    "histComps": {
-    "pts": 9.55,
-    "tpm": 2.01,
-    "reb": 3.69,
-    "ast": 3.35,
-    "stl": 0.5,
+    "pts": 9.58,
+    "tpm": 2.02,
+    "reb": 3.7,
+    "ast": 3.36,
+    "stl": 0.51,
     "blk": 0.34,
-    "tov": 0.5
+    "tov": 0.51
    }
   },
   "p-j-washington-19980823": {
@@ -7372,7 +7360,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -7447,7 +7435,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.5,
@@ -7495,14 +7483,14 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 24.49,
-   "sd": 10.34,
-   "raw": 23.32,
+   "exp": 24.39,
+   "sd": 10.3,
+   "raw": 23.23,
    "hist": 22.43,
    "usesProps": true,
    "estMin": 29,
@@ -7521,9 +7509,9 @@
    "sorare": 22.75,
    "comps": {
     "pts": 13.43,
-    "tpm": 2.3,
+    "tpm": 2.35,
     "reb": 2.37,
-    "ast": 4.45,
+    "ast": 4.4,
     "stl": 0.49,
     "blk": 0.1,
     "tov": 1.58
@@ -7585,35 +7573,23 @@
     "tpm": [
      [
       1.5,
-      0.665,
-      "-245",
-      "+180"
+      0.671,
+      "-250",
+      "+185"
      ],
      [
       2.5,
-      0.417,
-      "+125",
-      "-165"
+      0.425,
+      "+120",
+      "-160"
      ]
     ],
     "ast": [
      [
-      3.5,
-      0.633,
-      "-210",
-      "+155"
-     ],
-     [
       4.5,
-      0.459,
-      "+105",
-      "-135"
-     ],
-     [
-      5.5,
-      0.303,
-      "+210",
-      "-290"
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -7624,7 +7600,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -7673,7 +7649,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -7719,7 +7695,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -7768,7 +7744,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
@@ -7817,7 +7793,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -7866,7 +7842,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.904,
@@ -7916,15 +7892,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 30.93,
+   "exp": 31.03,
    "sd": 18.93,
-   "raw": 29.46,
-   "hist": 29.74,
+   "raw": 29.55,
+   "hist": 29.84,
    "usesProps": false,
    "estMin": 29.2,
    "sdMin": 5.8,
@@ -7932,7 +7908,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 1.014,
    "reasons": [
     "outsider +4%"
@@ -7949,13 +7925,13 @@
     "tov": 2.35
    },
    "histComps": {
-    "pts": 12.66,
-    "tpm": 2.18,
-    "reb": 5.19,
-    "ast": 4.26,
+    "pts": 12.7,
+    "tpm": 2.19,
+    "reb": 5.21,
+    "ast": 4.27,
     "stl": 1.66,
     "blk": 0.2,
-    "tov": 2.28
+    "tov": 2.29
    }
   },
   "saddiq-bey-19990409": {
@@ -7964,7 +7940,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8012,7 +7988,7 @@
    "opp": "CHA",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8060,7 +8036,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -8106,7 +8082,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -8155,7 +8131,7 @@
    "opp": "BKN",
    "game": "BKN@OKC:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 4.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8303,7 +8279,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -8352,7 +8328,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -8401,7 +8377,7 @@
    "opp": "BOS",
    "game": "CHA@BOS:2026-12-02",
    "tip": "2026-12-03T00:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -8451,7 +8427,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -8500,7 +8476,7 @@
    "opp": "MEM",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -8549,7 +8525,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8597,7 +8573,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8643,7 +8619,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 0.75,
@@ -8691,7 +8667,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -8758,15 +8734,15 @@
    "opp": "NYK",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 40.86,
+   "exp": 40.99,
    "sd": 25.68,
-   "raw": 38.91,
-   "hist": 39.29,
+   "raw": 39.04,
+   "hist": 39.41,
    "usesProps": false,
    "estMin": 36.4,
    "sdMin": 5.5,
@@ -8774,7 +8750,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.957,
+   "pace": 0.96,
    "blow": 0.987,
    "reasons": [
     "outsider +4%"
@@ -8791,13 +8767,13 @@
     "tov": 3.44
    },
    "histComps": {
-    "pts": 23.7,
-    "tpm": 2.73,
-    "reb": 4.2,
-    "ast": 5.14,
+    "pts": 23.77,
+    "tpm": 2.74,
+    "reb": 4.21,
+    "ast": 5.16,
     "stl": 1.26,
     "blk": 0.31,
-    "tov": 3.25
+    "tov": 3.26
    }
   },
   "tyus-jones-19960510": {
@@ -8806,7 +8782,7 @@
    "opp": "PHI",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
@@ -8854,7 +8830,7 @@
    "opp": "TOR",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 5.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -8902,7 +8878,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -8948,7 +8924,7 @@
    "opp": "DAL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9015,7 +8991,7 @@
    "opp": "LAL",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.15,
    "pct": 0.5,
@@ -9064,7 +9040,7 @@
    "opp": "ORL",
    "game": "ORL@DAL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9123,7 +9099,7 @@
    "opp": "PHX",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -9172,7 +9148,7 @@
    "opp": "NOP",
    "game": "LAL@NOP:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9218,7 +9194,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9266,7 +9242,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.56,
@@ -9315,7 +9291,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -9363,7 +9339,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9411,7 +9387,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.56,
@@ -9459,7 +9435,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -9507,7 +9483,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9556,7 +9532,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9605,7 +9581,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -9653,7 +9629,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.56,
@@ -9702,7 +9678,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.0,
@@ -9751,7 +9727,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -9799,7 +9775,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -9847,7 +9823,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.818,
@@ -9895,7 +9871,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -9945,7 +9921,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -9993,7 +9969,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10042,7 +10018,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -10091,7 +10067,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 0.5,
@@ -10139,7 +10115,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -10187,7 +10163,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -10235,7 +10211,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10284,7 +10260,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -10333,7 +10309,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -10381,7 +10357,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10429,7 +10405,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10478,7 +10454,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10526,7 +10502,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.646,
@@ -10575,7 +10551,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.1,
    "pct": 0.302,
@@ -10623,7 +10599,7 @@
    "opp": "ATL",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
@@ -10672,7 +10648,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10721,7 +10697,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -10770,7 +10746,7 @@
    "opp": "DEN",
    "game": "DEN@PHI:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10818,7 +10794,7 @@
    "opp": "DET",
    "game": "MEM@DET:2026-12-02",
    "tip": "2026-12-03T00:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -10868,7 +10844,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -10916,7 +10892,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -10966,7 +10942,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.5,
@@ -11016,15 +10992,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 15.16,
+   "exp": 15.21,
    "sd": 8.6,
-   "raw": 15.16,
-   "hist": 15.16,
+   "raw": 15.21,
+   "hist": 15.21,
    "usesProps": false,
    "estMin": 15.6,
    "sdMin": 4.5,
@@ -11032,7 +11008,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "RotoWire Out"
@@ -11049,13 +11025,13 @@
     "tov": 1.29
    },
    "histComps": {
-    "pts": 2.43,
+    "pts": 2.44,
     "tpm": 0.23,
-    "reb": 7.94,
+    "reb": 7.96,
     "ast": 0.88,
     "stl": 0.55,
     "blk": 0.88,
-    "tov": 1.32
+    "tov": 1.33
    }
   },
   "asa-newell-20051005": {
@@ -11064,7 +11040,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -11112,7 +11088,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -11161,7 +11137,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -11211,7 +11187,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -11260,7 +11236,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.5,
@@ -11309,7 +11285,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.0,
@@ -11357,7 +11333,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -11407,7 +11383,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -11455,7 +11431,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -11505,7 +11481,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
@@ -11554,7 +11530,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.15,
    "pct": 1.0,
@@ -11603,7 +11579,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -11652,7 +11628,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -11700,7 +11676,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -11748,7 +11724,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
@@ -11797,7 +11773,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -11847,7 +11823,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
@@ -11896,7 +11872,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -11945,7 +11921,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
@@ -11995,7 +11971,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -12044,7 +12020,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.15,
    "pct": 1.0,
@@ -12094,7 +12070,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -12144,7 +12120,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -12192,7 +12168,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
@@ -12241,7 +12217,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -12291,7 +12267,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.216,
@@ -12339,15 +12315,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
-   "exp": 17.72,
+   "exp": 17.78,
    "sd": 12.62,
-   "raw": 17.72,
-   "hist": 17.72,
+   "raw": 17.78,
+   "hist": 17.78,
    "usesProps": false,
    "estMin": 15,
    "sdMin": 6.4,
@@ -12355,7 +12331,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "banc, joue 65% des matchs",
@@ -12373,13 +12349,13 @@
     "tov": 1.42
    },
    "histComps": {
-    "pts": 5.98,
+    "pts": 6.0,
     "tpm": 0.0,
-    "reb": 6.15,
+    "reb": 6.17,
     "ast": 0.33,
     "stl": 0.48,
-    "blk": 1.78,
-    "tov": 1.45
+    "blk": 1.79,
+    "tov": 1.46
    }
   },
   "jamison-battle-20010510": {
@@ -12388,7 +12364,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
@@ -12438,7 +12414,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -12487,7 +12463,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -12536,7 +12512,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -12584,7 +12560,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -12633,7 +12609,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -12681,15 +12657,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
-   "exp": 16.29,
+   "exp": 16.34,
    "sd": 13.07,
-   "raw": 16.29,
-   "hist": 16.29,
+   "raw": 16.34,
+   "hist": 16.34,
    "usesProps": false,
    "estMin": 17.2,
    "sdMin": 5.9,
@@ -12697,7 +12673,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "banc, joue 90% des matchs",
@@ -12715,13 +12691,13 @@
     "tov": 0.91
    },
    "histComps": {
-    "pts": 8.14,
-    "tpm": 1.73,
-    "reb": 1.73,
-    "ast": 2.81,
+    "pts": 8.17,
+    "tpm": 1.74,
+    "reb": 1.74,
+    "ast": 2.82,
     "stl": 0.4,
     "blk": 0.27,
-    "tov": 0.93
+    "tov": 0.94
    }
   },
   "josh-hart-19950306": {
@@ -12730,15 +12706,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 27.33,
+   "exp": 27.41,
    "sd": 15.28,
-   "raw": 27.33,
-   "hist": 27.33,
+   "raw": 27.41,
+   "hist": 27.41,
    "usesProps": false,
    "estMin": 34.8,
    "sdMin": 4.9,
@@ -12746,7 +12722,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 0.987,
    "reasons": [
     "RotoWire Out"
@@ -12763,10 +12739,10 @@
     "tov": 1.57
    },
    "histComps": {
-    "pts": 6.83,
+    "pts": 6.85,
     "tpm": 0.9,
-    "reb": 7.28,
-    "ast": 6.15,
+    "reb": 7.3,
+    "ast": 6.17,
     "stl": 1.35,
     "blk": 0.22,
     "tov": 1.57
@@ -12778,15 +12754,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 5.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 51.02,
+   "exp": 51.17,
    "sd": 24.75,
-   "raw": 46.38,
-   "hist": 51.02,
+   "raw": 46.52,
+   "hist": 51.17,
    "usesProps": false,
    "estMin": 32.8,
    "sdMin": 3.2,
@@ -12794,7 +12770,7 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 0.987,
    "reasons": [
     "back-to-back"
@@ -12811,13 +12787,13 @@
     "tov": 2.46
    },
    "histComps": {
-    "pts": 20.84,
-    "tpm": 1.98,
-    "reb": 12.07,
-    "ast": 5.19,
+    "pts": 20.9,
+    "tpm": 1.99,
+    "reb": 12.11,
+    "ast": 5.2,
     "stl": 0.95,
     "blk": 1.13,
-    "tov": 2.45
+    "tov": 2.46
    }
   },
   "kingston-flemings-20070103": {
@@ -12826,7 +12802,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -12874,7 +12850,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -12922,7 +12898,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -12971,7 +12947,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13020,7 +12996,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -13070,7 +13046,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -13119,15 +13095,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 23.77,
+   "exp": 23.85,
    "sd": 12.33,
-   "raw": 22.64,
-   "hist": 23.77,
+   "raw": 22.71,
+   "hist": 23.85,
    "usesProps": false,
    "estMin": 31.6,
    "sdMin": 4.7,
@@ -13135,7 +13111,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 0.987,
    "reasons": [
     "back-to-back"
@@ -13152,9 +13128,9 @@
     "tov": 0.94
    },
    "histComps": {
-    "pts": 13.26,
-    "tpm": 2.71,
-    "reb": 2.5,
+    "pts": 13.3,
+    "tpm": 2.72,
+    "reb": 2.51,
     "ast": 1.88,
     "stl": 0.84,
     "blk": 0.1,
@@ -13167,7 +13143,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13215,7 +13191,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -13263,7 +13239,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.388,
@@ -13313,7 +13289,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13362,15 +13338,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 28.07,
+   "exp": 28.15,
    "sd": 15.31,
-   "raw": 26.73,
-   "hist": 28.07,
+   "raw": 26.81,
+   "hist": 28.15,
    "usesProps": false,
    "estMin": 34.2,
    "sdMin": 3.1,
@@ -13378,7 +13354,7 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 0.987,
    "reasons": [
     "back-to-back"
@@ -13395,13 +13371,13 @@
     "tov": 1.91
    },
    "histComps": {
-    "pts": 13.83,
+    "pts": 13.88,
     "tpm": 1.59,
-    "reb": 4.54,
-    "ast": 3.17,
+    "reb": 4.55,
+    "ast": 3.18,
     "stl": 1.06,
     "blk": 0.53,
-    "tov": 1.9
+    "tov": 1.91
    }
   },
   "miles-bridges-19980321": {
@@ -13410,7 +13386,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.15,
    "pct": 1.0,
@@ -13458,15 +13434,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.732,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 10.33,
+   "exp": 10.36,
    "sd": 7.7,
-   "raw": 9.83,
-   "hist": 10.33,
+   "raw": 9.87,
+   "hist": 10.36,
    "usesProps": false,
    "estMin": 13.6,
    "sdMin": 6.1,
@@ -13474,7 +13450,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "banc, joue 73% des matchs",
@@ -13492,8 +13468,8 @@
     "tov": 0.16
    },
    "histComps": {
-    "pts": 5.52,
-    "tpm": 1.44,
+    "pts": 5.54,
+    "tpm": 1.45,
     "reb": 0.72,
     "ast": 0.72,
     "stl": 0.24,
@@ -13507,15 +13483,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 5.84,
+   "exp": 5.86,
    "sd": 5.68,
-   "raw": 5.84,
-   "hist": 5.84,
+   "raw": 5.86,
+   "hist": 5.86,
    "usesProps": false,
    "estMin": 7.8,
    "sdMin": 6.3,
@@ -13523,7 +13499,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "banc, joue 56% des matchs",
@@ -13543,8 +13519,8 @@
    "histComps": {
     "pts": 1.91,
     "tpm": 0.29,
-    "reb": 1.41,
-    "ast": 0.99,
+    "reb": 1.42,
+    "ast": 1.0,
     "stl": 0.07,
     "blk": 0.29,
     "tov": 0.29
@@ -13556,7 +13532,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13604,15 +13580,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 36.64,
+   "exp": 36.76,
    "sd": 17.84,
-   "raw": 33.31,
-   "hist": 36.64,
+   "raw": 33.42,
+   "hist": 36.76,
    "usesProps": false,
    "estMin": 37.2,
    "sdMin": 4.9,
@@ -13620,7 +13596,7 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 0.987,
    "reasons": [
     "back-to-back"
@@ -13637,11 +13613,11 @@
     "tov": 1.74
    },
    "histComps": {
-    "pts": 16.88,
-    "tpm": 1.94,
-    "reb": 5.2,
+    "pts": 16.93,
+    "tpm": 1.95,
+    "reb": 5.21,
     "ast": 1.52,
-    "stl": 1.94,
+    "stl": 1.95,
     "blk": 1.19,
     "tov": 1.74
    }
@@ -13652,7 +13628,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13700,7 +13676,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13748,15 +13724,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.732,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 11.83,
+   "exp": 11.87,
    "sd": 8.61,
-   "raw": 11.27,
-   "hist": 11.83,
+   "raw": 11.3,
+   "hist": 11.87,
    "usesProps": false,
    "estMin": 15.6,
    "sdMin": 6.4,
@@ -13764,7 +13740,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "banc, joue 73% des matchs",
@@ -13782,7 +13758,7 @@
     "tov": 0.43
    },
    "histComps": {
-    "pts": 6.06,
+    "pts": 6.08,
     "tpm": 0.89,
     "reb": 1.48,
     "ast": 1.19,
@@ -13797,7 +13773,7 @@
    "opp": "SAC",
    "game": "SAC@PHX:2026-12-02",
    "tip": "2026-12-03T02:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
@@ -13845,7 +13821,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -13893,7 +13869,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -13943,7 +13919,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -13992,7 +13968,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -14041,7 +14017,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 4.5,
    "bonus": 0.0,
    "pct": 0.5,
@@ -14091,7 +14067,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -14140,7 +14116,7 @@
    "opp": "SAS",
    "game": "TOR@SAS:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
@@ -14191,15 +14167,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 7.17,
+   "exp": 7.19,
    "sd": 4.81,
-   "raw": 7.17,
-   "hist": 7.17,
+   "raw": 7.19,
+   "hist": 7.19,
    "usesProps": false,
    "estMin": 9.6,
    "sdMin": 3.4,
@@ -14207,7 +14183,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "back-to-back"
@@ -14224,9 +14200,9 @@
     "tov": 0.54
    },
    "histComps": {
-    "pts": 2.86,
+    "pts": 2.87,
     "tpm": 0.24,
-    "reb": 1.42,
+    "reb": 1.43,
     "ast": 1.99,
     "stl": 0.15,
     "blk": 0.0,
@@ -14239,7 +14215,7 @@
    "opp": "MIN",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -14288,7 +14264,7 @@
    "opp": "IND",
    "game": "IND@ATL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
@@ -14337,7 +14313,7 @@
    "opp": "LAC",
    "game": "MIN@LAC:2026-12-02",
    "tip": "2026-12-03T03:30Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.56,
@@ -14387,15 +14363,15 @@
    "opp": "MIL",
    "game": "NYK@MIL:2026-12-02",
    "tip": "2026-12-03T01:00Z",
-   "recorded": "2026-12-02T08:12Z",
+   "recorded": "2026-12-02T08:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 6.15,
+   "exp": 6.17,
    "sd": 4.7,
-   "raw": 6.15,
-   "hist": 6.15,
+   "raw": 6.17,
+   "hist": 6.17,
    "usesProps": false,
    "estMin": 8.6,
    "sdMin": 3.3,
@@ -14403,7 +14379,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.01,
+   "pace": 1.013,
    "blow": 1.014,
    "reasons": [
     "RotoWire Out"
@@ -14420,7 +14396,7 @@
     "tov": 0.3
    },
    "histComps": {
-    "pts": 3.93,
+    "pts": 3.95,
     "tpm": 0.41,
     "reb": 1.14,
     "ast": 0.31,
@@ -14431,7 +14407,7 @@
   }
  },
  "teams": {
-  "recorded": "2026-12-02T08:12Z",
+  "recorded": "2026-12-02T08:23Z",
   "list": [
    {
     "slugs": [
@@ -14452,12 +14428,66 @@
     "lock": "2026-12-03T00:00Z",
     "mu": 232.0,
     "p": {
-     "150": 0.9192,
-     "180": 0.7973,
-     "210": 0.6167,
-     "240": 0.4303,
-     "270": 0.2612,
-     "290": 0.1852
+     "150": 0.9217,
+     "180": 0.8008,
+     "210": 0.6235,
+     "240": 0.4323,
+     "270": 0.2642,
+     "290": 0.1792
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "donovan-clingan-20040223",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Donovan Clingan",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 232.8,
+    "p": {
+     "150": 0.9267,
+     "180": 0.8083,
+     "210": 0.6297,
+     "240": 0.4312,
+     "270": 0.2643,
+     "290": 0.1827
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "donovan-clingan-20040223",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Donovan Clingan",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 232.9,
+    "p": {
+     "150": 0.9308,
+     "180": 0.8088,
+     "210": 0.6295,
+     "240": 0.429,
+     "270": 0.2632,
+     "290": 0.1818
     }
    },
    {
@@ -14479,66 +14509,12 @@
     "lock": "2026-12-03T00:00Z",
     "mu": 232.1,
     "p": {
-     "150": 0.924,
-     "180": 0.797,
-     "210": 0.6268,
-     "240": 0.4262,
-     "270": 0.2597,
-     "290": 0.1755
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 232.8,
-    "p": {
-     "150": 0.93,
-     "180": 0.8095,
-     "210": 0.6292,
-     "240": 0.426,
-     "270": 0.2597,
-     "290": 0.1788
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "donovan-clingan-20040223",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Donovan Clingan",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 232.7,
-    "p": {
-     "150": 0.9248,
-     "180": 0.807,
-     "210": 0.6283,
-     "240": 0.4247,
-     "270": 0.2623,
-     "290": 0.1788
+     "150": 0.9213,
+     "180": 0.8052,
+     "210": 0.624,
+     "240": 0.4248,
+     "270": 0.2472,
+     "290": 0.1632
     }
    },
    {
@@ -14558,14 +14534,14 @@
     ],
     "stars": 17.0,
     "lock": "2026-12-03T00:00Z",
-    "mu": 232.1,
+    "mu": 232.2,
     "p": {
      "150": 0.9232,
-     "180": 0.805,
-     "210": 0.617,
-     "240": 0.4232,
-     "270": 0.2625,
-     "290": 0.1778
+     "180": 0.8058,
+     "210": 0.6177,
+     "240": 0.4237,
+     "270": 0.263,
+     "290": 0.1782
     }
    },
    {
@@ -14585,41 +14561,14 @@
     ],
     "stars": 17.0,
     "lock": "2026-12-03T00:00Z",
-    "mu": 231.9,
+    "mu": 232.0,
     "p": {
-     "150": 0.9207,
-     "180": 0.7928,
-     "210": 0.6033,
-     "240": 0.4127,
-     "270": 0.2598,
-     "290": 0.1795
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "precious-achiuwa-19990919",
-     "anthony-davis-19930311",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Precious Achiuwa",
-     "Anthony Davis",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.2,
-    "p": {
-     "150": 0.9255,
-     "180": 0.7923,
-     "210": 0.6098,
-     "240": 0.412,
-     "270": 0.2378,
-     "290": 0.155
+     "150": 0.9228,
+     "180": 0.7957,
+     "210": 0.6075,
+     "240": 0.4155,
+     "270": 0.2557,
+     "290": 0.1773
     }
    },
    {
@@ -14641,53 +14590,53 @@
     "lock": "2026-12-03T00:00Z",
     "mu": 230.6,
     "p": {
-     "150": 0.9167,
-     "180": 0.7863,
-     "210": 0.6012,
-     "240": 0.4088,
-     "270": 0.2468,
-     "290": 0.1715
+     "150": 0.9173,
+     "180": 0.7872,
+     "210": 0.5993,
+     "240": 0.4102,
+     "270": 0.2462,
+     "290": 0.1725
     }
    },
    {
     "slugs": [
-     "matas-buzelis-20041013",
+     "isaiah-joe-19990702",
      "kelel-ware-20040420",
+     "matas-buzelis-20041013",
+     "victor-wembanyama-20040104",
+     "karl-anthony-towns-19951115"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Matas Buzelis",
+     "Victor Wembanyama",
+     "Karl-Anthony Towns"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.1,
+    "p": {
+     "150": 0.9208,
+     "180": 0.7858,
+     "210": 0.6037,
+     "240": 0.4063,
+     "270": 0.2395,
+     "290": 0.1603
+    }
+   },
+   {
+    "slugs": [
+     "kelel-ware-20040420",
+     "matas-buzelis-20041013",
      "jalen-smith-20000316",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Matas Buzelis",
      "Kel'el Ware",
-     "Jalen Smith",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 229.3,
-    "p": {
-     "150": 0.9128,
-     "180": 0.7818,
-     "210": 0.5957,
-     "240": 0.4055,
-     "270": 0.2493,
-     "290": 0.164
-    }
-   },
-   {
-    "slugs": [
-     "matas-buzelis-20041013",
-     "precious-achiuwa-19990919",
-     "donovan-mitchell-19960907",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
      "Matas Buzelis",
-     "Precious Achiuwa",
-     "Donovan Mitchell",
+     "Jalen Smith",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
@@ -14695,39 +14644,93 @@
     "lock": "2026-12-03T01:00Z",
     "mu": 229.4,
     "p": {
-     "150": 0.9157,
-     "180": 0.7858,
-     "210": 0.5992,
-     "240": 0.4047,
-     "270": 0.251,
-     "290": 0.1742
+     "150": 0.9082,
+     "180": 0.7825,
+     "210": 0.594,
+     "240": 0.4052,
+     "270": 0.2395,
+     "290": 0.163
     }
    },
    {
     "slugs": [
-     "matas-buzelis-20041013",
      "kelel-ware-20040420",
      "jalen-smith-20000316",
+     "tyler-herro-20000120",
+     "donovan-clingan-20040223",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kel'el Ware",
+     "Jalen Smith",
+     "Tyler Herro",
+     "Donovan Clingan",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 228.6,
+    "p": {
+     "150": 0.917,
+     "180": 0.7815,
+     "210": 0.5995,
+     "240": 0.405,
+     "270": 0.2485,
+     "290": 0.167
+    }
+   },
+   {
+    "slugs": [
+     "kelel-ware-20040420",
+     "precious-achiuwa-19990919",
+     "donovan-mitchell-19960907",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kel'el Ware",
+     "Precious Achiuwa",
+     "Donovan Mitchell",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 230.3,
+    "p": {
+     "150": 0.9162,
+     "180": 0.7928,
+     "210": 0.6105,
+     "240": 0.4047,
+     "270": 0.2482,
+     "290": 0.1662
+    }
+   },
+   {
+    "slugs": [
+     "tyler-herro-20000120",
+     "precious-achiuwa-19990919",
+     "donovan-clingan-20040223",
      "donovan-mitchell-19960907",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Matas Buzelis",
-     "Kel'el Ware",
-     "Jalen Smith",
+     "Tyler Herro",
+     "Precious Achiuwa",
+     "Donovan Clingan",
      "Donovan Mitchell",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
     "lock": "2026-12-03T01:00Z",
-    "mu": 229.5,
+    "mu": 228.6,
     "p": {
-     "150": 0.9132,
-     "180": 0.7812,
-     "210": 0.5955,
-     "240": 0.403,
-     "270": 0.2412,
-     "290": 0.1598
+     "150": 0.9125,
+     "180": 0.7827,
+     "210": 0.598,
+     "240": 0.404,
+     "270": 0.2353,
+     "290": 0.1578
     }
    },
    {
@@ -14747,176 +14750,68 @@
     ],
     "stars": 17.0,
     "lock": "2026-12-03T01:00Z",
-    "mu": 228.1,
+    "mu": 228.2,
     "p": {
-     "150": 0.9215,
-     "180": 0.779,
-     "210": 0.5955,
-     "240": 0.4015,
-     "270": 0.233,
-     "290": 0.156
+     "150": 0.9203,
+     "180": 0.7777,
+     "210": 0.5948,
+     "240": 0.4038,
+     "270": 0.2327,
+     "290": 0.1525
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "klay-thompson-19900208",
+     "donovan-clingan-20040223",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Klay Thompson",
+     "Donovan Clingan",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.0,
+    "p": {
+     "150": 0.9195,
+     "180": 0.7828,
+     "210": 0.5953,
+     "240": 0.4032,
+     "270": 0.2328,
+     "290": 0.1505
     }
    },
    {
     "slugs": [
      "isaiah-joe-19990702",
      "matas-buzelis-20041013",
-     "tyler-herro-20000120",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Matas Buzelis",
-     "Tyler Herro",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 228.2,
-    "p": {
-     "150": 0.9105,
-     "180": 0.7663,
-     "210": 0.5815,
-     "240": 0.4012,
-     "270": 0.2467,
-     "290": 0.1655
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "tyler-herro-20000120",
+     "jalen-smith-20000316",
      "anthony-davis-19930311",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Isaiah Joe",
-     "Kel'el Ware",
-     "Tyler Herro",
+     "Matas Buzelis",
+     "Jalen Smith",
      "Anthony Davis",
      "Victor Wembanyama"
     ],
     "stars": 17.0,
     "lock": "2026-12-03T00:00Z",
-    "mu": 228.8,
+    "mu": 228.3,
     "p": {
-     "150": 0.9205,
-     "180": 0.7823,
-     "210": 0.5945,
-     "240": 0.401,
-     "270": 0.247,
-     "290": 0.169
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "tyler-herro-20000120",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Tyler Herro",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 228.9,
-    "p": {
-     "150": 0.9067,
-     "180": 0.7745,
-     "210": 0.5843,
-     "240": 0.4008,
-     "270": 0.2462,
-     "290": 0.1637
-    }
-   },
-   {
-    "slugs": [
-     "tyler-herro-20000120",
-     "precious-achiuwa-19990919",
-     "donovan-clingan-20040223",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Tyler Herro",
-     "Precious Achiuwa",
-     "Donovan Clingan",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 228.4,
-    "p": {
-     "150": 0.912,
-     "180": 0.7743,
-     "210": 0.5887,
-     "240": 0.4007,
-     "270": 0.2512,
-     "290": 0.162
-    }
-   },
-   {
-    "slugs": [
-     "tyler-herro-20000120",
-     "precious-achiuwa-19990919",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Tyler Herro",
-     "Precious Achiuwa",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 228.5,
-    "p": {
-     "150": 0.9158,
-     "180": 0.7817,
-     "210": 0.5968,
-     "240": 0.3995,
-     "270": 0.2388,
-     "290": 0.1577
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "jalen-smith-20000316",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Jalen Smith",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.2,
-    "p": {
-     "150": 0.9127,
-     "180": 0.7703,
-     "210": 0.59,
-     "240": 0.3993,
-     "270": 0.2402,
-     "290": 0.1625
+     "150": 0.9207,
+     "180": 0.7868,
+     "210": 0.5988,
+     "240": 0.4028,
+     "270": 0.2415,
+     "290": 0.1593
     }
    },
    {
@@ -14938,309 +14833,39 @@
     "lock": "2026-12-03T01:00Z",
     "mu": 228.6,
     "p": {
-     "150": 0.9153,
-     "180": 0.7817,
-     "210": 0.5917,
-     "240": 0.399,
-     "270": 0.243,
-     "290": 0.1617
+     "150": 0.909,
+     "180": 0.7847,
+     "210": 0.5933,
+     "240": 0.4013,
+     "270": 0.2417,
+     "290": 0.1618
     }
    },
    {
     "slugs": [
      "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "devin-booker-19961030",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Devin Booker",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 227.8,
-    "p": {
-     "150": 0.9168,
-     "180": 0.7875,
-     "210": 0.5893,
-     "240": 0.3987,
-     "270": 0.2368,
-     "290": 0.1542
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "klay-thompson-19900208",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Klay Thompson",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.0,
-    "p": {
-     "150": 0.917,
-     "180": 0.7822,
-     "210": 0.6003,
-     "240": 0.3983,
-     "270": 0.2383,
-     "290": 0.1548
-    }
-   },
-   {
-    "slugs": [
-     "kelel-ware-20040420",
      "precious-achiuwa-19990919",
-     "donovan-mitchell-19960907",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kel'el Ware",
-     "Precious Achiuwa",
-     "Donovan Mitchell",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 230.1,
-    "p": {
-     "150": 0.9162,
-     "180": 0.7923,
-     "210": 0.6112,
-     "240": 0.3982,
-     "270": 0.2467,
-     "290": 0.1702
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "jalen-smith-20000316",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Jalen Smith",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.4,
-    "p": {
-     "150": 0.9117,
-     "180": 0.77,
-     "210": 0.5877,
-     "240": 0.398,
-     "270": 0.2428,
-     "290": 0.1578
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "jalen-smith-20000316",
      "anthony-davis-19930311",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Jalen Smith",
-     "Anthony Davis",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.0,
-    "p": {
-     "150": 0.9163,
-     "180": 0.7885,
-     "210": 0.6033,
-     "240": 0.3978,
-     "270": 0.2333,
-     "290": 0.153
-    }
-   },
-   {
-    "slugs": [
-     "jalen-smith-20000316",
-     "precious-achiuwa-19990919",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Jalen Smith",
-     "Precious Achiuwa",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 228.8,
-    "p": {
-     "150": 0.9138,
-     "180": 0.7828,
-     "210": 0.5922,
-     "240": 0.3978,
-     "270": 0.2398,
-     "290": 0.1607
-    }
-   },
-   {
-    "slugs": [
-     "matas-buzelis-20041013",
-     "kelel-ware-20040420",
-     "tyler-herro-20000120",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Matas Buzelis",
-     "Kel'el Ware",
-     "Tyler Herro",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 229.2,
-    "p": {
-     "150": 0.92,
-     "180": 0.785,
-     "210": 0.5953,
-     "240": 0.397,
-     "270": 0.2373,
-     "290": 0.1627
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "precious-achiuwa-19990919",
-     "donovan-mitchell-19960907",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Isaiah Joe",
      "Precious Achiuwa",
-     "Donovan Mitchell",
+     "Anthony Davis",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
-    "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.4,
-    "p": {
-     "150": 0.9122,
-     "180": 0.7778,
-     "210": 0.5938,
-     "240": 0.3963,
-     "270": 0.2362,
-     "290": 0.151
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "jarrett-allen-19980421",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Jarrett Allen",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
     "stars": 17.0,
     "lock": "2026-12-03T00:00Z",
-    "mu": 227.7,
+    "mu": 229.0,
     "p": {
-     "150": 0.9143,
-     "180": 0.7808,
-     "210": 0.593,
-     "240": 0.3953,
-     "270": 0.227,
-     "290": 0.1512
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "miles-bridges-19980321",
-     "donovan-clingan-20040223",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Miles Bridges",
-     "Donovan Clingan",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 230.7,
-    "p": {
-     "150": 0.9242,
-     "180": 0.7957,
-     "210": 0.5962,
-     "240": 0.3942,
-     "270": 0.236,
-     "290": 0.1592
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "tyler-herro-20000120",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Tyler Herro",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.1,
-    "p": {
-     "150": 0.9168,
-     "180": 0.7833,
-     "210": 0.5893,
-     "240": 0.394,
-     "270": 0.2395,
-     "290": 0.1587
+     "150": 0.9105,
+     "180": 0.78,
+     "210": 0.5913,
+     "240": 0.4,
+     "270": 0.2393,
+     "290": 0.1553
     }
    },
    {
@@ -15262,12 +14887,525 @@
     "lock": "2026-12-03T00:00Z",
     "mu": 228.7,
     "p": {
-     "150": 0.916,
-     "180": 0.7827,
-     "210": 0.5973,
-     "240": 0.3938,
+     "150": 0.9075,
+     "180": 0.7763,
+     "210": 0.5887,
+     "240": 0.4,
+     "270": 0.2363,
+     "290": 0.1557
+    }
+   },
+   {
+    "slugs": [
+     "kelel-ware-20040420",
+     "matas-buzelis-20041013",
+     "jalen-smith-20000316",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kel'el Ware",
+     "Matas Buzelis",
+     "Jalen Smith",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 229.6,
+    "p": {
+     "150": 0.9133,
+     "180": 0.7832,
+     "210": 0.5928,
+     "240": 0.3997,
+     "270": 0.2402,
+     "290": 0.163
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "matas-buzelis-20041013",
+     "tyler-herro-20000120",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Matas Buzelis",
+     "Tyler Herro",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.5,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 228.4,
+    "p": {
+     "150": 0.9095,
+     "180": 0.7712,
+     "210": 0.5873,
+     "240": 0.3983,
+     "270": 0.2423,
+     "290": 0.164
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "miles-bridges-19980321",
+     "donovan-clingan-20040223",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Miles Bridges",
+     "Donovan Clingan",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 230.7,
+    "p": {
+     "150": 0.9267,
+     "180": 0.7902,
+     "210": 0.5995,
+     "240": 0.398,
+     "270": 0.2342,
+     "290": 0.1567
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "tyler-herro-20000120",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Tyler Herro",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.5,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.3,
+    "p": {
+     "150": 0.9177,
+     "180": 0.7838,
+     "210": 0.591,
+     "240": 0.3972,
+     "270": 0.2337,
+     "290": 0.1548
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "jalen-smith-20000316",
+     "anthony-davis-19930311",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Jalen Smith",
+     "Anthony Davis",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.1,
+    "p": {
+     "150": 0.9138,
+     "180": 0.7783,
+     "210": 0.5923,
+     "240": 0.3968,
+     "270": 0.2415,
+     "290": 0.1643
+    }
+   },
+   {
+    "slugs": [
+     "matas-buzelis-20041013",
+     "precious-achiuwa-19990919",
+     "donovan-mitchell-19960907",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Matas Buzelis",
+     "Precious Achiuwa",
+     "Donovan Mitchell",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 229.4,
+    "p": {
+     "150": 0.9137,
+     "180": 0.79,
+     "210": 0.5955,
+     "240": 0.396,
+     "270": 0.2375,
+     "290": 0.1565
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "tyler-herro-20000120",
+     "anthony-davis-19930311",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Tyler Herro",
+     "Anthony Davis",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.0,
+    "p": {
+     "150": 0.917,
+     "180": 0.7857,
+     "210": 0.5918,
+     "240": 0.3958,
      "270": 0.2322,
+     "290": 0.1515
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "devin-booker-19961030",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Devin Booker",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 227.8,
+    "p": {
+     "150": 0.9088,
+     "180": 0.772,
+     "210": 0.5837,
+     "240": 0.3957,
+     "270": 0.2442,
+     "290": 0.1668
+    }
+   },
+   {
+    "slugs": [
+     "jalen-smith-20000316",
+     "precious-achiuwa-19990919",
+     "donovan-clingan-20040223",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Smith",
+     "Precious Achiuwa",
+     "Donovan Clingan",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 228.8,
+    "p": {
+     "150": 0.9185,
+     "180": 0.7833,
+     "210": 0.5882,
+     "240": 0.3952,
+     "270": 0.2318,
+     "290": 0.1545
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "matas-buzelis-20041013",
+     "tyler-herro-20000120",
+     "anthony-davis-19930311",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Matas Buzelis",
+     "Tyler Herro",
+     "Anthony Davis",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 228.2,
+    "p": {
+     "150": 0.9188,
+     "180": 0.7808,
+     "210": 0.585,
+     "240": 0.3947,
+     "270": 0.2377,
+     "290": 0.161
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "jalen-smith-20000316",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Jalen Smith",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.5,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.5,
+    "p": {
+     "150": 0.9178,
+     "180": 0.7828,
+     "210": 0.594,
+     "240": 0.3943,
+     "270": 0.2317,
+     "290": 0.1563
+    }
+   },
+   {
+    "slugs": [
+     "kelel-ware-20040420",
+     "matas-buzelis-20041013",
+     "tyler-herro-20000120",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kel'el Ware",
+     "Matas Buzelis",
+     "Tyler Herro",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 229.3,
+    "p": {
+     "150": 0.9113,
+     "180": 0.7717,
+     "210": 0.579,
+     "240": 0.3937,
+     "270": 0.2438,
+     "290": 0.1655
+    }
+   },
+   {
+    "slugs": [
+     "kelel-ware-20040420",
+     "miles-bridges-19980321",
+     "tyler-herro-20000120",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kel'el Ware",
+     "Miles Bridges",
+     "Tyler Herro",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 228.0,
+    "p": {
+     "150": 0.9152,
+     "180": 0.772,
+     "210": 0.5767,
+     "240": 0.3937,
+     "270": 0.2338,
+     "290": 0.1545
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "tyler-herro-20000120",
+     "og-anunoby-19970717",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Tyler Herro",
+     "OG Anunoby",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 228.3,
+    "p": {
+     "150": 0.9213,
+     "180": 0.7825,
+     "210": 0.5863,
+     "240": 0.3935,
+     "270": 0.2357,
+     "290": 0.1627
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "walker-kessler-20010726",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Walker Kessler",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 228.6,
+    "p": {
+     "150": 0.9165,
+     "180": 0.7747,
+     "210": 0.586,
+     "240": 0.393,
+     "270": 0.2352,
+     "290": 0.152
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "jalen-smith-20000316",
+     "og-anunoby-19970717",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Jalen Smith",
+     "OG Anunoby",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 228.3,
+    "p": {
+     "150": 0.9185,
+     "180": 0.7882,
+     "210": 0.591,
+     "240": 0.3927,
+     "270": 0.2327,
      "290": 0.1525
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "kelel-ware-20040420",
+     "devin-booker-19961030",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Kel'el Ware",
+     "Devin Booker",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 227.9,
+    "p": {
+     "150": 0.9225,
+     "180": 0.7865,
+     "210": 0.5973,
+     "240": 0.3927,
+     "270": 0.2325,
+     "290": 0.1568
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "tyler-herro-20000120",
+     "michael-porter-jr-19980629",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Tyler Herro",
+     "Michael Porter Jr.",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 229.0,
+    "p": {
+     "150": 0.9218,
+     "180": 0.7847,
+     "210": 0.589,
+     "240": 0.392,
+     "270": 0.2253,
+     "290": 0.1485
+    }
+   },
+   {
+    "slugs": [
+     "isaiah-joe-19990702",
+     "buddy-hield-19921217",
+     "donovan-clingan-20040223",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Isaiah Joe",
+     "Buddy Hield",
+     "Donovan Clingan",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 17.0,
+    "lock": "2026-12-03T00:00Z",
+    "mu": 227.4,
+    "p": {
+     "150": 0.9032,
+     "180": 0.765,
+     "210": 0.5742,
+     "240": 0.392,
+     "270": 0.2322,
+     "290": 0.151
     }
    },
    {
@@ -15287,230 +15425,68 @@
     ],
     "stars": 17.0,
     "lock": "2026-12-03T00:00Z",
-    "mu": 228.2,
+    "mu": 228.3,
     "p": {
-     "150": 0.9135,
-     "180": 0.7817,
-     "210": 0.5853,
-     "240": 0.3938,
-     "270": 0.2363,
-     "290": 0.1587
+     "150": 0.916,
+     "180": 0.7782,
+     "210": 0.5927,
+     "240": 0.3918,
+     "270": 0.2338,
+     "290": 0.161
     }
    },
    {
     "slugs": [
      "isaiah-joe-19990702",
-     "matas-buzelis-20041013",
-     "walker-kessler-20010726",
+     "kelel-ware-20040420",
+     "jalen-smith-20000316",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Isaiah Joe",
-     "Matas Buzelis",
-     "Walker Kessler",
+     "Kel'el Ware",
+     "Jalen Smith",
      "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 227.8,
-    "p": {
-     "150": 0.9163,
-     "180": 0.7788,
-     "210": 0.5837,
-     "240": 0.3938,
-     "270": 0.2313,
-     "290": 0.1528
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "matas-buzelis-20041013",
-     "tyler-herro-20000120",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Matas Buzelis",
-     "Tyler Herro",
-     "Donovan Mitchell",
      "Victor Wembanyama"
     ],
     "stars": 16.5,
     "lock": "2026-12-03T00:00Z",
-    "mu": 228.4,
-    "p": {
-     "150": 0.9132,
-     "180": 0.7818,
-     "210": 0.5907,
-     "240": 0.3932,
-     "270": 0.2298,
-     "290": 0.1508
-    }
-   },
-   {
-    "slugs": [
-     "klay-thompson-19900208",
-     "precious-achiuwa-19990919",
-     "donovan-mitchell-19960907",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Klay Thompson",
-     "Precious Achiuwa",
-     "Donovan Mitchell",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 226.3,
-    "p": {
-     "150": 0.9128,
-     "180": 0.7762,
-     "210": 0.5875,
-     "240": 0.3927,
-     "270": 0.2318,
-     "290": 0.151
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "precious-achiuwa-19990919",
-     "anthony-davis-19930311",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Precious Achiuwa",
-     "Anthony Davis",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 229.0,
-    "p": {
-     "150": 0.9155,
-     "180": 0.7852,
-     "210": 0.5963,
-     "240": 0.3922,
-     "270": 0.235,
-     "290": 0.1597
-    }
-   },
-   {
-    "slugs": [
-     "matas-buzelis-20041013",
-     "kelel-ware-20040420",
-     "tyler-herro-20000120",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Matas Buzelis",
-     "Kel'el Ware",
-     "Tyler Herro",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 229.0,
-    "p": {
-     "150": 0.9152,
-     "180": 0.7733,
-     "210": 0.5797,
-     "240": 0.3917,
-     "270": 0.2375,
-     "290": 0.1613
-    }
-   },
-   {
-    "slugs": [
-     "kelel-ware-20040420",
-     "jalen-smith-20000316",
-     "tyler-herro-20000120",
-     "donovan-clingan-20040223",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Kel'el Ware",
-     "Jalen Smith",
-     "Tyler Herro",
-     "Donovan Clingan",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T01:00Z",
-    "mu": 228.4,
+    "mu": 229.3,
     "p": {
      "150": 0.911,
-     "180": 0.7672,
-     "210": 0.5843,
+     "180": 0.7737,
+     "210": 0.5905,
      "240": 0.3917,
-     "270": 0.2327,
-     "290": 0.1567
+     "270": 0.2388,
+     "290": 0.16
     }
    },
    {
     "slugs": [
-     "isaiah-joe-19990702",
-     "matas-buzelis-20041013",
-     "jalen-smith-20000316",
-     "bam-adebayo-19970718",
+     "kelel-ware-20040420",
+     "precious-achiuwa-19990919",
+     "donovan-clingan-20040223",
+     "donovan-mitchell-19960907",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Isaiah Joe",
-     "Matas Buzelis",
-     "Jalen Smith",
-     "Bam Adebayo",
+     "Kel'el Ware",
+     "Precious Achiuwa",
+     "Donovan Clingan",
+     "Donovan Mitchell",
      "Victor Wembanyama"
     ],
     "stars": 16.5,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 228.5,
+    "lock": "2026-12-03T01:00Z",
+    "mu": 225.9,
     "p": {
-     "150": 0.9102,
-     "180": 0.7748,
-     "210": 0.585,
-     "240": 0.3917,
-     "270": 0.2338,
-     "290": 0.1527
-    }
-   },
-   {
-    "slugs": [
-     "isaiah-joe-19990702",
-     "kelel-ware-20040420",
-     "walker-kessler-20010726",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Isaiah Joe",
-     "Kel'el Ware",
-     "Walker Kessler",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 17.0,
-    "lock": "2026-12-03T00:00Z",
-    "mu": 228.5,
-    "p": {
-     "150": 0.9223,
-     "180": 0.7867,
-     "210": 0.5845,
-     "240": 0.3897,
-     "270": 0.2265,
-     "290": 0.1542
+     "150": 0.9067,
+     "180": 0.7668,
+     "210": 0.58,
+     "240": 0.3915,
+     "270": 0.2327,
+     "290": 0.154
     }
    }
   ]
@@ -15528,7 +15504,7 @@
     "spread_home": -7.5,
     "total": 217.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "DEN@PHI": {
@@ -15543,7 +15519,7 @@
     "spread_home": 6.5,
     "total": 226.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "CHA@BOS": {
@@ -15558,7 +15534,7 @@
     "spread_home": -12.0,
     "total": 206.5,
     "book": "Pinnacle",
-    "recorded": "2026-12-02T08:12Z",
+    "recorded": "2026-12-02T08:23Z",
     "ml_home": -573,
     "ml_away": 434
    }
@@ -15575,7 +15551,7 @@
     "spread_home": -1.5,
     "total": 218.0,
     "book": "Pinnacle",
-    "recorded": "2026-12-02T08:12Z",
+    "recorded": "2026-12-02T08:23Z",
     "ml_home": -112,
     "ml_away": -100
    }
@@ -15590,9 +15566,9 @@
    },
    "odds": {
     "spread_home": 8.5,
-    "total": 220.5,
+    "total": 221.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "LAL@NOP": {
@@ -15607,7 +15583,7 @@
     "spread_home": 9.5,
     "total": 229.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "BKN@OKC": {
@@ -15622,7 +15598,7 @@
     "spread_home": -11.5,
     "total": 221.5,
     "book": "Pinnacle",
-    "recorded": "2026-12-02T08:12Z",
+    "recorded": "2026-12-02T08:23Z",
     "ml_home": -609,
     "ml_away": 456
    }
@@ -15639,7 +15615,7 @@
     "spread_home": -6.5,
     "total": 228.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "TOR@SAS": {
@@ -15654,7 +15630,7 @@
     "spread_home": -13.5,
     "total": 215.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "SAC@PHX": {
@@ -15669,7 +15645,7 @@
     "spread_home": -10.5,
     "total": 224.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   },
   "MIN@LAC": {
@@ -15684,7 +15660,7 @@
     "spread_home": 4.5,
     "total": 216.5,
     "book": "Bovada",
-    "recorded": "2026-12-02T08:12Z"
+    "recorded": "2026-12-02T08:23Z"
    }
   }
  },
