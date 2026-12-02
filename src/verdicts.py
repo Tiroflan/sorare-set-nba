@@ -510,10 +510,12 @@ def _fresh_absences(nights):
 # résultat dans CONNAISSANCES.md, puis retire l'échéance d'ici ou la redate. Une correction du modèle qui
 # en découle attend la passe du lundi (sauf bug).
 ECHEANCES = [
-    {"date": "2026-12-07", "verdict": "petit_total", "sujet": "Petit total inversé (ADJ_LOW_TOTAL)",
-     "contexte": "relu le 30/11 : depuis le 24/11, +0,11 écart-type contre -0,08 (270 joueurs), z +2,45, juste sous le seuil",
-     "analyse": "si le verdict petit_total atteint z ≥ 2,5 dans ce sens, retirer ADJ_LOW_TOTAL (remettre 1,0) à la "
-                "passe du lundi, comme écrit dans le verdict ; sinon redater au lundi suivant"},
+    {"date": "2026-12-07", "verdict": None, "sujet": "Petit total inversé : retirer ADJ_LOW_TOTAL",
+     "contexte": "tranché le 02/12 : depuis le 24/11, +0,17 écart-type contre -0,04 pour les autres (372 joueurs), "
+                 "z +2,91, sens inverse de la piste",
+     "analyse": "passe du lundi : dans src/model.py, ADJ_LOW_TOTAL 0,98 -> 1,0 (retrait, comme écrit dans le verdict), "
+                "après test hors échantillon (appris avant le 24/11, vérifié depuis) ; puis repartir le verdict petit_total "
+                "de la date du retrait ou le clore"},
     {"date": "2026-12-07", "verdict": None, "sujet": "Outsider et élan des props appliqués à moitié le 24/11",
      "contexte": "relu le 30/11 : outsider z -0,64 (110 joueurs) ; élan props +3,7 pts au-dessus de la projection "
                  "relevée depuis le 24/11 (15 joueurs, z 1,06) : trop tôt, ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés",
