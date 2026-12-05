@@ -28,7 +28,9 @@ DEFAULT_TARGET = 240
 # Tag « explosif » : projeté à 15 pts ou plus et au moins 28 % de chances de faire 1,4 fois sa projection.
 # Rejoué le 16/11 sur 274 joueurs projetés à 15 pts ou plus : les 32 « explosifs » ont fait +12 pts
 # ou plus dans 25 % des cas, les autres dans 14 %.
-BOOM_CUT = 0.28
+# Retiré de la page le 05/12 (demande de Romain) : sur les nuits nouvelles, 12 % des tagués ont fait +12 pts contre
+# 15 % des autres (156 contre 1 380, z -0,87). BOOM_CUT = None masque le tag (la page teste D.boomCut).
+BOOM_CUT = None
 # Seuil pour jouer un soir, par palier (chance de la meilleure équipe, telle qu'affichée).
 # Calculé le 16/11 en simulant les ~50 soirs restants jusqu'au 6 janvier, avec 4 tentatives par palier
 # et retour au palier 1 après 4 échecs : en dessous, mieux vaut attendre un meilleur soir.

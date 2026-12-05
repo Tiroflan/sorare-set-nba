@@ -207,7 +207,7 @@ def load_pool(nights: int):
         # La simulation garde la forme de l'historique, recentrée sur l'estimation retenue.
         # Pistes du 24/11, à moitié de l'effet mesuré (voir ADJ_* dans model.py), affichées en tag.
         my_spread = ctx["spread_home"] if pl["home"] else -ctx["spread_home"]
-        if ctx["total"] and ctx["total"] <= 220:
+        if ADJ_LOW_TOTAL != 1.0 and ctx["total"] and ctx["total"] <= 220:
             pl["exp"] *= ADJ_LOW_TOTAL
             pl["reasons"].append(f"petit total {ADJ_LOW_TOTAL - 1:+.0%}")
         if ctx["has_odds"] and my_spread >= 8:

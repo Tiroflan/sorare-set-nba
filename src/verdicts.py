@@ -265,23 +265,11 @@ def compute():
             f"écart réduit {st.mean(fast):+.2f} en match rapide ({len(fast)} joueurs), {st.mean(slow):+.2f} en match lent ({len(slow)})",
             z, len(fast) + len(slow), (len(fast) + len(slow)) / n_nights,
             "les matchs rapides font mieux que prévu par rapport aux lents : augmenter la pente du rythme (pace_slope)" if z > 0
-            else "les matchs lents font mieux que prévu par rapport aux rapides : réduire la pente du rythme (pace_slope)"))
+            else "testé le 05/12 : réduire pace_slope ne comble pas l'écart (z -2,18 même sans effet rythme) ; "
+                 "les matchs lents sont surtout des petits totaux, relire après le retrait d'ADJ_LOW_TOTAL (échéancier)"))
 
-    # 8. Tag explosif : les joueurs repérés font-ils plus souvent +12 pts ?
-    tag, oth = [], []
-    for _, r, p in played:
-        if "upside" in p and p.get("exp", 0) >= 15:
-            (tag if p["upside"] >= 0.28 else oth).append(r["actual"] - p["exp"] >= 12)
-    if tag and oth:
-        p1, p2 = sum(tag) / len(tag), sum(oth) / len(oth)
-        pp = (sum(tag) + sum(oth)) / (len(tag) + len(oth))
-        se = math.sqrt(pp * (1 - pp) * (1 / len(tag) + 1 / len(oth))) or 1
-        z = (p1 - p2) / se
-        out.append(_item(
-            "explosif", "Le tag explosif repère-t-il vraiment les grosses soirées ?",
-            f"+12 pts ou plus : {p1:.0%} des tagués ({len(tag)}) contre {p2:.0%} des autres ({len(oth)}), depuis le 16/11",
-            z, len(tag), len(tag) / max(1, len({n for n, _, p in played if 'upside' in p})),
-            "garder le tag" if z > 0 else "retirer le tag, qui repère l'inverse de ce qu'il promet (la simulation, elle, est réglée à part)"))
+    # 8. Tag explosif : verdict clos le 05/12 (12 % des tagués à +12 pts contre 15 % des autres, z -0,87),
+    # tag retiré de la page. Voir CONNAISSANCES.md.
 
     # 10. Nous contre la projection officielle Sorare (enregistrée depuis le 18/11).
     vs = [(r, p) for _, r, p in played if p.get("sorare") is not None]
@@ -311,10 +299,9 @@ def compute():
     zz = [((r["actual"] - p["exp"]) / p["sd"], ctx(n, p)) for n, r, p in played if p.get("sd") and n >= "2026-11-24"]
     allz = [z_ for z_, _ in zz]
     for key, question, f, act in (
-            ("petit_total", "Les joueurs des matchs à petit total (220 ou moins) font-ils moins que prévu ?",
-             lambda c: c[0] is not None and c[0] <= 220, "(moitié appliquée depuis le 24/11 : ADJ_LOW_TOTAL) si l'écart reste négatif, passer à l'effet plein ; s'il s'inverse, retirer"),
+            # petit_total clos le 05/12 : effet inversé (z +3,04), ADJ_LOW_TOTAL retiré. Voir CONNAISSANCES.md.
             ("outsider", "Les joueurs d'une équipe outsider de 8 pts ou plus font-ils mieux que prévu ?",
-             lambda c: c[1] is not None and c[1] >= 8, "(moitié appliquée depuis le 24/11 : ADJ_UNDERDOG) si l'écart reste positif, passer à l'effet plein ; s'il s'inverse, retirer")):
+             lambda c: c[1] is not None and c[1] >= 8, "(moitié appliquée depuis le 24/11 : ADJ_UNDERDOG) si l'écart reste positif, passer à l'effet plein ; s'il s'inverse, retirer"),):
         g = [z_ for z_, c in zz if f(c)]
         o = [z_ for z_, c in zz if not f(c)]
         if len(g) <= 10 or len(o) <= 10:
@@ -510,12 +497,6 @@ def _fresh_absences(nights):
 # résultat dans CONNAISSANCES.md, puis retire l'échéance d'ici ou la redate. Une correction du modèle qui
 # en découle attend la passe du lundi (sauf bug).
 ECHEANCES = [
-    {"date": "2026-12-07", "verdict": None, "sujet": "Petit total inversé : retirer ADJ_LOW_TOTAL",
-     "contexte": "tranché le 02/12 : depuis le 24/11, +0,17 écart-type contre -0,04 pour les autres (372 joueurs), "
-                 "z +2,91, sens inverse de la piste",
-     "analyse": "passe du lundi : dans src/model.py, ADJ_LOW_TOTAL 0,98 -> 1,0 (retrait, comme écrit dans le verdict), "
-                "après test hors échantillon (appris avant le 24/11, vérifié depuis) ; puis repartir le verdict petit_total "
-                "de la date du retrait ou le clore"},
     {"date": "2026-12-07", "verdict": None, "sujet": "Outsider et élan des props appliqués à moitié le 24/11",
      "contexte": "relu le 30/11 : outsider z -0,64 (110 joueurs) ; élan props +3,7 pts au-dessus de la projection "
                  "relevée depuis le 24/11 (15 joueurs, z 1,06) : trop tôt, ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés",
@@ -526,11 +507,12 @@ ECHEANCES = [
                  "SHRINK_GAMES 6 -> 12 (totaux +1,2 pt d'erreur de plus que les cotes)",
      "analyse": "relire les verdicts fourchette et matchs_total sur les nuits depuis le 30/11 : si la fourchette des "
                 "joueurs avec props retombe sous 62 % ou si les totaux se dégradent, revenir en arrière"},
-    {"date": "2026-12-07", "verdict": None, "sujet": "Retirer le tag explosif de la page",
-     "contexte": "échéance traitée le 05/12 : 12,2 % des tagués font +12 pts contre 14,8 % des autres (156 contre 1 380, "
-                 "z -0,87), et pas mieux depuis VOL_SHRINK (11,0 % contre 14,6 %, z -0,89)",
-     "analyse": "passe du lundi : retirer le tag explosif de la page (BOOM_CUT et son affichage dans src/build_page.py), "
-                "changement d'affichage à proposer à Romain ; retirer aussi le verdict explosif de src/verdicts.py une fois fait"},
+    {"date": "2026-12-14", "verdict": None, "sujet": "Rythme : matchs lents au-dessus des rapides",
+     "contexte": "verdict rythme conclu (z -2,67 le 05/12) mais pace_slope n'y est pour rien : même à 0, z -2,18 depuis le 24/11, "
+                 "et avant le 24/11 la pente actuelle était la meilleure ; 105 des 132 joueurs de matchs lents jouaient un petit total, "
+                 "et ADJ_LOW_TOTAL (0,98) a été retiré le 05/12",
+     "analyse": "relire le verdict rythme sur les nuits depuis le 05/12 seulement (sans la baisse petit total) : si l'écart "
+                "disparaît, clore ; s'il reste, chercher ce qui distingue les matchs lents (minutes, rôle) et le proposer à Romain"},
     {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
      "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
      "analyse": "coder le report de minutes"},

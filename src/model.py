@@ -48,7 +48,10 @@ TEAM_SHRINK = 0.87
 # Pistes de l'analyse du 24/11, appliquées à la MOITIÉ de l'effet mesuré (demande de Romain : ne pas perdre de
 # nuits à attendre). Suivies sur les nuits suivantes (verdicts petit_total, outsider, props_hausse) : on les
 # garde, on les pousse à l'effet plein si le reste d'écart se confirme, on les retire s'il s'inverse.
-ADJ_LOW_TOTAL = 0.98        # match à 220 pts ou moins : mesuré -0,9 pt (environ -4 %)
+# Petit total retiré le 05/12 (demande de Romain) : l'effet s'est inversé sur les nuits nouvelles (+0,18 écart-type
+# contre -0,02, 459 joueurs, z +3,04). Hors échantillon : -0,95 pt avant le 24/11, +0,86 pt depuis, donc pas d'effet
+# stable ; retrait (1,0) : erreur depuis le 24/11 8,016 -> 8,008. Pas de règle inverse.
+ADJ_LOW_TOTAL = 1.0         # match à 220 pts ou moins : neutre depuis le 05/12 (était 0,98)
 ADJ_UNDERDOG = 1.04         # équipe outsider de 8 pts ou plus : mesuré +1,8 pt (environ +8 %)
 ADJ_PROPS_SURGE = 1.07      # props à +20 % ou plus de l'historique : mesuré +3,4 à +3,9 pts (environ +15 %)
 # Forfait tardif (mesuré le 23/11) : un joueur sans info du jour (pas de compo RotoWire, aucun blessé

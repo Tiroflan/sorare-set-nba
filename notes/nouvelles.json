@@ -1,9 +1,23 @@
 [
  {
   "date": "2026-12-05",
-  "type": "refute",
-  "titre": "Le tag explosif ne repère rien",
-  "texte": "Depuis le 16/11, 12 % des joueurs tagués explosifs font 12 pts ou plus au-dessus de leur projection, contre 15 % des autres (156 contre 1 380 joueurs, z -0,87), et pas mieux depuis le 24/11 (11 % contre 15 %). Retrait du tag de la page proposé pour la passe du lundi 07/12.",
+  "type": "correction",
+  "titre": "Petit total retiré",
+  "texte": "La baisse de 2 % des joueurs des matchs à 220 pts ou moins est retirée (ADJ_LOW_TOTAL 1,0). Sur les nuits nouvelles, ces joueurs font au contraire +0,18 écart-type au-dessus de leur projection (459 joueurs, z +3,04) ; l'effet change de sens selon la période, donc pas de règle inverse.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "correction",
+  "titre": "Tag explosif retiré de la page",
+  "texte": "12 % des joueurs tagués ont fait 12 pts ou plus au-dessus de leur projection, contre 15 % des autres (156 contre 1 380, z -0,87), loin des 25 % promis. Le tag disparaît ; la simulation, réglée à part, ne change pas.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "note",
+  "titre": "Rythme : la pente n'est pas en cause",
+  "texte": "Les joueurs des matchs lents font mieux que ceux des matchs rapides (z -2,67), mais même sans aucun effet rythme l'écart reste (z -2,18) : pace_slope est gardé. La plupart de ces matchs lents sont des petits totaux ; à relire le 14/12, après le retrait du petit total.",
   "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
  },
  {
