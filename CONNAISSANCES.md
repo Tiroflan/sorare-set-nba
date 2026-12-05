@@ -22,6 +22,7 @@ Registre tenu par la routine du matin et la passe du lundi (voir METHODE.md). Ch
 
 ## Réfuté ou sans effet (ne pas rouvrir sans nouvelles données)
 
+- **Le tag explosif ne repère pas les grosses soirées** (échéance traitée le 05/12, `python src/verdicts.py`, découpage avant et après VOL_SHRINK) : +12 pts ou plus au-dessus de la projection pour 12,2 % des tagués (156) contre 14,8 % des autres (1 380), z = -0,87. Même constat dans les deux régimes : avant le 24/11 13,5 % (74) contre 15,0 % (620), z -0,34 ; depuis VOL_SHRINK 11,0 % (82) contre 14,6 % (760), z -0,89. Le rejeu du 16/11 (25 % contre 14 %) ne s'est pas reproduit sur les nuits nouvelles. Action écrite : retirer le tag de la page (BOOM_CUT dans src/build_page.py) ; c'est un changement d'affichage, proposé pour la passe du lundi 07/12. VOL_SHRINK lui-même reste : la simulation est réglée à part (verdict fourchette).
 - **Aléa commun aux joueurs d'un même match** : corrélation -0,03, idée « regrouper deux joueurs d'un même match » écartée (16/11).
 - **Titulaire qui revient de blessure** : ses coéquipiers sans props ne font pas moins que prévu, 22 joueurs, -0,2 min, +0,5 pt (23/11).
 - **Recalage global des projections sur l'historique** : pas de gain hors échantillon, appris du 12 au 16/11 et testé sur 325 joueurs (erreur moyenne 7,13 -> 7,32) (23/11).

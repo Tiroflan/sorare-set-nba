@@ -526,9 +526,11 @@ ECHEANCES = [
                  "SHRINK_GAMES 6 -> 12 (totaux +1,2 pt d'erreur de plus que les cotes)",
      "analyse": "relire les verdicts fourchette et matchs_total sur les nuits depuis le 30/11 : si la fourchette des "
                 "joueurs avec props retombe sous 62 % ou si les totaux se dégradent, revenir en arrière"},
-    {"date": "2026-12-05", "verdict": "explosif", "sujet": "Irrégularité rapprochée de la moyenne (VOL_SHRINK)",
-     "contexte": "le tag explosif en dépend",
-     "analyse": "si le verdict explosif ne fait toujours pas mieux que le hasard, retirer le tag"},
+    {"date": "2026-12-07", "verdict": None, "sujet": "Retirer le tag explosif de la page",
+     "contexte": "échéance traitée le 05/12 : 12,2 % des tagués font +12 pts contre 14,8 % des autres (156 contre 1 380, "
+                 "z -0,87), et pas mieux depuis VOL_SHRINK (11,0 % contre 14,6 %, z -0,89)",
+     "analyse": "passe du lundi : retirer le tag explosif de la page (BOOM_CUT et son affichage dans src/build_page.py), "
+                "changement d'affichage à proposer à Romain ; retirer aussi le verdict explosif de src/verdicts.py une fois fait"},
     {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
      "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
      "analyse": "coder le report de minutes"},
