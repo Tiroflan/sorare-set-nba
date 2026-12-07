@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-07",
+  "type": "note",
+  "titre": "Note du lundi",
+  "texte": "Rien changé seul cette semaine. La correction des totaux de match tient (+0,2 pt d'erreur de plus que les cotes, contre +1,3 avant). Par contre la fourchette des joueurs avec props est devenue trop étroite (61,5 %), et deux pistes nouvelles sortent sur les joueurs sans props : leurs minutes et les back-to-back.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-07.md"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "proposition",
+  "titre": "Fourchette avec props : 0,97 à 1,05",
+  "texte": "Depuis le 30/11, 61,5 % des joueurs avec props tombent dans ±1 écart-type (325 joueurs, z -2,497), pour 68 % attendus. Avec SD_WIDEN_PROPS à 1,05, on aurait eu 68,0 %. Oui ou non ?",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-07.md"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "proposition",
+  "titre": "Verdict : minutes des joueurs sans props",
+  "texte": "Quand leurs 5 derniers matchs sont 10 % sous leur médiane des 10, ils font +2,7 pts de plus que prévu ; 10 % au-dessus, -2,5 pts. Un mélange des deux, appris avant le 30/11, fait passer l'erreur moyenne de 7,57 à 7,40 pts ensuite. Oui ou non ?",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-07.md"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "proposition",
+  "titre": "Verdict : back-to-back des joueurs sans props",
+  "texte": "En back-to-back, les joueurs sans props font +2,5 pts et +2,3 min de plus que prévu (175 joueurs, z 4,1 sur le passé, 11 nuits sur 13). Le modèle n'en tient pas compte. À suivre sur les nuits nouvelles ? Oui ou non ?",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-07.md"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "echeance",
+  "titre": "Totaux de match : correction gardée",
+  "texte": "Depuis SHRINK_GAMES 12 (30/11), notre total de match ne fait plus que +0,2 pt d'erreur de plus que les cotes sur 29 matchs, contre +1,3 avant. Contrôle clos.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
   "date": "2026-12-05",
   "type": "correction",
   "titre": "Petit total retiré",

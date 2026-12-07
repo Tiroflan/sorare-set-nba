@@ -497,16 +497,19 @@ def _fresh_absences(nights):
 # résultat dans CONNAISSANCES.md, puis retire l'échéance d'ici ou la redate. Une correction du modèle qui
 # en découle attend la passe du lundi (sauf bug).
 ECHEANCES = [
-    {"date": "2026-12-07", "verdict": None, "sujet": "Outsider et élan des props appliqués à moitié le 24/11",
-     "contexte": "relu le 30/11 : outsider z -0,64 (110 joueurs) ; élan props +3,7 pts au-dessus de la projection "
-                 "relevée depuis le 24/11 (15 joueurs, z 1,06) : trop tôt, ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés",
+    {"date": "2026-12-14", "verdict": None, "sujet": "Outsider et élan des props appliqués à moitié le 24/11",
+     "contexte": "relu le 07/12 : outsider +0,14 écart-type contre +0,02 depuis le 24/11 (210 joueurs, z 1,3) ; élan des props "
+                 "+3,7 pts au-dessus de la projection relevée du 24 au 29/11 (15 joueurs), +0,3 depuis le 30/11 (9) : "
+                 "trop tôt, ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés",
      "analyse": "relire les verdicts outsider et props_hausse sur les nuits depuis le 24/11 : garder, pousser à "
                 "l'effet plein ou retirer ; redater au lundi suivant si trop tôt"},
-    {"date": "2026-12-07", "verdict": None, "sujet": "Fourchette et totaux de match après les corrections du 30/11",
-     "contexte": "SD_WIDEN_PROPS 1,1 -> 0,97 (joueurs avec props à 75 % dans ±1 écart-type depuis le 24/11) ; "
-                 "SHRINK_GAMES 6 -> 12 (totaux +1,2 pt d'erreur de plus que les cotes)",
-     "analyse": "relire les verdicts fourchette et matchs_total sur les nuits depuis le 30/11 : si la fourchette des "
-                "joueurs avec props retombe sous 62 % ou si les totaux se dégradent, revenir en arrière"},
+    {"date": "2026-12-14", "verdict": None, "sujet": "Fourchette des joueurs avec props trop étroite depuis le 30/11",
+     "contexte": "contrôle du 07/12 : avec props 61,5 % dans ±1 écart-type depuis le 30/11 (325 joueurs, z -2,497), sous le seuil "
+                 "de retour de 62 % ; sans props 65,3 % (239, z -0,9). Hors échantillon : facteur 1,01 appris du 24/11 au 02/12 "
+                 "laisse 62,4 % sur les 03-05/12 (85 joueurs), 1,1 donne 70,6 %. SD_WIDEN_PROPS 1,05 proposé à Romain le 07/12",
+     "analyse": "si Romain a dit oui, contrôler la fourchette des joueurs avec props depuis le passage à 1,05 ; sinon, relire la "
+                "fourchette des joueurs avec props depuis le 30/11 : si |z| >= 2,5, passer SD_WIDEN_PROPS à 1,05 à la passe du "
+                "lundi (action écrite le 07/12) après un test hors échantillon"},
     {"date": "2026-12-14", "verdict": None, "sujet": "Rythme : matchs lents au-dessus des rapides",
      "contexte": "verdict rythme conclu (z -2,67 le 05/12) mais pace_slope n'y est pour rien : même à 0, z -2,18 depuis le 24/11, "
                  "et avant le 24/11 la pente actuelle était la meilleure ; 105 des 132 joueurs de matchs lents jouaient un petit total, "
@@ -547,6 +550,8 @@ A_FAIRE = [_label(e) for e in ECHEANCES]  # lu par build_page.py
 # Chantiers fermés, pour ne pas les rouvrir sans nouvelles données :
 # - 23/11, titulaire qui revient : ses coéquipiers sans props ne font pas moins que prévu (22 joueurs, -0,2 min,
 #   +0,5 pt). Pas de correction.
+# - 07/12, totaux de match après SHRINK_GAMES 12 : +0,2 pt d'erreur de plus que les cotes (29 matchs, z 0,22), contre
+#   +1,3 avant (83 matchs). Correction du 30/11 gardée, contrôle clos.
 # - 23/11, recalage global des projections sur l'historique : testé hors échantillon (appris du 12 au 16/11, testé
 #   sur 325 joueurs ensuite), pas de gain net (erreur moyenne 7,13 -> 7,32, écart quadratique 9,34 -> 9,28).
 #   Le seul vrai défaut est la queue haute, suivie par le verdict « hist25 ».

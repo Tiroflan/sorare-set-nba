@@ -14,11 +14,13 @@ Registre tenu par la routine du matin et la passe du lundi (voir METHODE.md). Ch
 - **Fourchette ±1 écart-type trop large, mais seulement pour les joueurs avec props depuis le 24/11** (passe du lundi 30/11) : le verdict global (71 %, z 2,65) mélangeait deux régimes. Du 16 au 23/11 : avec props 66 %, sans props 78 %. Depuis VOL_SHRINK (24/11) : avec props 75 % (274 joueurs, z 2,4), sans props 66 % (198, z -0,6). Corrigé : SD_WIDEN_PROPS 1,1 -> 0,97, test hors échantillon 76 % -> 68 % sur 155 joueurs des 27 et 28/11. Verdict reparti du 30/11.
 - **Petit total : la piste du 24/11 est réfutée, c'est l'inverse** (échéance traitée le 02/12, `python src/verdicts.py`, nuits depuis le 24/11 qui n'ont pas servi à la trouver) : les joueurs des matchs à 220 pts ou moins font +0,17 écart-type au-dessus de leur projection contre -0,04 pour les autres, 372 joueurs, z = +2,91. ADJ_LOW_TOTAL (0,98) va dans le mauvais sens. **Retiré le 05/12** à la demande de Romain (ADJ_LOW_TOTAL 1,0), z +3,04 sur 459 joueurs ce jour-là. Test hors échantillon : biais des petits totaux sans correction -0,95 pt avant le 24/11 (243 joueurs), +0,86 pt depuis (459) : l'effet change de sens, il n'est pas stable, d'où le neutre plutôt qu'une règle inverse. Erreur moyenne depuis le 24/11 : 8,016 -> 8,008 avec le retrait. Verdict petit_total clos.
 
+- **Totaux de match après SHRINK_GAMES 12 : la correction tient** (contrôle du 07/12, `python src/verdicts.py`) : +0,2 pt d'erreur de plus que les cotes sur 29 matchs depuis le 30/11 (z 0,22), contre +1,3 avant (83 matchs). Gardé, contrôle clos.
+
 ## Effets appliqués à moitié le 24/11 (échéance du 30/11, 5 nuits du 24 au 29/11, pas de journal le 26)
 
 - **Petit total (ADJ_LOW_TOTAL 0,98)** : sens inversé. Joueurs des matchs à 220 ou moins : +0,11 écart-type contre -0,08 pour les autres (270 joueurs), z = +2,45, juste sous le seuil. Tranché le 02/12 (z +2,91, voir Établi) : retiré le 05/12.
-- **Outsider (ADJ_UNDERDOG 1,04)** : rien de net, -0,05 écart-type contre +0,01 (110 joueurs), z = -0,64. Garder, trop tôt.
-- **Élan des props (ADJ_PROPS_SURGE 1,07)** : depuis le 24/11, ces joueurs font encore +3,7 pts au-dessus de la projection déjà relevée de 7 % (15 joueurs, z = 1,06) ; avant le 24/11, +3,4 (42 joueurs, z = 1,88). Même sens, trop peu de cas. Garder 7 %.
+- **Outsider (ADJ_UNDERDOG 1,04)** : rien de net, -0,05 écart-type contre +0,01 (110 joueurs), z = -0,64. Garder, trop tôt. Relu le 07/12 (passe du lundi, `python src/verdicts.py`) : +0,14 écart-type contre +0,02 depuis le 24/11 (210 joueurs), z = 1,3. Garder, relu le 14/12.
+- **Élan des props (ADJ_PROPS_SURGE 1,07)** : depuis le 24/11, ces joueurs font encore +3,7 pts au-dessus de la projection déjà relevée de 7 % (15 joueurs, z = 1,06) ; avant le 24/11, +3,4 (42 joueurs, z = 1,88). Même sens, trop peu de cas. Garder 7 %. Relu le 07/12 : +0,3 pt depuis le 30/11 (9 joueurs) ; tous soirs confondus +3,0 pts (66 joueurs, z 2,03). Garder, relu le 14/12.
 
 ## Réfuté ou sans effet (ne pas rouvrir sans nouvelles données)
 
@@ -29,6 +31,15 @@ Registre tenu par la routine du matin et la passe du lundi (voir METHODE.md). Ch
 - **Titulaires promus** : pas d'écart, 113 joueurs du 12 au 23/11 (+0,1 pt, z 0,1) et 44 depuis (-0,3 pt, z -0,2), alors qu'ils jouent 2 à 3 min de moins que prévu (passe du lundi 30/11, fouille du passé, non suivi).
 
 ## En cours (tendance ou trop tôt)
+
+- **Fourchette des joueurs avec props trop étroite depuis la correction du 30/11** (contrôle du 07/12) : 61,5 % dans ±1 écart-type (325 joueurs, z -2,497), sous le seuil de retour de 62 % mais juste sous |z| 2,5 ; sans props 65,3 % (239, z -0,9). Le réglage a oscillé : à 1,1, 65,8 % du 16 au 23/11 puis 73,4 % du 24 au 29/11 ; à 0,97, 61,5 % depuis. Le meilleur facteur sur toutes les nuits depuis le 24/11 vaut 1,02 ; 1,05 donne 68,0 % depuis le 30/11. SD_WIDEN_PROPS 1,05 proposé à Romain.
+- **Équipes proposées** (07/12) : -19 pts par soir sur 21 soirs (z -2,48). Glissement maîtrisé depuis LATE_NEWS_OUT : -5 pts par soir sur les 10 soirs depuis le 23/11 (contre -25 du 19 au 22/11). Les 5 soirs du 30/11 au 04/12 : trou -18, dont joueurs -16 et glissement -2 ; Adebayo -22 deux fois. Choisis sans props : -6,0 pt contre leur projection (47 cas, z -2,5, `python src/diag_equipes.py`), à rapprocher du verdict hist25 (z -2,41).
+- **Projection officielle Sorare manquante du 01 au 05/12** (127 joueurs sur 184 le 01/12, 0 sur 52 le 05/12), revenue le 06/12. N'affecte que le verdict « sorare ».
+
+Pistes de la passe du lundi 07/12, trouvées en fouillant le passé (règle 4 : rien d'établi), proposées à Romain :
+
+- **Minutes des joueurs sans props trop collées aux 5 derniers matchs** : quand la moyenne des 5 derniers est 10 % sous la médiane des 10, le joueur fait +2,7 pts de plus que prévu (86 joueurs depuis le 24/11) ; 10 % au-dessus, -2,5 (84). Les minutes réelles retombent près de la médiane des 10. Corrélation sur les nuits depuis le 30/11 : -0,27 (160 joueurs, z -3,4) ; avant le 24/11 rien de visible (53). Hors échantillon : mélange 60 % moyenne des 5 et 40 % médiane des 10, appris avant le 30/11, erreur moyenne depuis 7,57 -> 7,40 pts (143 joueurs).
+- **Back-to-back : les joueurs sans props font mieux que prévu** : +0,45 écart-type contre +0,03 (175 contre 967, z 4,1), +2,5 pts et +2,3 min ; 11 nuits sur 13 dans le même sens ; avec props rien de net (z 0,9). Le modèle n'applique aucun effet back-to-back. Piste : repos des cadres, donc proche du verdict « report ».
 
 - **Rythme : les joueurs des matchs lents font mieux que ceux des matchs rapides** (verdict conclu, z -2,67 le 05/12, 127 rapides et 261 lents, joueurs sans props). Mais l'action écrite (baisser pace_slope) ne corrige pas : test du 05/12, depuis le 24/11 z -2,94 avec la pente actuelle (0,65), -2,56 à moitié, -2,18 sans aucun effet rythme ; erreur 7,295 -> 7,281 seulement. Avant le 24/11, la pente actuelle était la meilleure (z -1,03, erreur 7,252). pace_slope gardé. 105 des 132 joueurs de matchs lents depuis le 24/11 jouaient un petit total : même phénomène que le petit total inversé. À relire le 14/12 sur les nuits sans ADJ_LOW_TOTAL.
 Pistes de la passe du lundi 30/11, trouvées en fouillant le passé (règle 4 : rien d'établi), proposées à Romain :
