@@ -1,5 +1,12 @@
 [
  {
+  "date": "2026-12-08",
+  "type": "etabli",
+  "titre": "Équipes proposées trop optimistes : établi",
+  "texte": "La meilleure équipe de chaque soir fait 20 pts de moins que sa projection en moyenne sur 23 soirs (z -2,82, contre -2,48 hier). Depuis le 18/11 : -6 pts de joueurs sous leur dernière projection et -12 pts de forfaits ou projections revues après le choix. La passe du lundi 14/12 relancera diag_equipes.py pour choisir entre TEAM_SHRINK et LATE_NEWS_OUT.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
   "date": "2026-12-07",
   "type": "etabli",
   "titre": "Queue basse des joueurs sans props : établi",
