@@ -506,8 +506,9 @@ ECHEANCES = [
     {"date": "2026-12-14", "verdict": None, "sujet": "Fourchette des joueurs avec props trop étroite depuis le 30/11",
      "contexte": "contrôle du 07/12 : avec props 61,5 % dans ±1 écart-type depuis le 30/11 (325 joueurs, z -2,497), sous le seuil "
                  "de retour de 62 % ; sans props 65,3 % (239, z -0,9). Hors échantillon : facteur 1,01 appris du 24/11 au 02/12 "
-                 "laisse 62,4 % sur les 03-05/12 (85 joueurs), 1,1 donne 70,6 %. SD_WIDEN_PROPS 1,05 proposé à Romain le 07/12",
-     "analyse": "si Romain a dit oui, contrôler la fourchette des joueurs avec props depuis le passage à 1,05 ; sinon, relire la "
+                 "laisse 62,4 % sur les 03-05/12 (85 joueurs), 1,1 donne 70,6 %. SD_WIDEN_PROPS 1,05 proposé à Romain le 07/12 ; Romain a dit non le 09/12 (on attend l'échéance), "
+                 "recomptage rapide du 09/12 : 64 % depuis le 30/11 (482 joueurs, z -1,9 environ)",
+     "analyse": "Romain a dit non le 09/12 : relire la "
                 "fourchette des joueurs avec props depuis le 30/11 : si |z| >= 2,5, passer SD_WIDEN_PROPS à 1,05 à la passe du "
                 "lundi (action écrite le 07/12) après un test hors échantillon"},
     {"date": "2026-12-14", "verdict": None, "sujet": "Rythme : matchs lents au-dessus des rapides",
