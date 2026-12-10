@@ -104,7 +104,12 @@
   "lignes": [
    {
     "match": "BOS@DET",
-    "est": null,
+    "est": {
+     "spread_home": 0.2,
+     "total": 212.8,
+     "book": "estimation reconstituée le 10/12 (matchs joués avant le soir)",
+     "recorded": "2026-12-10"
+    },
     "odds": {
      "spread_home": 5.5,
      "total": 207.0,
@@ -115,21 +120,40 @@
     },
     "real_spread": 14,
     "real_total": 220
+   },
+   {
+    "match": "MEM@POR",
+    "est": {
+     "spread_home": -0.8,
+     "total": 225.7,
+     "book": "estimation reconstituée le 10/12 (matchs joués avant le soir)",
+     "recorded": "2026-12-10"
+    },
+    "odds": {
+     "spread_home": -4.0,
+     "total": 223.0,
+     "book": "Pinnacle",
+     "recorded": "2026-12-06T01:09Z",
+     "ml_home": -160,
+     "ml_away": 147
+    },
+    "real_spread": 14,
+    "real_total": 190
    }
   ],
-  "n_estimes": 0,
+  "n_estimes": 2,
   "est_vs_cotes": {
-   "ecart": null,
-   "total": null
+   "ecart": 4.2,
+   "total": 4.2
   },
   "est_vs_reel": {
-   "ecart": null,
-   "total": null
+   "ecart": 14.3,
+   "total": 21.4
   },
   "cotes_vs_reel": {
-   "ecart": 8.5,
-   "total": 13.0,
-   "n": 1
+   "ecart": 13.2,
+   "total": 23.0,
+   "n": 2
   }
  },
  "rythme": {

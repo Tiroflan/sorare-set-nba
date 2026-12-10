@@ -104,19 +104,25 @@ def load_pool(nights: int):
                 s["spread_home"] = float(line) if fav == s["home"] else -float(line)
                 s["total"] = s["total"] or g["total"]
                 s["book"] = "RotoWire"
-    # Pas encore de cotes nulle part (souvent le lendemain) : estimation d'après les matchs joués.
+    # Notre estimation d'après les matchs joués, pour chaque match (est_line) : le journal la garde même
+    # quand les cotes sont déjà sorties, pour la comparer aux cotes (paris_vainqueur, matchs_total). Avant le
+    # 10/12 elle n'était faite que pour les matchs sans cotes : un match coté dès la veille n'en avait aucune.
+    # Pas encore de cotes nulle part (souvent le lendemain) : elle sert aussi de ligne.
     todo = [s for s in sched if s["spread_home"] is None]
-    if todo:
+    if sched:
         try:
             r = team_ratings.ratings(team_ratings.results(min(date.fromisoformat(s["night"]) for s in sched)))
-            for s in todo:
+            for s in sched:
                 pr = team_ratings.predict(r, s["home"], s["away"])
-                if pr:
+                if not pr:
+                    continue
+                s["est_line"] = pr
+                if s["spread_home"] is None:
                     s["spread_home"], s["total"] = pr
                     s["book"] = "estimation (matchs joués)"
             print(f"  {sum(1 for s in todo if s.get('book'))} matchs sans cotes estimés d'après {r['n']} matchs joués")
         except Exception as e:
-            print(f"  estimation des matchs sans cotes impossible ({e})")
+            print(f"  estimation des matchs impossible ({e})")
     print("Blessures ESPN...")
     inj = espn.injuries()
     calib["espn_out"] = {}
@@ -134,10 +140,10 @@ def load_pool(nights: int):
     in_window = [p for p in players if (p.get("activeClub") or {}).get("code") in first_game]
     print(f"{len(in_window)} joueurs de ta galerie jouent dans la fenêtre, historique...")
     # Un historique reste valable tant que l'équipe du joueur n'a pas fini de match depuis sa lecture
-    # (scores ESPN par soir, data/espn_scores.json ; un soir se termine au plus tard à 9 h UTC le lendemain).
+    # (scores ESPN par soir, team_ratings.CACHE ; un soir se termine au plus tard à 9 h UTC le lendemain).
     still_fresh = None
     try:
-        scores = json.loads((DATA / "espn_scores.json").read_text(encoding="utf-8"))
+        scores = json.loads(team_ratings.CACHE.read_text(encoding="utf-8"))
         yesterday = (espn.us_tonight() - timedelta(days=1)).isoformat()
         if yesterday in scores:  # sinon on ne sait pas qui a joué hier : règle des 6 h seule
             last_end = {}

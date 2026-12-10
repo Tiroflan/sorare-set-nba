@@ -114,7 +114,12 @@
   "lignes": [
    {
     "match": "BOS@ATL",
-    "est": null,
+    "est": {
+     "spread_home": 2.1,
+     "total": 218.8,
+     "book": "estimation reconstituée le 10/12 (matchs joués avant le soir)",
+     "recorded": "2026-12-10"
+    },
     "odds": {
      "spread_home": 5.0,
      "total": 217.0,
@@ -128,7 +133,12 @@
    },
    {
     "match": "SAS@MEM",
-    "est": null,
+    "est": {
+     "spread_home": 0.8,
+     "total": 224.4,
+     "book": "estimation reconstituée le 10/12 (matchs joués avant le soir)",
+     "recorded": "2026-12-10"
+    },
     "odds": {
      "spread_home": 9.5,
      "total": 217.0,
@@ -141,14 +151,14 @@
     "real_total": 200
    }
   ],
-  "n_estimes": 0,
+  "n_estimes": 2,
   "est_vs_cotes": {
-   "ecart": null,
-   "total": null
+   "ecart": 5.8,
+   "total": 4.6
   },
   "est_vs_reel": {
-   "ecart": null,
-   "total": null
+   "ecart": 14.6,
+   "total": 17.6
   },
   "cotes_vs_reel": {
    "ecart": 8.8,

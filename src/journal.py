@@ -63,17 +63,22 @@ def record(pool, results, targets, now=None, sched=None, absences=None):
             "stars": sum(p["stars"] for p in combo), "lock": lock["tip_utc"], "mu": round(mu, 1),
             "p": {str(t): round(r[t], 4) for t in targets},
         })
-    # Matchs : notre dernière estimation tant qu'il n'y avait pas de cotes, puis les
-    # dernières vraies cotes avant le coup d'envoi. Le bilan compare les deux.
+    # Matchs : notre dernière estimation (matchs joués, sans cotes) et les dernières vraies cotes,
+    # chacune réécrite jusqu'au coup d'envoi. Le bilan compare les deux. Depuis le 10/12 l'estimation
+    # est gardée même quand les cotes sont sorties dès la veille (avant, elle se figeait à leur arrivée).
     for g in sched or []:
-        if _tip(g["tip_utc"]) <= now or g.get("spread_home") is None:
+        if _tip(g["tip_utc"]) <= now or (g.get("spread_home") is None and not g.get("est_line")):
             continue
         j = files.setdefault(g["night"], _load(g["night"]))
         e = j.setdefault("games", {}).setdefault(f"{g['away']}@{g['home']}", {"tip": g["tip_utc"]})
-        line = {"spread_home": g["spread_home"], "total": g["total"], "book": g.get("book"), "recorded": stamp}
-        if g.get("ml_home") is not None and g.get("ml_away") is not None:
-            line["ml_home"], line["ml_away"] = g["ml_home"], g["ml_away"]
-        e["est" if str(g.get("book") or "").startswith("estimation") else "odds"] = line
+        if g.get("spread_home") is not None and not str(g.get("book") or "").startswith("estimation"):
+            line = {"spread_home": g["spread_home"], "total": g["total"], "book": g.get("book"), "recorded": stamp}
+            if g.get("ml_home") is not None and g.get("ml_away") is not None:
+                line["ml_home"], line["ml_away"] = g["ml_home"], g["ml_away"]
+            e["odds"] = line
+        if g.get("est_line"):
+            e["est"] = {"spread_home": g["est_line"][0], "total": g["est_line"][1],
+                        "book": "estimation (matchs joués)", "recorded": stamp}
         # Absences annoncées par ESPN avant le match, par équipe : pour mesurer plus tard si les
         # coéquipiers d'un absent font mieux que leur projection sur l'historique (report de minutes).
         for team in (g["away"], g["home"]):

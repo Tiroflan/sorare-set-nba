@@ -5,7 +5,9 @@ ramenés vers la moyenne de la ligue tant que l'échantillon est petit. Puis :
   points de A contre B = attaque de A x défense de B / moyenne ligue, +- avantage du terrain.
 L'avantage du terrain est mesuré sur les mêmes matchs.
 
-Les résultats d'un soir terminé ne bougent plus : ils sont gardés dans data/espn_scores.json.
+Les résultats d'un soir terminé ne bougent plus : ils sont gardés dans data/espn_scores_v2.json, une fois
+tous ses matchs finis. Avant le 10/12, un passage pendant les matchs gardait le soir incomplet pour
+toujours (SAS@DAL du 04/12, MEM@POR du 05/12 absents du bilan) : d'où le nouveau fichier, relu en entier.
 
 Usage direct (contrôle) : python src/team_ratings.py
 """
@@ -17,7 +19,8 @@ from pathlib import Path
 import espn
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-CACHE = DATA / "espn_scores.json"
+CACHE = DATA / "espn_scores_v2.json"
+OVER = {"STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_FORFEIT"}  # matchs qui ne se joueront pas ce soir-là
 SEASON_START = date(2026, 10, 20)  # premier soir où chercher des matchs
 # Poids de la moyenne ligue, en matchs, dans l'attaque et la défense d'une équipe. 6 -> 12 le 30/11 (verdict
 # matchs_total conclu, z 3,06 : nos totaux +1,2 pt d'erreur de plus que les cotes sur 81 matchs). Test hors
@@ -29,16 +32,19 @@ SHRINK_GAMES = 12
 def results(until: date) -> list[dict]:
     """Matchs terminés du début de saison jusqu'à `until` (exclu), avec les cotes d'avant-match d'ESPN."""
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    partial = {}  # soirs dont un match n'est pas fini : servis tels quels, jamais gardés
     d = SEASON_START
     changed = False
     while d < until:
         key = d.isoformat()
         if key not in cache:
             data = espn._get(f"{espn.BASE}/scoreboard?dates={d:%Y%m%d}")
-            day = []
+            day, pending = [], False
             for e in data.get("events", []):
                 c = e["competitions"][0]
-                if e["status"]["type"]["name"] != "STATUS_FINAL":
+                status = e["status"]["type"]["name"]
+                if status != "STATUS_FINAL":
+                    pending |= status not in OVER
                     continue
                 side = {t["homeAway"]: t for t in c["competitors"]}
                 odds = (c.get("odds") or [{}])[0]
@@ -48,13 +54,17 @@ def results(until: date) -> list[dict]:
                     "home_pts": int(side["home"]["score"]), "away_pts": int(side["away"]["score"]),
                     "book_total": odds.get("overUnder"), "book_details": odds.get("details"),
                 })
-            cache[key] = day
-            changed = True
+            if pending:
+                partial[key] = day
+            else:
+                cache[key] = day
+                changed = True
         d += timedelta(days=1)
     if changed:
         DATA.mkdir(exist_ok=True)
         CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
-    return [g for k in sorted(cache) if k < until.isoformat() for g in cache[k]]
+    days = {**cache, **partial}
+    return [g for k in sorted(days) if k < until.isoformat() for g in days[k]]
 
 
 def ratings(games: list[dict]) -> dict:
