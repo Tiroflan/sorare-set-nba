@@ -31,6 +31,7 @@ SD_RECAL = "2026-11-30"  # premier soir avec SD_WIDEN_PROPS 0,97 (passe du lundi
 MATCH_RECAL = "2026-11-30"  # premier soir avec SHRINK_GAMES 12 (passe du lundi 30/11) : verdicts de match repartent de là
 BIAS_FROM = "2026-11-24"  # biais moyen compté depuis les réglages du 24/11 (oui de Romain le 30/11)
 LOWTAIL_FROM = "2026-12-14"  # premier soir avec DISP_HIST bas 1,4 (passe du lundi 14/12) ; verdict ajouté le 30/11, conclu le 07/12 (z 3,5)
+NOPROPS_FROM = "2026-12-14"  # verdict « sans_props » ajouté le 14/12 (passe du lundi) : jugé seulement sur les nuits suivantes
 BENCH_RECAL = "2026-11-24"  # premier soir avec la règle des fins de banc du 24/11 (mi-chemin)
 
 
@@ -203,6 +204,27 @@ def compute():
         out.append(_item("queue_basse", "Les joueurs sans props tombent-ils trop souvent sous leur plancher (10e centile) ?",
                          f"{frac:.0%} sous le 10e centile sur {len(rk)} joueurs depuis le {LOWTAIL_FROM[8:]}/{LOWTAIL_FROM[5:7]} "
                          f"(10 % attendus)", z, len(rk), len(rk) / max(1, nn), act_low))
+
+    # 3 ter. Biais des joueurs sans props non promus (passe du lundi 14/12). Trouvé sur le passé : du 03 au 12/12,
+    # -2,2 pts et -1,8 min par joueur (284 joueurs, 9 nuits sur 9, z -4,3), contre +0,2 pt du 12/11 au 02/12 (1 096).
+    # Jugé seulement sur les nuits à partir du 14/12.
+    npj = [(r, p) for n, r, p in played if n >= NOPROPS_FROM and "exp" in p
+           and not p.get("usesProps") and not p.get("promoted")]
+    act_np = ("retirer aux minutes des joueurs sans props non promus l'écart de minutes mesuré, après test hors "
+              "échantillon (apprendre avant le 14/12, vérifier depuis), à la passe du lundi")
+    if len(npj) > 2:
+        d = [r["actual"] - p["exp"] for r, p in npj]
+        dm = [r["min"] - p["estMin"] for r, p in npj if r.get("min") is not None and p.get("estMin") is not None]
+        z = st.mean(d) / (st.stdev(d) / math.sqrt(len(d))) if st.stdev(d) > 0 else None
+        nn = len({n for n, _, p in played if n >= NOPROPS_FROM})
+        out.append(_item(
+            "sans_props", "Les joueurs sans props (non promus) sont-ils projetés trop haut ?",
+            f"{st.mean(d):+.1f} pt et {st.mean(dm) if dm else 0:+.1f} min par joueur sur {len(d)} joueurs depuis le "
+            f"{NOPROPS_FROM[8:]}/{NOPROPS_FROM[5:7]}", z, len(d), len(d) / max(1, nn), act_np))
+    else:
+        out.append(_item("sans_props", "Les joueurs sans props (non promus) sont-ils projetés trop haut ?",
+                         "piste du 14/12 (-2,2 pts et -1,8 min par joueur du 03 au 12/12, 284 joueurs), jugée sur les "
+                         "nuits à partir du 14/12 : pas encore de nuit jouée", None, 0, 1, act_np))
 
     # 4. Props contre historique (mêmes joueurs).
     pr = [abs(r["actual"] - p["hist"]) - abs(r["actual"] - p["exp"]) for _, r, p in played
@@ -503,6 +525,11 @@ ECHEANCES = [
                  "C'est là qu'est le reste du trou des équipes (verdict equipes conclu, z -2,99) ; renforcer TEAM_SHRINK n'aide pas hors échantillon",
      "analyse": "rabaisser les projections de 25 pts ou plus sans props (action écrite du verdict) : mesurer le facteur sur les nuits "
                 "anciennes, le vérifier sur les récentes, appliquer à la passe du lundi suivante si le test ne dégrade pas"},
+    {"date": None, "verdict": "sans_props", "sujet": "Biais des joueurs sans props non promus",
+     "contexte": "passe du lundi 14/12 : -2,2 pts et -1,8 min par joueur du 03 au 12/12 (284 joueurs, 9 nuits sur 9), "
+                 "contre +0,2 pt avant ; titulaires -1,0 min, milieux -1,1, remplaçants -0,8. Pèse sur les équipes et sur hist25",
+     "analyse": "mesurer l'écart de minutes sur les nuits avant le 14/12, le vérifier sur les nuits depuis ; s'il améliore "
+                "l'erreur moyenne, le retirer aux minutes des joueurs sans props non promus à la passe du lundi"},
     {"date": "2026-12-28", "verdict": None, "sujet": "Queue basse des joueurs sans props après DISP_HIST bas 1,4",
      "contexte": "appliqué le 14/12 : hors échantillon 16,4 % -> 10,9 % sous le 10e centile depuis le 30/11 (422 joueurs). "
                  "Une partie de l'excès vient du biais des joueurs sans props depuis le 03/12 (-2,2 pts, 284 joueurs)",

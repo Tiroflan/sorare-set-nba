@@ -22,10 +22,10 @@
  },
  {
   "date": "2026-12-14",
-  "type": "proposition",
-  "titre": "Verdict : biais des joueurs sans props",
-  "texte": "Depuis le 03/12, les joueurs sans props font -2,2 pts et -1,8 min de moins que prévu (284 joueurs, 9 nuits sur 9), contre +0,2 pt avant. À suivre à partir de ce soir, avec baisse de leurs minutes si confirmé ? Oui ou non ?",
-  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-14.md"
+  "type": "note",
+  "titre": "Verdict ajouté : biais des joueurs sans props",
+  "texte": "Du 03 au 12/12, les joueurs sans props font -2,2 pts et -1,8 min par joueur (284 joueurs, 9 nuits sur 9). Suivi à partir de ce soir, tranché en 5 à 6 soirs si l'écart tient. S'il se confirme, leurs minutes seront corrigées à la passe du lundi, après test hors échantillon.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
  },
  {
   "date": "2026-12-14",
