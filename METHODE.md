@@ -10,7 +10,7 @@ Quand Romain pose une question ou lance une intuition :
 2. Claude finit par une proposition argumentée : « au vu de X, je propose de faire Y » (ou de ne rien faire) ;
 3. Romain dit oui ou non. Rien ne change dans l'outil avant ce oui.
 
-Une intuition qui tient la route n'entre pas dans le modèle : elle entre dans la file des hypothèses suivies (un verdict dans `src/verdicts.py`).
+Une intuition qui tient la route n'entre pas dans le modèle : elle entre dans la file des hypothèses suivies (un verdict dans `src/verdicts.py`). Claude l'y ajoute seul (règle 3).
 
 ## 2. Le modèle change une fois par semaine, le lundi
 
@@ -28,7 +28,9 @@ Claude applique seul, le lundi, une correction quand les trois conditions sont r
 
 Il le dit alors dans la note du lundi : ce qui a changé, pourquoi, avec quel chiffre.
 
-Tout le reste est proposé et attend le oui de Romain : une nouvelle hypothèse qui tient, une nouvelle règle, une nouvelle source, un changement de page.
+Claude ajoute aussi seul un verdict suivi, avec son action écrite à l'avance et son échéance : suivre une hypothèse ne change rien dans l'outil (Romain, le 14/12 : « fais les trucs pour lesquels t'es pas bloqué »). Il le dit dans la note du lundi.
+
+Attend le oui de Romain seulement ce qui change l'outil sans verdict conclu : une nouvelle règle, une nouvelle source, un changement de page, une correction hors des trois conditions ci-dessus. Une proposition dit en une phrase ce qui change pour Romain s'il dit oui, et ce qui se passe s'il ne répond pas.
 
 Jamais : retoucher les règles du banc d'essai paris (figées le 23/11), rouvrir un chantier fermé sans nouvelles données, acheter, vendre ou composer sur Sorare.
 
