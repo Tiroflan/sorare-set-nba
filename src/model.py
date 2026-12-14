@@ -31,7 +31,10 @@ BENCH_PCT_B = 0.86
 # simulé et 12,1 % sous le 10e ; avec, 11,3 % et 8,7 %. Les explosions sont plus
 # fréquentes que ne le dit l'historique, surtout pour les joueurs sans props.
 DISP_PROPS = (1.15, 1.0)
-DISP_HIST = (1.6, 1.2)
+# 14/12 (verdict queue basse conclu, z 4,35 : 16 % des joueurs sans props sous le 10e centile depuis le 30/11, 422 joueurs) :
+# bas 1,2 -> 1,4, action écrite le 30/11 et choisie sur les nuits d'avant (9,4 % avant le 30/11). Hors échantillon, nuits
+# depuis le 30/11 : 16,4 % -> 10,9 % ; depuis le 07/12 : 16,0 % -> 10,7 % (169) ; bande 68 % 65,2 % -> 69,9 %.
+DISP_HIST = (1.6, 1.4)
 # Même chose pour l'écart-type affiché (±) : 68 % des joueurs dans ±1 écart-type.
 # Le 30/11 (verdict fourchette conclu, z = 2,65) : depuis VOL_SHRINK (24/11), les joueurs avec props tombaient
 # à 75 % dans ±1 écart-type (274 joueurs), ceux sans props à 66 % (198). Test hors échantillon : facteur 0,88
