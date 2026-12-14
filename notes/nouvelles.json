@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-14",
+  "type": "alerte",
+  "titre": "Run du matin en échec, corrigé",
+  "texte": "La mise à jour de 8h50 a planté : division par zéro dans le calcul du potentiel (upside) pour un joueur dont la production moyenne est nulle. Garde ajoutée dans src/model.py (le calcul des autres joueurs ne change pas), le run suivant est passé et la page est à jour.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/commit/96d5a7f"
+ },
+ {
+  "date": "2026-12-14",
   "type": "note",
   "titre": "Note du lundi",
   "texte": "Une correction cette semaine : la simulation des joueurs sans props descend plus bas. Le trou des équipes vient maintenant des joueurs sans props choisis, et ces joueurs font moins que prévu depuis le 03/12 (-2,2 pts, 284 joueurs) : je te propose de le suivre.",
