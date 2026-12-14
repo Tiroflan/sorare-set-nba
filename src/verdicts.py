@@ -30,7 +30,7 @@ RECAL_DATE = "2026-11-16"  # premier soir projeté avec la simulation élargie
 SD_RECAL = "2026-11-30"  # premier soir avec SD_WIDEN_PROPS 0,97 (passe du lundi 30/11) : la fourchette repart de là
 MATCH_RECAL = "2026-11-30"  # premier soir avec SHRINK_GAMES 12 (passe du lundi 30/11) : verdicts de match repartent de là
 BIAS_FROM = "2026-11-24"  # biais moyen compté depuis les réglages du 24/11 (oui de Romain le 30/11)
-LOWTAIL_FROM = "2026-11-30"  # verdict queue basse ajouté le 30/11 : jugé seulement sur les nuits suivantes
+LOWTAIL_FROM = "2026-12-14"  # premier soir avec DISP_HIST bas 1,4 (passe du lundi 14/12) ; verdict ajouté le 30/11, conclu le 07/12 (z 3,5)
 BENCH_RECAL = "2026-11-24"  # premier soir avec la règle des fins de banc du 24/11 (mi-chemin)
 
 
@@ -189,8 +189,8 @@ def compute():
         rk = calib_check.ranks(cs) if cs else []
     except Exception:  # historique absent : la question attend
         rk = []
-    act_low = ("élargir la fourchette basse des joueurs sans props : DISP_HIST bas de 1,2 à 1,4 "
-               "(calib_check du 30/11 : ramène à 8,3 % depuis le 24/11 et 10,2 % avant)")
+    act_low = ("appliqué le 14/12 (DISP_HIST bas 1,2 -> 1,4) : si le taux reste au-dessus de 10 %, "
+               "regarder d'abord le biais des joueurs sans props avant d'élargir encore")
     if len(rk) < 10:
         out.append(_item("queue_basse", "Les joueurs sans props tombent-ils trop souvent sous leur plancher (10e centile) ?",
                          f"piste du 30/11 (17 % sous le 10e centile depuis le 24/11, 246 joueurs), jugée sur les nuits "
@@ -497,26 +497,17 @@ def _fresh_absences(nights):
 # résultat dans CONNAISSANCES.md, puis retire l'échéance d'ici ou la redate. Une correction du modèle qui
 # en découle attend la passe du lundi (sauf bug).
 ECHEANCES = [
-    {"date": "2026-12-14", "verdict": None, "sujet": "Outsider et élan des props appliqués à moitié le 24/11",
-     "contexte": "relu le 07/12 : outsider +0,14 écart-type contre +0,02 depuis le 24/11 (210 joueurs, z 1,3) ; élan des props "
-                 "+3,7 pts au-dessus de la projection relevée du 24 au 29/11 (15 joueurs), +0,3 depuis le 30/11 (9) : "
-                 "trop tôt, ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés",
-     "analyse": "relire les verdicts outsider et props_hausse sur les nuits depuis le 24/11 : garder, pousser à "
-                "l'effet plein ou retirer ; redater au lundi suivant si trop tôt"},
-    {"date": "2026-12-14", "verdict": None, "sujet": "Fourchette des joueurs avec props trop étroite depuis le 30/11",
-     "contexte": "contrôle du 07/12 : avec props 61,5 % dans ±1 écart-type depuis le 30/11 (325 joueurs, z -2,497), sous le seuil "
-                 "de retour de 62 % ; sans props 65,3 % (239, z -0,9). Hors échantillon : facteur 1,01 appris du 24/11 au 02/12 "
-                 "laisse 62,4 % sur les 03-05/12 (85 joueurs), 1,1 donne 70,6 %. SD_WIDEN_PROPS 1,05 proposé à Romain le 07/12 ; Romain a dit non le 09/12 (on attend l'échéance), "
-                 "recomptage rapide du 09/12 : 64 % depuis le 30/11 (482 joueurs, z -1,9 environ)",
-     "analyse": "Romain a dit non le 09/12 : relire la "
-                "fourchette des joueurs avec props depuis le 30/11 : si |z| >= 2,5, passer SD_WIDEN_PROPS à 1,05 à la passe du "
-                "lundi (action écrite le 07/12) après un test hors échantillon"},
-    {"date": "2026-12-14", "verdict": None, "sujet": "Rythme : matchs lents au-dessus des rapides",
-     "contexte": "verdict rythme conclu (z -2,67 le 05/12) mais pace_slope n'y est pour rien : même à 0, z -2,18 depuis le 24/11, "
-                 "et avant le 24/11 la pente actuelle était la meilleure ; 105 des 132 joueurs de matchs lents jouaient un petit total, "
-                 "et ADJ_LOW_TOTAL (0,98) a été retiré le 05/12",
-     "analyse": "relire le verdict rythme sur les nuits depuis le 05/12 seulement (sans la baisse petit total) : si l'écart "
-                "disparaît, clore ; s'il reste, chercher ce qui distingue les matchs lents (minutes, rôle) et le proposer à Romain"},
+    {"date": None, "verdict": "hist25", "sujet": "Projections de 25 pts ou plus sans props trop hautes",
+     "contexte": "passe du lundi 14/12 : verdict hist25 à z -2,36 (-4,6 pts, 70 joueurs) ; parmi les joueurs choisis dans les équipes, "
+                 "ceux sans props font -6,5 pts contre leur projection (59 cas, z -3,1, diag_equipes.py), ceux avec props -0,4 (455). "
+                 "C'est là qu'est le reste du trou des équipes (verdict equipes conclu, z -2,99) ; renforcer TEAM_SHRINK n'aide pas hors échantillon",
+     "analyse": "rabaisser les projections de 25 pts ou plus sans props (action écrite du verdict) : mesurer le facteur sur les nuits "
+                "anciennes, le vérifier sur les récentes, appliquer à la passe du lundi suivante si le test ne dégrade pas"},
+    {"date": "2026-12-28", "verdict": None, "sujet": "Queue basse des joueurs sans props après DISP_HIST bas 1,4",
+     "contexte": "appliqué le 14/12 : hors échantillon 16,4 % -> 10,9 % sous le 10e centile depuis le 30/11 (422 joueurs). "
+                 "Une partie de l'excès vient du biais des joueurs sans props depuis le 03/12 (-2,2 pts, 284 joueurs)",
+     "analyse": "relire le verdict queue_basse depuis le 14/12 : entre 7 et 13 %, clore ; au-dessus, distinguer biais et largeur "
+                "avant de toucher DISP_HIST ; sous 7 %, revenir à 1,3"},
     {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
      "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
      "analyse": "coder le report de minutes"},
@@ -549,6 +540,16 @@ def _label(e):
 
 A_FAIRE = [_label(e) for e in ECHEANCES]  # lu par build_page.py
 # Chantiers fermés, pour ne pas les rouvrir sans nouvelles données :
+# - 14/12, rythme : depuis le 05/12 (sans la baisse petit total), joueurs sans props des matchs rapides -0,12 écart-type
+#   (79) contre -0,27 pour les lents (80), z +0,85 ; tous joueurs z +0,39. L'écart du 24/11 au 04/12 (z -3,86) a disparu
+#   avec le retrait d'ADJ_LOW_TOTAL. pace_slope gardé, échéance close.
+# - 14/12, fourchette des joueurs avec props : 65,5 % dans ±1 écart-type depuis le 30/11 (742 joueurs, z -1,62), 68,2 %
+#   depuis le 07/12 (333). Sous le seuil de 2,5 : SD_WIDEN_PROPS 0,97 gardé (Romain avait dit non à 1,05 le 09/12).
+# - 14/12, outsider (z 0,63, 295 joueurs) et élan des props (z 1,54, 75 joueurs) : écarts trop petits pour être tranchés
+#   d'ici le 6 janvier. ADJ_UNDERDOG 1,04 et ADJ_PROPS_SURGE 1,07 gardés, plus d'échéance ; les verdicts restent suivis.
+# - 14/12, équipes : renforcer TEAM_SHRINK (action écrite) n'est pas confirmé hors échantillon. Pente réel contre
+#   projection au sein d'un niveau d'étoiles 0,865 avant le 07/12 (2 665 joueurs), 0,944 depuis (512) ; erreur moyenne
+#   depuis le 07/12 7,668 sans rétrécissement, 7,679 à 0,87. TEAM_SHRINK gardé. Glissement -3 pts par soir depuis le 30/11.
 # - 23/11, titulaire qui revient : ses coéquipiers sans props ne font pas moins que prévu (22 joueurs, -0,2 min,
 #   +0,5 pt). Pas de correction.
 # - 07/12, totaux de match après SHRINK_GAMES 12 : +0,2 pt d'erreur de plus que les cotes (29 matchs, z 0,22), contre

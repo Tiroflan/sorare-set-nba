@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-14",
+  "type": "note",
+  "titre": "Note du lundi",
+  "texte": "Une correction cette semaine : la simulation des joueurs sans props descend plus bas. Le trou des équipes vient maintenant des joueurs sans props choisis, et ces joueurs font moins que prévu depuis le 03/12 (-2,2 pts, 284 joueurs) : je te propose de le suivre.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-14.md"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "correction",
+  "titre": "Queue basse sans props : 1,2 à 1,4",
+  "texte": "16 % des joueurs sans props tombaient sous leur 10e centile depuis le 30/11 (422 joueurs, z 4,35). Avec DISP_HIST bas à 1,4, choisi sur les nuits d'avant, on passe à 10,9 %. Contrôle le 28/12.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "proposition",
+  "titre": "Verdict : biais des joueurs sans props",
+  "texte": "Depuis le 03/12, les joueurs sans props font -2,2 pts et -1,8 min de moins que prévu (284 joueurs, 9 nuits sur 9), contre +0,2 pt avant. À suivre à partir de ce soir, avec baisse de leurs minutes si confirmé ? Oui ou non ?",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-14.md"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "etabli",
+  "titre": "Équipes : le trou vient des joueurs sans props",
+  "texte": "Depuis le 30/11, le glissement ne coûte plus que 3 pts par soir. Les joueurs choisis sans props font -6,5 pts contre leur projection (59 cas, z -3,1), ceux avec props -0,4. Renforcer TEAM_SHRINK n'aide pas hors échantillon : gardé à 0,87.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "refute",
+  "titre": "Rythme : l'écart a disparu",
+  "texte": "Depuis le retrait du petit total (05/12), les joueurs sans props des matchs lents ne font plus mieux que ceux des matchs rapides (z +0,85, 159 joueurs). pace_slope gardé, chantier clos.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "refute",
+  "titre": "Piste minutes du 07/12 : ne tient pas",
+  "texte": "Sur les nuits depuis le 07/12, l'écart entre les 5 derniers matchs et la médiane des 10 ne prédit plus rien (124 joueurs, corrélation -0,02) et le mélange proposé dégrade l'erreur. Abandonnée.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
   "date": "2026-12-08",
   "type": "etabli",
   "titre": "Équipes proposées trop optimistes : établi",
