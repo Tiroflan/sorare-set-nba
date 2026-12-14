@@ -283,7 +283,9 @@ def upside(pl, n=2000, seed=11):
     hits = 0
     for _ in range(n):
         m = min(48.0, max(0.0, rng.gauss(pl["est_min"], pl["sd_min"])))
-        x = rng.choice(pl["rates"]) / pl["rate"] * m / pl["est_min"] * pl["exp"] if pl["est_min"] > 0 else 0.0
+        # rate nul (historique sans production) : on garde la production projetée (bug 14/12)
+        prod = rng.choice(pl["rates"]) / pl["rate"] if pl["rate"] > 0 else 1.0
+        x = prod * m / pl["est_min"] * pl["exp"] if pl["est_min"] > 0 else 0.0
         hits += widen(x, pl) >= 1.4 * pl["exp"]
     return hits / n
 
