@@ -324,7 +324,7 @@ def best_teams(live, contexts, calib, targets, rng, top_k=TOP_K):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nuits", type=int, default=2)
-    ap.add_argument("--cible", type=float, default=240)
+    ap.add_argument("--cible", type=float, default=230)
     ap.add_argument("--equipe", help="5 noms (ou morceaux de noms) séparés par des virgules")
     args = ap.parse_args()
     targets = (args.cible, args.cible + 30)

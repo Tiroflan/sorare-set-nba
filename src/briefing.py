@@ -17,7 +17,7 @@ from espn import PARIS
 URL = "https://tiroflan.github.io/sorare-set-nba/"
 LOCAL = Path(__file__).resolve().parent.parent / "site" / "index.html"
 JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
-VISE = 270  # palier où en est Romain (240 passé la nuit du 29 au 30/11) : plan B et équipes en parallèle
+VISE = 210  # palier où en est Romain (palier 3, 4 vies, dit le 14/12) : plan B et équipes en parallèle
 
 
 def load(local: bool) -> dict:
@@ -185,7 +185,7 @@ def main():
         if not pool_n:
             print("- pas encore d'équipe calculée sur cette seule nuit")
             continue
-        for t in (240, 270, 290):
+        for t in [x for x in D["targets"] if x >= VISE]:
             mn = (D.get("playMin") or {}).get(str(t), 0)
             x = max(pool_n, key=lambda u: u["p"][str(t)])
             print(f"- équipe n°1 pour {t} : {team_line(x, P, t)} · "

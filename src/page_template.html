@@ -426,7 +426,7 @@ function renderTeams() {
           <span class="muted">· plafond ${s.p90} pts · ${stars(ps.reduce((a, p) => a + p.stars, 0))}</span></div>
           <button class="act" data-pload="${k}">Charger</button></div>
         <div class="small">${ps.map(p => `<span class="tap" data-detail="${p.id}">${esc(p.name)}</span> ${stars(p.stars)}${earlyMark(p)}`).join(" · ")}</div></div>`; }).join("")}
-      <div class="src">Équipes choisies l'une après l'autre parmi les joueurs restants ; chances supposées indépendantes (aucun joueur commun). Nombre d'équipes calculé en simulant toute la fin du set (gain espéré : 100 € à 270, 1000 € à 290), avec 4 tentatives par palier et retour au palier 1 après 4 échecs.</div></div>`
+      <div class="src">Équipes choisies l'une après l'autre parmi les joueurs restants ; chances supposées indépendantes (aucun joueur commun). Nombre d'équipes calculé en simulant toute la fin du set (gain espéré : 100 € à 260, 1000 € à 290), avec 4 tentatives par palier et retour au palier 1 après 4 échecs.</div></div>`
     : "";
   const nightChips = `<div class="paliers">${nightsAll.map(n => [n, nightLabel(n)])
     .map(([k, l]) => `<button data-tn="${k}" class="${k === teamNight ? "on" : ""}">${l}</button>`).join("")}</div>` +
@@ -447,7 +447,7 @@ function renderTeams() {
     ${nights.map(n => `<div class="row small"><div class="grow">${nightLabel(n)}</div>
       <div><b class="${pClass(best[n].p)}">${fmtP(best[n].p)}</b> · ${best[n].p >= min ? "à jouer" : "soir creux"}</div></div>
       ${bestSame[n] !== undefined && bestSame[n] < best[n].p - 0.0005 ? `<div class="row small muted"><div class="grow">&nbsp;&nbsp;joueurs de ce soir seulement</div><div>${fmtP(bestSame[n])}</div></div>` : ""}`).join("")}
-    <div class="src">4 tentatives par palier, et 4 échecs renvoient au palier 1. Mais on remonte à 240 en 4 à 5 soirs, et il en reste une cinquantaine jusqu'au 6 janvier : mieux vaut jouer chaque bon soir que garder une vie. Seuils calculés le 16/11 en simulant toute la fin du set.</div></div>` : "";
+    <div class="src">4 tentatives par palier, et 4 échecs renvoient au palier 1. Mais on remonte au palier 4 en 4 à 5 soirs, et il reste une vingtaine de soirs jusqu'au 6 janvier : mieux vaut jouer chaque bon soir que garder une vie. Seuils calculés le 16/11 en simulant toute la fin du set.</div></div>` : "";
   const empty = list.length ? "" : `<div class="card muted small">Pas encore d'équipe calculée avec seulement des joueurs de cette nuit : elles apparaissent à la prochaine mise à jour.</div>`;
   document.getElementById("teams").innerHTML = whenCard + nightChips + sortChips + empty +
     (D.capUntil && Date.now() < Date.parse(D.capUntil) ? `<div class="card small"><b>Étoile bonus : équipes à ${D.extraCap}★</b> jusqu'au jeu. 4 déc. à 10h30. Une équipe validée avant reste valable même si elle joue après, tant que tu ne la modifies pas.</div>` : "") +
@@ -1012,7 +1012,7 @@ function renderMethod() {
         <tr><td style="width:34%"><b>pts (à droite d'un joueur)</b></td><td class="small">Score Sorare estimé s'il joue, bonus de carte compris.</td></tr>
         <tr><td style="width:34%"><b>x/★</b></td><td class="small">Points estimés par étoile dépensée : le rapport qualité-prix du joueur.</td></tr>
         <tr><td style="width:34%"><b>figée</b></td><td class="small">Heure où l'équipe se verrouille : le premier coup d'envoi parmi ses 5 joueurs, heure de Paris.</td></tr>
-        <tr><td style="width:34%"><b>Palier</b></td><td class="small">Seuil de points du Set (240, 270, 290…). Le sélecteur en haut change le classement des équipes.</td></tr>
+        <tr><td style="width:34%"><b>Palier</b></td><td class="small">Seuil de points du Set (230, 260, 290…). Le sélecteur en haut change le classement des équipes.</td></tr>
         <tr><td style="width:34%"><b>props</b></td><td class="small">Cotes des bookmakers sur les stats d'un joueur (plus ou moins de X points, rebonds, passes, 3 pts). Sources : Bovada (plusieurs seuils par stat), sinon Pinnacle (un seuil).</td></tr>
         <tr><td style="width:34%"><b>historique</b></td><td class="small">Production du joueur par minute sur ses 10 derniers matchs, multipliée par ses minutes estimées.</td></tr>
         <tr><td style="width:34%"><b>spread</b></td><td class="small">Écart de points attendu par les bookmakers entre les deux équipes. Gros spread = risque de match plié, donc de titulaires sortis tôt (blowout).</td></tr>

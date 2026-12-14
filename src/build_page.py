@@ -16,15 +16,19 @@ import journal
 import model
 from model import SIGMA_MARGIN
 import strategie
-from soirs import EXTRA_STAR_CAP, EXTRA_STAR_UNTIL, PARIS, STAR_CAP, best_teams, disjoint_sets, load_pool, star_cap
+from soirs import EXTRA_STAR_CAP, EXTRA_STAR_UNTIL, PARIS, STAR_CAP, best_teams, disjoint_sets, evaluate, load_pool, star_cap
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = Path(__file__).resolve().parent / "page_template.html"
 OUT = ROOT / "site" / "index.html"
 # Paliers 1 à 6. 4 à 6 donnés par l'utilisateur ; 1 à 3 repris du guide
 # Sorare Tools (chapitre 1 de Divination), à confirmer sur le plateau.
-TARGETS = (150, 180, 210, 240, 270, 290)
-DEFAULT_TARGET = 240
+# 14/12 : Sorare a bougé les paliers 4 et 5, de 240 et 270 à 230 et 260 (dit par Romain).
+TARGETS = (150, 180, 210, 230, 260, 290)
+DEFAULT_TARGET = 230
+# Ancien palier 4, encore calculé pour le journal : les verdicts et le briefing comparent
+# les nuits entre elles sur ce seuil depuis le 12/11. Absent de la page.
+SUIVI = 240
 # Tag « explosif » : projeté à 15 pts ou plus et au moins 28 % de chances de faire 1,4 fois sa projection.
 # Rejoué le 16/11 sur 274 joueurs projetés à 15 pts ou plus : les 32 « explosifs » ont fait +12 pts
 # ou plus dans 25 % des cas, les autres dans 14 %.
@@ -35,7 +39,8 @@ BOOM_CUT = None
 # Calculé le 16/11 en simulant les ~50 soirs restants jusqu'au 6 janvier, avec 4 tentatives par palier
 # et retour au palier 1 après 4 échecs : en dessous, mieux vaut attendre un meilleur soir.
 # Paliers 1 à 3 : toujours jouer.
-PLAY_MIN = {240: 0.15, 270: 0.09, 290: 0.06}
+# 14/12 : seuils reportés tels quels sur les nouveaux paliers 4 et 5 (230, 260), pas recalculés.
+PLAY_MIN = {230: 0.15, 260: 0.09, 290: 0.06}
 BOOM_MIN_EXP = 15
 JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
 
@@ -83,7 +88,9 @@ def main():
         parallel[night] = sets
         reco[night] = strategie.recommend({t: [x[0][t] for x in sets[t]] for t in TARGETS}, night)
     try:  # le journal ne doit jamais empêcher la page de sortir
-        journal.record(pool, results[:40], TARGETS, sched=sched, absences=calib.get("espn_out"))
+        for r, _, c in results[:40]:
+            r[SUIVI] = evaluate(c, contexts, calib, (SUIVI,), random.Random(5))[SUIVI]
+        journal.record(pool, results[:40], TARGETS + (SUIVI,), sched=sched, absences=calib.get("espn_out"))
     except Exception as e:
         print(f"Journal non écrit : {e!r}")
 

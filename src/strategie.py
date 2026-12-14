@@ -5,8 +5,8 @@ plusieurs équipes en parallèle possibles (sans carte commune), chaque équipe 
 coûte une vie, 4 échecs renvoient au palier 1. Il suffit qu'une équipe passe pour
 monter d'un palier, avec 4 vies neuves. Le set se termine le 6 janvier 2027.
 
-Objectif : maximiser l'espérance de gain (100 € au premier passage de 270, 1000 €
-à 290). Programmation dynamique sur les soirs restants. Les chances d'un soir
+Objectif : maximiser l'espérance de gain (100 € au premier passage de 260, 1000 €
+à 290). Paliers 4 et 5 passés de 240 et 270 à 230 et 260 le 14/12. Programmation dynamique sur les soirs restants. Les chances d'un soir
 quelconque sont celles de ce soir multipliées par une « qualité du soir » tirée au
 sort (soirs creux ou riches), faute de mieux. Les équipes d'un même soir sont
 supposées indépendantes : elles n'ont aucun joueur commun.
@@ -16,8 +16,8 @@ from datetime import date
 from functools import lru_cache
 
 END = date(2027, 1, 6)
-TARGETS = (150, 180, 210, 240, 270, 290)
-REWARD = {4: 100.0, 5: 1000.0}   # palier passé (index) -> gain : 270 puis 290
+TARGETS = (150, 180, 210, 230, 260, 290)
+REWARD = {4: 100.0, 5: 1000.0}   # palier passé (index) -> gain : 260 puis 290
 QS = (0.5, 0.7, 0.85, 1.0, 1.15, 1.3)  # qualité d'un soir futur (hypothèse)
 
 
@@ -70,6 +70,6 @@ def recommend(sets_p, night):
 
 if __name__ == "__main__":
     demo = {150: [0.886, 0.79, 0.722, 0.614], 180: [0.65, 0.5, 0.4, 0.3], 210: [0.3, 0.164, 0.095, 0.07],
-            240: [0.112, 0.045, 0.022, 0.015], 270: [0.04, 0.012, 0.005, 0.0], 290: [0.012, 0.004, 0.002, 0.0]}
+            230: [0.112, 0.045, 0.022, 0.015], 260: [0.04, 0.012, 0.005, 0.0], 290: [0.012, 0.004, 0.002, 0.0]}
     for t, r in recommend(demo, "2026-11-18").items():
         print(t, {l: (x["m"], f"{x['p']:.0%}") for l, x in r.items()})
