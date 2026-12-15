@@ -7,44 +7,128 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 20.85,
-   "sd": 12.3,
-   "raw": 20.85,
-   "hist": 20.85,
-   "usesProps": false,
+   "exp": 21.9,
+   "sd": 8.66,
+   "raw": 21.9,
+   "hist": 21.55,
+   "usesProps": true,
    "estMin": 26,
    "sdMin": 4.8,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.251,
-   "sorare": 24.88,
+   "pace": 1.033,
+   "blow": 0.994,
+   "reasons": [
+    "props +2% vs historique"
+   ],
+   "upside": 0.173,
+   "sorare": 23.87,
    "comps": {
-    "pts": 8.36,
-    "tpm": 0.56,
+    "pts": 9.58,
+    "tpm": 1.0,
     "reb": 4.55,
-    "ast": 2.79,
+    "ast": 2.35,
     "stl": 0.56,
     "blk": 0.56,
     "tov": 0.56
    },
    "histComps": {
-    "pts": 8.3,
-    "tpm": 0.56,
-    "reb": 4.52,
-    "ast": 2.77,
-    "stl": 0.56,
-    "blk": 0.56,
-    "tov": 0.56
+    "pts": 8.58,
+    "tpm": 0.57,
+    "reb": 4.67,
+    "ast": 2.86,
+    "stl": 0.57,
+    "blk": 0.57,
+    "tov": 0.57
+   },
+   "lines": {
+    "pts": [
+     [
+      7.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      8.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      9.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      10.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      11.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      12.5,
+      0.308,
+      "+205",
+      "-280"
+     ]
+    ],
+    "tpm": [
+     [
+      0.5,
+      0.625,
+      "-200",
+      "+150"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      4.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      5.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      2.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ]
    }
   },
   "alpha-diallo-19970629": {
@@ -53,15 +137,15 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 4.5,
+   "exp": 4.64,
    "sd": 3.17,
-   "raw": 4.5,
-   "hist": 4.5,
+   "raw": 4.64,
+   "hist": 4.64,
    "usesProps": false,
    "estMin": 6.4,
    "sdMin": 3.4,
@@ -69,13 +153,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.021,
+   "pace": 1.033,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 56% des matchs"
    ],
    "upside": 0.284,
-   "sorare": 0.78,
+   "sorare": 0.74,
    "comps": {
     "pts": 1.55,
     "tpm": 0.0,
@@ -86,13 +170,13 @@
     "tov": 0.39
    },
    "histComps": {
-    "pts": 1.59,
+    "pts": 1.63,
     "tpm": 0.0,
-    "reb": 0.99,
-    "ast": 0.4,
-    "stl": 0.19,
-    "blk": 0.4,
-    "tov": 0.4
+    "reb": 1.02,
+    "ast": 0.41,
+    "stl": 0.2,
+    "blk": 0.41,
+    "tov": 0.41
    }
   },
   "branden-carlson-19990614": {
@@ -101,15 +185,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 2.74,
+   "exp": 2.71,
    "sd": 2.99,
-   "raw": 2.74,
-   "hist": 2.74,
+   "raw": 2.71,
+   "hist": 2.71,
    "usesProps": false,
    "estMin": 5.4,
    "sdMin": 4.2,
@@ -117,8 +201,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 73% des matchs"
    ],
@@ -134,9 +218,9 @@
     "tov": 0.39
    },
    "histComps": {
-    "pts": 1.15,
+    "pts": 1.14,
     "tpm": 0.06,
-    "reb": 1.28,
+    "reb": 1.27,
     "ast": 0.2,
     "stl": 0.0,
     "blk": 0.14,
@@ -149,15 +233,15 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
-   "exp": 2.25,
+   "exp": 2.32,
    "sd": 1.8,
-   "raw": 2.25,
-   "hist": 2.25,
+   "raw": 2.32,
+   "hist": 2.32,
    "usesProps": false,
    "estMin": 8.3,
    "sdMin": 6.1,
@@ -165,13 +249,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.021,
+   "pace": 1.033,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 22% des matchs"
    ],
    "upside": 0.329,
-   "sorare": 0.68,
+   "sorare": 0.66,
    "comps": {
     "pts": 1.33,
     "tpm": 0.0,
@@ -182,13 +266,13 @@
     "tov": 0.33
    },
    "histComps": {
-    "pts": 1.36,
+    "pts": 1.4,
     "tpm": 0.0,
-    "reb": 1.36,
+    "reb": 1.4,
     "ast": 0.0,
     "stl": 0.0,
     "blk": 0.0,
-    "tov": 0.34
+    "tov": 0.35
    }
   },
   "cameron-johnson-19960303": {
@@ -197,44 +281,134 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
-   "stars": 2.0,
+   "recorded": "2026-12-15T06:57Z",
+   "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 25.44,
-   "sd": 16.02,
-   "raw": 24.23,
-   "hist": 25.44,
-   "usesProps": false,
+   "exp": 23.84,
+   "sd": 10.06,
+   "raw": 22.7,
+   "hist": 26.29,
+   "usesProps": true,
    "estMin": 26.2,
    "sdMin": 5.9,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.198,
-   "sorare": 24.46,
+   "pace": 1.033,
+   "blow": 0.994,
+   "reasons": [
+    "props -9% vs historique"
+   ],
+   "upside": 0.154,
+   "sorare": 23.62,
    "comps": {
-    "pts": 12.23,
-    "tpm": 2.19,
-    "reb": 2.74,
-    "ast": 3.1,
+    "pts": 11.3,
+    "tpm": 2.05,
+    "reb": 3.2,
+    "ast": 2.35,
     "stl": 1.28,
     "blk": 0.37,
     "tov": 1.46
    },
    "histComps": {
-    "pts": 12.14,
-    "tpm": 2.17,
-    "reb": 2.72,
-    "ast": 3.08,
-    "stl": 1.27,
-    "blk": 0.37,
-    "tov": 1.45
+    "pts": 12.55,
+    "tpm": 2.25,
+    "reb": 2.81,
+    "ast": 3.18,
+    "stl": 1.31,
+    "blk": 0.38,
+    "tov": 1.5
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      9.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      10.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      11.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      12.5,
+      0.417,
+      "+125",
+      "-165"
+     ],
+     [
+      13.5,
+      0.354,
+      "+165",
+      "-220"
+     ],
+     [
+      14.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      2.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "reb": [
+     [
+      2.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      3.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      2.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ]
    }
   },
   "carter-bryant-20051126": {
@@ -243,15 +417,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
-   "stars": 1.0,
+   "recorded": "2026-12-15T06:57Z",
+   "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 17.83,
+   "exp": 17.48,
    "sd": 10.77,
-   "raw": 17.83,
-   "hist": 17.83,
+   "raw": 17.48,
+   "hist": 17.48,
    "usesProps": false,
    "estMin": 22.2,
    "sdMin": 6.3,
@@ -259,11 +433,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.025,
+   "pace": 1.024,
+   "blow": 1.022,
    "reasons": [],
    "upside": 0.26,
-   "sorare": 9.52,
+   "sorare": 12.08,
    "comps": {
     "pts": 4.91,
     "tpm": 1.12,
@@ -274,13 +448,13 @@
     "tov": 0.45
    },
    "histComps": {
-    "pts": 5.24,
-    "tpm": 1.2,
-    "reb": 5.01,
-    "ast": 1.43,
-    "stl": 0.6,
-    "blk": 0.83,
-    "tov": 0.48
+    "pts": 5.14,
+    "tpm": 1.17,
+    "reb": 4.91,
+    "ast": 1.4,
+    "stl": 0.59,
+    "blk": 0.82,
+    "tov": 0.47
    }
   },
   "chris-youngblood-20020209": {
@@ -289,14 +463,14 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.388,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
    "exp": 0.99,
    "sd": 1.77,
-   "raw": 0.95,
+   "raw": 0.94,
    "hist": 0.99,
    "usesProps": false,
    "estMin": 10.3,
@@ -305,13 +479,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 39% des matchs"
    ],
    "upside": 0.315,
-   "sorare": 1.5,
+   "sorare": 7.42,
    "comps": {
     "pts": 1.67,
     "tpm": 0.33,
@@ -322,13 +496,13 @@
     "tov": 1.33
    },
    "histComps": {
-    "pts": 1.76,
-    "tpm": 0.35,
-    "reb": 1.4,
+    "pts": 1.74,
+    "tpm": 0.34,
+    "reb": 1.39,
     "ast": 0.0,
     "stl": 0.0,
     "blk": 0.0,
-    "tov": 1.4
+    "tov": 1.39
    }
   },
   "christian-braun-20010417": {
@@ -337,44 +511,128 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 29.3,
-   "sd": 16.49,
-   "raw": 27.9,
-   "hist": 29.3,
-   "usesProps": false,
+   "exp": 25.93,
+   "sd": 9.78,
+   "raw": 24.7,
+   "hist": 30.28,
+   "usesProps": true,
    "estMin": 32.2,
    "sdMin": 3.0,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.209,
-   "sorare": 27.92,
+   "pace": 1.033,
+   "blow": 0.994,
+   "reasons": [
+    "props -14% vs historique"
+   ],
+   "upside": 0.155,
+   "sorare": 26.88,
    "comps": {
-    "pts": 14.09,
-    "tpm": 1.76,
-    "reb": 4.5,
-    "ast": 2.94,
+    "pts": 11.73,
+    "tpm": 1.4,
+    "reb": 4.6,
+    "ast": 2.5,
     "stl": 1.08,
     "blk": 0.39,
     "tov": 0.98
    },
    "histComps": {
-    "pts": 13.99,
-    "tpm": 1.75,
-    "reb": 4.47,
-    "ast": 2.92,
-    "stl": 1.07,
-    "blk": 0.39,
-    "tov": 0.97
+    "pts": 14.46,
+    "tpm": 1.81,
+    "reb": 4.62,
+    "ast": 3.02,
+    "stl": 1.11,
+    "blk": 0.4,
+    "tov": 1.01
+   },
+   "lines": {
+    "pts": [
+     [
+      9.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      10.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      11.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      12.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      13.5,
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      14.5,
+      0.329,
+      "+185",
+      "-250"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      4.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      5.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
+      2.5,
+      0.459,
+      "+105",
+      "-135"
+     ]
+    ]
    }
   },
   "craig-porter-jr-20000226": {
@@ -383,7 +641,7 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -399,8 +657,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 1.025,
+   "pace": 0.989,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 47% des matchs"
    ],
@@ -419,7 +677,7 @@
     "pts": 1.83,
     "tpm": 0.0,
     "reb": 1.67,
-    "ast": 1.42,
+    "ast": 1.41,
     "stl": 0.33,
     "blk": 0.33,
     "tov": 0.75
@@ -431,15 +689,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 0.0,
-   "pctSrc": "ESPN : Out. Lillard (calf) has been ruled out for Saturday's game against the Hawks.",
-   "exp": 39.19,
+   "pctSrc": "ESPN : Out. Lillard (calf) is listed as doubtful for Tuesday's game versus Denver.",
+   "exp": 39.0,
    "sd": 17.39,
-   "raw": 35.63,
-   "hist": 39.19,
+   "raw": 35.45,
+   "hist": 39.0,
    "usesProps": false,
    "estMin": 32.8,
    "sdMin": 3.4,
@@ -447,13 +705,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
+   "pace": 1.022,
+   "blow": 0.994,
    "reasons": [
     "ESPN Out"
    ],
    "upside": 0.219,
-   "sorare": 28.24,
+   "sorare": 0.0,
    "comps": {
     "pts": 22.82,
     "tpm": 3.5,
@@ -464,13 +722,13 @@
     "tov": 2.2
    },
    "histComps": {
-    "pts": 23.3,
-    "tpm": 3.57,
-    "reb": 3.31,
-    "ast": 4.37,
+    "pts": 23.18,
+    "tpm": 3.56,
+    "reb": 3.29,
+    "ast": 4.35,
     "stl": 0.66,
-    "blk": 0.27,
-    "tov": 2.25
+    "blk": 0.26,
+    "tov": 2.23
    }
   },
   "deaaron-fox-19971220": {
@@ -479,15 +737,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "ESPN : Out. Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-   "exp": 21.71,
+   "exp": 21.48,
    "sd": 14.76,
-   "raw": 21.71,
-   "hist": 21.71,
+   "raw": 21.48,
+   "hist": 21.48,
    "usesProps": false,
    "estMin": 31.2,
    "sdMin": 4.8,
@@ -495,8 +753,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 0.983,
+   "pace": 1.024,
+   "blow": 0.989,
    "reasons": [
     "ESPN Out"
    ],
@@ -512,13 +770,13 @@
     "tov": 2.65
    },
    "histComps": {
-    "pts": 11.07,
-    "tpm": 0.73,
-    "reb": 3.86,
-    "ast": 5.95,
-    "stl": 0.32,
-    "blk": 0.32,
-    "tov": 2.71
+    "pts": 10.95,
+    "tpm": 0.72,
+    "reb": 3.82,
+    "ast": 5.89,
+    "stl": 0.31,
+    "blk": 0.31,
+    "tov": 2.69
    }
   },
   "demar-derozan-19890807": {
@@ -527,29 +785,31 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 17.16,
-   "sd": 11.16,
-   "raw": 17.16,
-   "hist": 17.16,
-   "usesProps": false,
+   "exp": 15.5,
+   "sd": 6.77,
+   "raw": 15.5,
+   "hist": 17.71,
+   "usesProps": true,
    "estMin": 21.4,
    "sdMin": 4.8,
    "role": "milieu",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.007,
-   "reasons": [],
-   "upside": 0.32,
-   "sorare": 15.78,
+   "pace": 1.033,
+   "blow": 1.008,
+   "reasons": [
+    "props -12% vs historique"
+   ],
+   "upside": 0.251,
+   "sorare": 15.29,
    "comps": {
-    "pts": 11.15,
+    "pts": 9.69,
     "tpm": 0.1,
     "reb": 2.11,
     "ast": 1.71,
@@ -558,13 +818,47 @@
     "tov": 0.9
    },
    "histComps": {
-    "pts": 11.25,
+    "pts": 11.61,
     "tpm": 0.1,
-    "reb": 2.13,
-    "ast": 1.73,
-    "stl": 0.81,
+    "reb": 2.2,
+    "ast": 1.78,
+    "stl": 0.83,
     "blk": 0.0,
-    "tov": 0.91
+    "tov": 0.94
+   },
+   "lines": {
+    "pts": [
+     [
+      7.5,
+      0.66,
+      "-240",
+      "+175"
+     ],
+     [
+      8.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      9.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      10.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      11.5,
+      0.375,
+      "+150",
+      "-200"
+     ]
+    ]
    }
   },
   "deni-avdija-20010103": {
@@ -573,44 +867,158 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 4.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 47.27,
-   "sd": 23.02,
-   "raw": 47.27,
-   "hist": 47.27,
-   "usesProps": false,
+   "exp": 44.1,
+   "sd": 14.96,
+   "raw": 44.1,
+   "hist": 47.03,
+   "usesProps": true,
    "estMin": 35.2,
    "sdMin": 6.3,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.235,
-   "sorare": 40.58,
+   "pace": 1.022,
+   "blow": 0.994,
+   "reasons": [
+    "props -6% vs historique"
+   ],
+   "upside": 0.168,
+   "sorare": 42.45,
    "comps": {
-    "pts": 25.34,
-    "tpm": 2.65,
-    "reb": 9.22,
-    "ast": 6.68,
+    "pts": 25.38,
+    "tpm": 2.25,
+    "reb": 7.55,
+    "ast": 6.8,
     "stl": 1.27,
     "blk": 0.64,
     "tov": 4.24
    },
    "histComps": {
-    "pts": 25.87,
-    "tpm": 2.71,
-    "reb": 9.41,
-    "ast": 6.82,
-    "stl": 1.3,
+    "pts": 25.74,
+    "tpm": 2.69,
+    "reb": 9.37,
+    "ast": 6.79,
+    "stl": 1.29,
     "blk": 0.65,
-    "tov": 4.33
+    "tov": 4.31
+   },
+   "lines": {
+    "pts": [
+     [
+      21.5,
+      0.677,
+      "-260",
+      "+190"
+     ],
+     [
+      22.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      23.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      24.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      25.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      26.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      27.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      28.5,
+      0.36,
+      "+160",
+      "-215"
+     ],
+     [
+      29.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      2.5,
+      0.398,
+      "+135",
+      "-180"
+     ]
+    ],
+    "reb": [
+     [
+      6.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      7.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      8.5,
+      0.36,
+      "+160",
+      "-215"
+     ]
+    ],
+    "ast": [
+     [
+      5.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      6.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      7.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ]
    }
   },
   "devin-vassell-20000823": {
@@ -619,44 +1027,114 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 32.26,
-   "sd": 17.47,
-   "raw": 32.26,
-   "hist": 32.26,
-   "usesProps": false,
+   "exp": 30.4,
+   "sd": 11.53,
+   "raw": 30.4,
+   "hist": 31.92,
+   "usesProps": true,
    "estMin": 34,
    "sdMin": 3.8,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.207,
-   "sorare": 28.45,
+   "pace": 1.024,
+   "blow": 0.989,
+   "reasons": [
+    "props -5% vs historique"
+   ],
+   "upside": 0.151,
+   "sorare": 29.67,
    "comps": {
-    "pts": 13.01,
+    "pts": 11.73,
     "tpm": 2.62,
-    "reb": 3.93,
-    "ast": 3.23,
+    "reb": 4.15,
+    "ast": 3.15,
     "stl": 1.92,
     "blk": 0.81,
     "tov": 0.91
    },
    "histComps": {
-    "pts": 13.32,
-    "tpm": 2.68,
-    "reb": 4.02,
-    "ast": 3.31,
-    "stl": 1.97,
-    "blk": 0.83,
-    "tov": 0.93
+    "pts": 13.18,
+    "tpm": 2.65,
+    "reb": 3.98,
+    "ast": 3.27,
+    "stl": 1.95,
+    "blk": 0.82,
+    "tov": 0.92
+   },
+   "lines": {
+    "pts": [
+     [
+      9.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      10.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      11.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      12.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      13.5,
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      14.5,
+      0.329,
+      "+185",
+      "-250"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      4.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "ast": [
+     [
+      2.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      3.5,
+      0.398,
+      "+135",
+      "-180"
+     ]
+    ]
    }
   },
   "donovan-clingan-20040223": {
@@ -665,44 +1143,128 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 41.1,
-   "sd": 20.2,
-   "raw": 37.37,
-   "hist": 41.1,
-   "usesProps": false,
+   "exp": 41.03,
+   "sd": 14.04,
+   "raw": 37.3,
+   "hist": 40.9,
+   "usesProps": true,
    "estMin": 31,
    "sdMin": 3.8,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.244,
-   "sorare": 38.33,
+   "pace": 1.022,
+   "blow": 0.994,
+   "reasons": [
+    "props +0% vs historique"
+   ],
+   "upside": 0.195,
+   "sorare": 37.71,
    "comps": {
-    "pts": 12.3,
-    "tpm": 0.91,
-    "reb": 12.1,
-    "ast": 2.74,
+    "pts": 12.9,
+    "tpm": 1.0,
+    "reb": 12.25,
+    "ast": 2.6,
     "stl": 0.41,
     "blk": 1.93,
     "tov": 1.12
    },
    "histComps": {
-    "pts": 12.56,
-    "tpm": 0.93,
-    "reb": 12.35,
-    "ast": 2.8,
+    "pts": 12.49,
+    "tpm": 0.92,
+    "reb": 12.29,
+    "ast": 2.78,
     "stl": 0.42,
-    "blk": 1.97,
+    "blk": 1.96,
     "tov": 1.14
+   },
+   "lines": {
+    "pts": [
+     [
+      10.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      11.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      12.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      13.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      14.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      15.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "tpm": [
+     [
+      0.5,
+      0.625,
+      "-200",
+      "+150"
+     ]
+    ],
+    "reb": [
+     [
+      10.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      11.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      12.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      13.5,
+      0.367,
+      "+155",
+      "-210"
+     ]
+    ],
+    "ast": [
+     [
+      2.5,
+      0.48,
+      "-105",
+      "-125"
+     ]
+    ]
    }
   },
   "donovan-mitchell-19960907": {
@@ -711,44 +1273,124 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 4.0,
    "bonus": 0.1,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 46.41,
-   "sd": 20.9,
-   "raw": 42.19,
-   "hist": 46.41,
-   "usesProps": false,
+   "exp": 43.89,
+   "sd": 13.58,
+   "raw": 39.9,
+   "hist": 46.81,
+   "usesProps": true,
    "estMin": 35.6,
    "sdMin": 3.2,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.208,
-   "sorare": 39.8,
+   "pace": 0.989,
+   "blow": 0.989,
+   "reasons": [
+    "props -6% vs historique"
+   ],
+   "upside": 0.148,
+   "sorare": 40.54,
    "comps": {
-    "pts": 28.09,
+    "pts": 24.75,
     "tpm": 2.33,
     "reb": 3.96,
-    "ast": 4.67,
+    "ast": 4.45,
     "stl": 1.72,
     "blk": 0.51,
     "tov": 2.64
    },
    "histComps": {
-    "pts": 27.24,
-    "tpm": 2.26,
-    "reb": 3.84,
-    "ast": 4.53,
-    "stl": 1.67,
-    "blk": 0.49,
-    "tov": 2.56
+    "pts": 27.48,
+    "tpm": 2.28,
+    "reb": 3.87,
+    "ast": 4.57,
+    "stl": 1.68,
+    "blk": 0.5,
+    "tov": 2.58
+   },
+   "lines": {
+    "pts": [
+     [
+      20.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
+      21.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      22.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      23.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      24.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      25.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      26.5,
+      0.417,
+      "+125",
+      "-165"
+     ],
+     [
+      27.5,
+      0.375,
+      "+150",
+      "-200"
+     ],
+     [
+      28.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      4.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      5.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ]
    }
   },
   "dylan-harper-20060302": {
@@ -757,46 +1399,153 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 0.6,
    "pctSrc": "ESPN : Day-To-Day, compté 60% (hypothèse). Harper (ankle) is questionable for Tuesday's game versus Cleveland, Jared Weiss of The Athletic reports.",
-   "exp": 27.04,
-   "sd": 15.93,
-   "raw": 27.04,
-   "hist": 27.04,
-   "usesProps": false,
+   "exp": 29.4,
+   "sd": 12.13,
+   "raw": 29.4,
+   "hist": 26.75,
+   "usesProps": true,
    "estMin": 27,
    "sdMin": 8.2,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 0.983,
+   "pace": 1.024,
+   "blow": 0.989,
    "reasons": [
-    "ESPN Day-To-Day"
+    "ESPN Day-To-Day",
+    "props +10% vs historique"
    ],
-   "upside": 0.262,
-   "sorare": 34.53,
+   "upside": 0.208,
+   "sorare": 34.48,
    "comps": {
-    "pts": 18.25,
-    "tpm": 0.84,
-    "reb": 3.9,
-    "ast": 3.59,
+    "pts": 17.98,
+    "tpm": 1.15,
+    "reb": 4.85,
+    "ast": 4.75,
     "stl": 0.42,
     "blk": 0.0,
     "tov": 2.0
    },
    "histComps": {
-    "pts": 18.69,
-    "tpm": 0.86,
-    "reb": 3.99,
-    "ast": 3.68,
+    "pts": 18.49,
+    "tpm": 0.85,
+    "reb": 3.95,
+    "ast": 3.64,
     "stl": 0.43,
     "blk": 0.0,
-    "tov": 2.05
+    "tov": 2.03
+   },
+   "lines": {
+    "pts": [
+     [
+      14.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      15.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      16.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      17.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      18.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      19.5,
+      0.417,
+      "+125",
+      "-165"
+     ],
+     [
+      20.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      21.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "tpm": [
+     [
+      0.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      1.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      4.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
+      5.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.677,
+      "-260",
+      "+190"
+     ],
+     [
+      4.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      5.5,
+      0.354,
+      "+165",
+      "-220"
+     ]
+    ]
    }
   },
   "evan-mobley-20010618": {
@@ -805,44 +1554,133 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.0,
    "bonus": 0.15,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 27.33,
-   "sd": 17.39,
-   "raw": 23.76,
-   "hist": 27.33,
-   "usesProps": false,
+   "exp": 39.38,
+   "sd": 17.22,
+   "raw": 34.24,
+   "hist": 27.56,
+   "usesProps": true,
    "estMin": 29.8,
    "sdMin": 4.9,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.266,
-   "sorare": 32.53,
+   "pace": 0.989,
+   "blow": 0.989,
+   "reasons": [
+    "props +34% vs historique",
+    "élan props +7%"
+   ],
+   "upside": 0.241,
+   "sorare": 33.12,
    "comps": {
-    "pts": 11.5,
+    "pts": 15.81,
     "tpm": 0.75,
-    "reb": 5.75,
-    "ast": 2.75,
+    "reb": 7.8,
+    "ast": 3.2,
     "stl": 1.0,
     "blk": 0.75,
     "tov": 2.0
    },
    "histComps": {
-    "pts": 11.15,
+    "pts": 11.25,
     "tpm": 0.73,
-    "reb": 5.58,
-    "ast": 2.67,
-    "stl": 0.97,
+    "reb": 5.63,
+    "ast": 2.69,
+    "stl": 0.98,
     "blk": 0.73,
-    "tov": 1.94
+    "tov": 1.96
+   },
+   "lines": {
+    "pts": [
+     [
+      12.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      13.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      14.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      15.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      16.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      17.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      18.5,
+      0.347,
+      "+170",
+      "-230"
+     ],
+     [
+      19.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ],
+    "reb": [
+     [
+      6.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      7.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      8.5,
+      0.398,
+      "+135",
+      "-180"
+     ]
+    ],
+    "ast": [
+     [
+      2.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      3.5,
+      0.408,
+      "+130",
+      "-170"
+     ]
+    ]
    }
   },
   "harrison-barnes-19920530": {
@@ -851,15 +1689,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.904,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
-   "exp": 8.52,
+   "exp": 8.35,
    "sd": 5.8,
-   "raw": 8.12,
-   "hist": 8.52,
+   "raw": 7.95,
+   "hist": 8.35,
    "usesProps": false,
    "estMin": 14.4,
    "sdMin": 6.6,
@@ -867,13 +1705,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.025,
+   "pace": 1.024,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 90% des matchs"
    ],
    "upside": 0.283,
-   "sorare": 6.05,
+   "sorare": 6.79,
    "comps": {
     "pts": 3.45,
     "tpm": 0.49,
@@ -884,11 +1722,11 @@
     "tov": 0.2
    },
    "histComps": {
-    "pts": 3.68,
-    "tpm": 0.52,
-    "reb": 1.69,
-    "ast": 1.26,
-    "stl": 0.11,
+    "pts": 3.61,
+    "tpm": 0.51,
+    "reb": 1.65,
+    "ast": 1.23,
+    "stl": 0.1,
     "blk": 0.0,
     "tov": 0.21
    }
@@ -899,15 +1737,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.56,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 13.23,
+   "exp": 12.97,
    "sd": 12.79,
-   "raw": 12.6,
-   "hist": 13.23,
+   "raw": 12.35,
+   "hist": 12.97,
    "usesProps": false,
    "estMin": 10.4,
    "sdMin": 8.3,
@@ -915,13 +1753,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.025,
+   "pace": 1.024,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 56% des matchs"
    ],
    "upside": 0.333,
-   "sorare": 10.24,
+   "sorare": 10.26,
    "comps": {
     "pts": 4.0,
     "tpm": 1.2,
@@ -932,11 +1770,11 @@
     "tov": 0.2
    },
    "histComps": {
-    "pts": 4.27,
-    "tpm": 1.28,
-    "reb": 0.85,
-    "ast": 1.28,
-    "stl": 1.28,
+    "pts": 4.19,
+    "tpm": 1.26,
+    "reb": 0.84,
+    "ast": 1.26,
+    "stl": 1.26,
     "blk": 0.21,
     "tov": 0.21
    }
@@ -947,44 +1785,147 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 27.55,
-   "sd": 14.54,
-   "raw": 26.24,
-   "hist": 27.55,
-   "usesProps": false,
+   "exp": 35.61,
+   "sd": 13.09,
+   "raw": 33.92,
+   "hist": 27.41,
+   "usesProps": true,
    "estMin": 32.4,
    "sdMin": 4.0,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.291,
-   "sorare": 23.25,
+   "pace": 1.022,
+   "blow": 0.994,
+   "reasons": [
+    "props +21% vs historique",
+    "élan props +7%"
+   ],
+   "upside": 0.246,
+   "sorare": 31.44,
    "comps": {
-    "pts": 18.32,
-    "tpm": 1.87,
-    "reb": 2.54,
-    "ast": 4.24,
+    "pts": 19.78,
+    "tpm": 2.05,
+    "reb": 3.2,
+    "ast": 6.7,
     "stl": 0.85,
     "blk": 0.34,
     "tov": 3.73
    },
    "histComps": {
-    "pts": 18.7,
-    "tpm": 1.91,
-    "reb": 2.59,
-    "ast": 4.33,
-    "stl": 0.87,
+    "pts": 18.61,
+    "tpm": 1.9,
+    "reb": 2.58,
+    "ast": 4.31,
+    "stl": 0.86,
     "blk": 0.35,
-    "tov": 3.81
+    "tov": 3.79
+   },
+   "lines": {
+    "pts": [
+     [
+      16.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      17.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      18.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      19.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      20.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      21.5,
+      0.408,
+      "+130",
+      "-170"
+     ],
+     [
+      22.5,
+      0.36,
+      "+160",
+      "-215"
+     ],
+     [
+      23.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
+      2.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ],
+    "reb": [
+     [
+      2.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      3.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "ast": [
+     [
+      5.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      6.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      7.5,
+      0.367,
+      "+155",
+      "-210"
+     ]
+    ]
    }
   },
   "james-harden-19890826": {
@@ -993,44 +1934,132 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 36.38,
-   "sd": 19.39,
-   "raw": 33.07,
-   "hist": 36.38,
-   "usesProps": false,
+   "exp": 33.33,
+   "sd": 12.2,
+   "raw": 30.3,
+   "hist": 36.7,
+   "usesProps": true,
    "estMin": 33,
    "sdMin": 3.8,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.218,
-   "sorare": 34.07,
+   "pace": 0.989,
+   "blow": 0.989,
+   "reasons": [
+    "props -9% vs historique"
+   ],
+   "upside": 0.173,
+   "sorare": 35.49,
    "comps": {
-    "pts": 19.74,
-    "tpm": 2.91,
+    "pts": 16.78,
+    "tpm": 2.45,
     "reb": 4.23,
-    "ast": 6.68,
+    "ast": 6.4,
     "stl": 0.66,
     "blk": 0.19,
     "tov": 3.1
    },
    "histComps": {
-    "pts": 19.15,
-    "tpm": 2.82,
-    "reb": 4.1,
-    "ast": 6.48,
-    "stl": 0.64,
-    "blk": 0.18,
-    "tov": 3.01
+    "pts": 19.31,
+    "tpm": 2.85,
+    "reb": 4.14,
+    "ast": 6.54,
+    "stl": 0.65,
+    "blk": 0.19,
+    "tov": 3.03
+   },
+   "lines": {
+    "pts": [
+     [
+      13.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      14.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      15.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      16.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      17.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      18.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      19.5,
+      0.354,
+      "+165",
+      "-220"
+     ],
+     [
+      20.5,
+      0.308,
+      "+205",
+      "-280"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      2.5,
+      0.446,
+      "+110",
+      "-145"
+     ]
+    ],
+    "ast": [
+     [
+      5.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      6.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      7.5,
+      0.329,
+      "+185",
+      "-250"
+     ]
+    ]
    }
   },
   "jarrett-allen-19980421": {
@@ -1039,29 +2068,31 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
-   "stars": 3.0,
+   "recorded": "2026-12-15T06:57Z",
+   "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 26.99,
-   "sd": 15.59,
-   "raw": 25.7,
-   "hist": 26.99,
-   "usesProps": false,
+   "exp": 25.93,
+   "sd": 10.29,
+   "raw": 24.7,
+   "hist": 27.22,
+   "usesProps": true,
    "estMin": 29.2,
    "sdMin": 3.0,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.313,
-   "sorare": 30.17,
+   "pace": 0.989,
+   "blow": 0.989,
+   "reasons": [
+    "props -5% vs historique"
+   ],
+   "upside": 0.23,
+   "sorare": 30.05,
    "comps": {
-    "pts": 12.42,
+    "pts": 10.59,
     "tpm": 0.0,
     "reb": 7.47,
     "ast": 1.94,
@@ -1070,13 +2101,53 @@
     "tov": 1.65
    },
    "histComps": {
-    "pts": 12.05,
+    "pts": 12.15,
     "tpm": 0.0,
-    "reb": 7.25,
-    "ast": 1.88,
+    "reb": 7.31,
+    "ast": 1.9,
     "stl": 0.76,
-    "blk": 1.04,
-    "tov": 1.6
+    "blk": 1.05,
+    "tov": 1.61
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      9.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      10.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      11.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      12.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      13.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ]
    }
   },
   "jaylon-tyson-20021202": {
@@ -1085,15 +2156,15 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 16.19,
+   "exp": 16.33,
    "sd": 12.83,
-   "raw": 15.42,
-   "hist": 16.19,
+   "raw": 15.56,
+   "hist": 16.33,
    "usesProps": false,
    "estMin": 28,
    "sdMin": 5.6,
@@ -1101,11 +2172,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 0.983,
+   "pace": 0.989,
+   "blow": 0.989,
    "reasons": [],
    "upside": 0.372,
-   "sorare": 18.87,
+   "sorare": 18.98,
    "comps": {
     "pts": 7.65,
     "tpm": 1.55,
@@ -1116,13 +2187,13 @@
     "tov": 1.96
    },
    "histComps": {
-    "pts": 7.42,
-    "tpm": 1.5,
-    "reb": 3.4,
-    "ast": 2.01,
+    "pts": 7.48,
+    "tpm": 1.52,
+    "reb": 3.43,
+    "ast": 2.03,
     "stl": 0.81,
     "blk": 0.3,
-    "tov": 1.9
+    "tov": 1.92
    }
   },
   "jayson-kent-20020203": {
@@ -1131,15 +2202,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 8.1,
+   "exp": 8.03,
    "sd": 6.86,
-   "raw": 8.1,
-   "hist": 8.1,
+   "raw": 8.03,
+   "hist": 8.03,
    "usesProps": false,
    "estMin": 13.2,
    "sdMin": 8.1,
@@ -1147,13 +2218,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 82% des matchs"
    ],
    "upside": 0.297,
-   "sorare": 1.49,
+   "sorare": 10.84,
    "comps": {
     "pts": 4.05,
     "tpm": 1.16,
@@ -1164,13 +2235,13 @@
     "tov": 0.48
    },
    "histComps": {
-    "pts": 4.26,
-    "tpm": 1.22,
-    "reb": 1.93,
-    "ast": 0.31,
-    "stl": 0.31,
+    "pts": 4.22,
+    "tpm": 1.21,
+    "reb": 1.91,
+    "ast": 0.3,
+    "stl": 0.3,
     "blk": 0.0,
-    "tov": 0.51
+    "tov": 0.5
    }
   },
   "john-tonje-20010423": {
@@ -1179,15 +2250,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 3.89,
+   "exp": 3.86,
    "sd": 3.07,
-   "raw": 3.89,
-   "hist": 3.89,
+   "raw": 3.86,
+   "hist": 3.86,
    "usesProps": false,
    "estMin": 4,
    "sdMin": 3.0,
@@ -1195,8 +2266,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 47% des matchs"
    ],
@@ -1212,10 +2283,10 @@
     "tov": 0.14
    },
    "histComps": {
-    "pts": 1.65,
+    "pts": 1.64,
     "tpm": 0.15,
-    "reb": 1.2,
-    "ast": 0.6,
+    "reb": 1.19,
+    "ast": 0.59,
     "stl": 0.0,
     "blk": 0.0,
     "tov": 0.15
@@ -1227,15 +2298,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.818,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 8.3,
+   "exp": 8.13,
    "sd": 6.22,
-   "raw": 7.9,
-   "hist": 8.3,
+   "raw": 7.74,
+   "hist": 8.13,
    "usesProps": false,
    "estMin": 10.8,
    "sdMin": 4.2,
@@ -1243,13 +2314,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.025,
+   "pace": 1.024,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 82% des matchs"
    ],
    "upside": 0.3,
-   "sorare": 12.09,
+   "sorare": 11.31,
    "comps": {
     "pts": 2.05,
     "tpm": 0.18,
@@ -1260,11 +2331,11 @@
     "tov": 0.36
    },
    "histComps": {
-    "pts": 2.19,
+    "pts": 2.15,
     "tpm": 0.19,
-    "reb": 1.33,
-    "ast": 1.24,
-    "stl": 0.76,
+    "reb": 1.31,
+    "ast": 1.21,
+    "stl": 0.74,
     "blk": 0.19,
     "tov": 0.38
    }
@@ -1275,15 +2346,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 0.0,
-   "pctSrc": "ESPN : Out. Holiday (shoulder) won't play in Saturday's game against the Hawks.",
-   "exp": 34.2,
+   "pctSrc": "ESPN : Out. Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets.",
+   "exp": 34.02,
    "sd": 18.15,
-   "raw": 32.57,
-   "hist": 34.2,
+   "raw": 32.4,
+   "hist": 34.02,
    "usesProps": false,
    "estMin": 31.8,
    "sdMin": 3.0,
@@ -1291,13 +2362,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
+   "pace": 1.022,
+   "blow": 0.994,
    "reasons": [
     "ESPN Out"
    ],
    "upside": 0.278,
-   "sorare": 28.82,
+   "sorare": 0.0,
    "comps": {
     "pts": 15.64,
     "tpm": 2.49,
@@ -1308,13 +2379,13 @@
     "tov": 2.59
    },
    "histComps": {
-    "pts": 15.97,
-    "tpm": 2.54,
-    "reb": 4.54,
-    "ast": 5.5,
-    "stl": 1.58,
-    "blk": 0.32,
-    "tov": 2.64
+    "pts": 15.89,
+    "tpm": 2.53,
+    "reb": 4.52,
+    "ast": 5.48,
+    "stl": 1.57,
+    "blk": 0.31,
+    "tov": 2.63
    }
   },
   "julian-champagnie-20010629": {
@@ -1323,44 +2394,68 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
-   "stars": 2.5,
+   "recorded": "2026-12-15T06:57Z",
+   "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 22.32,
-   "sd": 13.24,
-   "raw": 22.32,
-   "hist": 22.32,
-   "usesProps": false,
+   "exp": 22.4,
+   "sd": 9.3,
+   "raw": 22.4,
+   "hist": 22.09,
+   "usesProps": true,
    "estMin": 28.4,
    "sdMin": 4.1,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.274,
-   "sorare": 23.71,
+   "pace": 1.024,
+   "blow": 0.989,
+   "reasons": [
+    "props +1% vs historique"
+   ],
+   "upside": 0.207,
+   "sorare": 25.78,
    "comps": {
     "pts": 9.22,
     "tpm": 2.03,
-    "reb": 4.89,
+    "reb": 5.45,
     "ast": 1.84,
     "stl": 0.74,
     "blk": 0.65,
     "tov": 1.11
    },
    "histComps": {
-    "pts": 9.44,
-    "tpm": 2.08,
-    "reb": 5.01,
-    "ast": 1.88,
-    "stl": 0.76,
-    "blk": 0.67,
-    "tov": 1.14
+    "pts": 9.34,
+    "tpm": 2.06,
+    "reb": 4.95,
+    "ast": 1.86,
+    "stl": 0.75,
+    "blk": 0.66,
+    "tov": 1.12
+   },
+   "lines": {
+    "reb": [
+     [
+      4.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      5.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      6.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ]
    }
   },
   "julian-strawther-20020418": {
@@ -1369,15 +2464,15 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
-   "stars": 2.0,
+   "recorded": "2026-12-15T06:57Z",
+   "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 21.39,
+   "exp": 22.02,
    "sd": 10.74,
-   "raw": 21.39,
-   "hist": 21.39,
+   "raw": 22.02,
+   "hist": 22.02,
    "usesProps": false,
    "estMin": 19.8,
    "sdMin": 4.6,
@@ -1385,13 +2480,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.021,
+   "pace": 1.033,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 73% des matchs"
    ],
    "upside": 0.225,
-   "sorare": 13.34,
+   "sorare": 10.61,
    "comps": {
     "pts": 11.79,
     "tpm": 1.96,
@@ -1402,13 +2497,13 @@
     "tov": 0.76
    },
    "histComps": {
-    "pts": 12.06,
-    "tpm": 2.01,
-    "reb": 3.87,
-    "ast": 2.17,
-    "stl": 0.31,
+    "pts": 12.42,
+    "tpm": 2.06,
+    "reb": 3.98,
+    "ast": 2.23,
+    "stl": 0.32,
     "blk": 0.0,
-    "tov": 0.78
+    "tov": 0.8
    }
   },
   "keldon-johnson-19991011": {
@@ -1417,15 +2512,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "ESPN : Out. Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-   "exp": 15.58,
+   "exp": 15.36,
    "sd": 9.62,
-   "raw": 15.58,
-   "hist": 15.58,
+   "raw": 15.36,
+   "hist": 15.36,
    "usesProps": false,
    "estMin": 19.8,
    "sdMin": 4.8,
@@ -1433,8 +2528,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.004,
+   "pace": 1.024,
+   "blow": 1.006,
    "reasons": [
     "ESPN Out"
    ],
@@ -1450,13 +2545,13 @@
     "tov": 0.86
    },
    "histComps": {
-    "pts": 7.14,
+    "pts": 7.04,
     "tpm": 0.54,
-    "reb": 4.07,
-    "ast": 1.9,
+    "reb": 4.01,
+    "ast": 1.88,
     "stl": 0.54,
     "blk": 0.09,
-    "tov": 0.9
+    "tov": 0.89
    }
   },
   "luke-kornet-19950715": {
@@ -1465,15 +2560,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "ESPN : Out. Kornet (personal) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "exp": 10.46,
+   "exp": 10.26,
    "sd": 7.46,
-   "raw": 10.46,
-   "hist": 10.46,
+   "raw": 10.26,
+   "hist": 10.26,
    "usesProps": false,
    "estMin": 14.2,
    "sdMin": 5.6,
@@ -1481,13 +2576,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.025,
+   "pace": 1.024,
+   "blow": 1.022,
    "reasons": [
     "ESPN Out"
    ],
    "upside": 0.254,
-   "sorare": 10.3,
+   "sorare": 0.0,
    "comps": {
     "pts": 3.94,
     "tpm": 0.0,
@@ -1498,12 +2593,12 @@
     "tov": 0.18
    },
    "histComps": {
-    "pts": 4.21,
+    "pts": 4.12,
     "tpm": 0.0,
-    "reb": 2.94,
-    "ast": 1.57,
+    "reb": 2.88,
+    "ast": 1.54,
     "stl": 0.19,
-    "blk": 0.1,
+    "blk": 0.09,
     "tov": 0.19
    }
   },
@@ -1513,15 +2608,15 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.818,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 12.03,
+   "exp": 12.02,
    "sd": 9.47,
-   "raw": 12.03,
-   "hist": 12.03,
+   "raw": 12.02,
+   "hist": 12.02,
    "usesProps": false,
    "estMin": 13,
    "sdMin": 7.7,
@@ -1529,13 +2624,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 1.025,
+   "pace": 0.989,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 82% des matchs"
    ],
    "upside": 0.298,
-   "sorare": 9.27,
+   "sorare": 9.74,
    "comps": {
     "pts": 6.02,
     "tpm": 0.66,
@@ -1546,7 +2641,7 @@
     "tov": 0.73
    },
    "histComps": {
-    "pts": 6.09,
+    "pts": 6.08,
     "tpm": 0.67,
     "reb": 3.64,
     "ast": 1.33,
@@ -1561,15 +2656,15 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 15.66,
+   "exp": 16.12,
    "sd": 10.65,
-   "raw": 15.66,
-   "hist": 15.66,
+   "raw": 16.12,
+   "hist": 16.12,
    "usesProps": false,
    "estMin": 15.4,
    "sdMin": 4.8,
@@ -1577,11 +2672,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.021,
+   "pace": 1.033,
+   "blow": 1.02,
    "reasons": [],
    "upside": 0.205,
-   "sorare": 12.18,
+   "sorare": 9.96,
    "comps": {
     "pts": 7.24,
     "tpm": 0.69,
@@ -1592,11 +2687,11 @@
     "tov": 0.23
    },
    "histComps": {
-    "pts": 7.41,
-    "tpm": 0.71,
-    "reb": 4.35,
-    "ast": 0.47,
-    "stl": 0.47,
+    "pts": 7.63,
+    "tpm": 0.73,
+    "reb": 4.48,
+    "ast": 0.48,
+    "stl": 0.48,
     "blk": 0.24,
     "tov": 0.24
    }
@@ -1607,30 +2702,32 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 19.55,
-   "sd": 10.69,
-   "raw": 18.62,
-   "hist": 19.55,
-   "usesProps": false,
+   "exp": 17.85,
+   "sd": 6.73,
+   "raw": 17.0,
+   "hist": 19.64,
+   "usesProps": true,
    "estMin": 21.4,
    "sdMin": 5.2,
    "role": "milieu",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 1.004,
-   "reasons": [],
-   "upside": 0.219,
-   "sorare": 18.26,
+   "pace": 0.989,
+   "blow": 1.006,
+   "reasons": [
+    "props -9% vs historique"
+   ],
+   "upside": 0.162,
+   "sorare": 13.64,
    "comps": {
-    "pts": 9.8,
-    "tpm": 1.62,
+    "pts": 8.19,
+    "tpm": 1.4,
     "reb": 2.43,
     "ast": 1.98,
     "stl": 1.17,
@@ -1638,13 +2735,55 @@
     "tov": 1.17
    },
    "histComps": {
-    "pts": 9.71,
-    "tpm": 1.6,
-    "reb": 2.41,
-    "ast": 1.96,
+    "pts": 9.75,
+    "tpm": 1.61,
+    "reb": 2.42,
+    "ast": 1.97,
     "stl": 1.16,
     "blk": 0.09,
     "tov": 1.16
+   },
+   "lines": {
+    "pts": [
+     [
+      6.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      7.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      8.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      9.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      10.5,
+      0.329,
+      "+185",
+      "-250"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ]
    }
   },
   "micah-potter-19980406": {
@@ -1653,15 +2792,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 10.63,
+   "exp": 10.53,
    "sd": 7.94,
-   "raw": 10.63,
-   "hist": 10.63,
+   "raw": 10.53,
+   "hist": 10.53,
    "usesProps": false,
    "estMin": 12.4,
    "sdMin": 5.5,
@@ -1669,13 +2808,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 82% des matchs"
    ],
    "upside": 0.27,
-   "sorare": 1.79,
+   "sorare": 7.69,
    "comps": {
     "pts": 3.16,
     "tpm": 0.58,
@@ -1686,10 +2825,10 @@
     "tov": 0.47
    },
    "histComps": {
-    "pts": 3.32,
-    "tpm": 0.61,
-    "reb": 3.69,
-    "ast": 1.1,
+    "pts": 3.29,
+    "tpm": 0.6,
+    "reb": 3.66,
+    "ast": 1.09,
     "stl": 0.24,
     "blk": 0.24,
     "tov": 0.49
@@ -1701,29 +2840,31 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
-   "stars": 2.0,
+   "recorded": "2026-12-15T06:57Z",
+   "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 26.27,
-   "sd": 15.53,
-   "raw": 25.02,
-   "hist": 26.27,
-   "usesProps": false,
+   "exp": 25.52,
+   "sd": 10.36,
+   "raw": 24.3,
+   "hist": 26.5,
+   "usesProps": true,
    "estMin": 28.8,
    "sdMin": 3.3,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.311,
-   "sorare": 24.55,
+   "pace": 0.989,
+   "blow": 0.989,
+   "reasons": [
+    "props -4% vs historique"
+   ],
+   "upside": 0.225,
+   "sorare": 25.42,
    "comps": {
-    "pts": 12.09,
+    "pts": 10.59,
     "tpm": 1.64,
     "reb": 4.41,
     "ast": 1.95,
@@ -1732,13 +2873,53 @@
     "tov": 1.74
    },
    "histComps": {
-    "pts": 11.73,
-    "tpm": 1.59,
-    "reb": 4.28,
-    "ast": 1.89,
-    "stl": 1.1,
-    "blk": 1.29,
-    "tov": 1.69
+    "pts": 11.83,
+    "tpm": 1.6,
+    "reb": 4.31,
+    "ast": 1.91,
+    "stl": 1.11,
+    "blk": 1.3,
+    "tov": 1.7
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      9.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      10.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      11.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      12.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      13.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ]
    }
   },
   "robert-williams-iii-19971017": {
@@ -1747,15 +2928,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 17.57,
+   "exp": 17.41,
    "sd": 8.97,
-   "raw": 17.57,
-   "hist": 17.57,
+   "raw": 17.41,
+   "hist": 17.41,
    "usesProps": false,
    "estMin": 17.6,
    "sdMin": 3.0,
@@ -1763,13 +2944,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 73% des matchs"
    ],
    "upside": 0.256,
-   "sorare": 11.7,
+   "sorare": 17.7,
    "comps": {
     "pts": 3.99,
     "tpm": 0.0,
@@ -1780,13 +2961,13 @@
     "tov": 0.51
    },
    "histComps": {
-    "pts": 4.2,
+    "pts": 4.16,
     "tpm": 0.0,
-    "reb": 6.67,
-    "ast": 1.07,
+    "reb": 6.61,
+    "ast": 1.06,
     "stl": 0.43,
-    "blk": 1.19,
-    "tov": 0.54
+    "blk": 1.18,
+    "tov": 0.53
    }
   },
   "sam-merrill-19960515": {
@@ -1795,44 +2976,102 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 20.59,
-   "sd": 14.89,
-   "raw": 19.61,
-   "hist": 20.59,
-   "usesProps": false,
+   "exp": 19.53,
+   "sd": 9.74,
+   "raw": 18.6,
+   "hist": 20.69,
+   "usesProps": true,
    "estMin": 25.4,
    "sdMin": 3.2,
    "role": "milieu",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 1.004,
-   "reasons": [],
-   "upside": 0.363,
-   "sorare": 19.03,
+   "pace": 0.989,
+   "blow": 1.006,
+   "reasons": [
+    "props -6% vs historique"
+   ],
+   "upside": 0.302,
+   "sorare": 19.07,
    "comps": {
-    "pts": 8.43,
+    "pts": 7.44,
     "tpm": 1.65,
     "reb": 2.16,
-    "ast": 2.16,
+    "ast": 1.9,
     "stl": 1.23,
     "blk": 0.51,
     "tov": 0.62
    },
    "histComps": {
-    "pts": 8.35,
-    "tpm": 1.63,
-    "reb": 2.14,
-    "ast": 2.14,
+    "pts": 8.39,
+    "tpm": 1.64,
+    "reb": 2.15,
+    "ast": 2.15,
     "stl": 1.22,
     "blk": 0.51,
-    "tov": 0.61
+    "tov": 0.62
+   },
+   "lines": {
+    "pts": [
+     [
+      5.5,
+      0.66,
+      "-240",
+      "+175"
+     ],
+     [
+      6.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      7.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      8.5,
+      0.408,
+      "+130",
+      "-170"
+     ],
+     [
+      9.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.49,
+      "-110",
+      "-120"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      2.5,
+      0.308,
+      "+205",
+      "-280"
+     ]
+    ]
    }
   },
   "scoot-henderson-20040203": {
@@ -1841,30 +3080,32 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 26.54,
-   "sd": 15.94,
-   "raw": 26.54,
-   "hist": 26.54,
-   "usesProps": false,
+   "exp": 25.5,
+   "sd": 10.66,
+   "raw": 25.5,
+   "hist": 26.41,
+   "usesProps": true,
    "estMin": 29,
    "sdMin": 4.5,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.334,
-   "sorare": 18.7,
+   "pace": 1.022,
+   "blow": 0.994,
+   "reasons": [
+    "props -3% vs historique"
+   ],
+   "upside": 0.248,
+   "sorare": 20.04,
    "comps": {
-    "pts": 15.06,
-    "tpm": 2.14,
+    "pts": 14.5,
+    "tpm": 2.15,
     "reb": 3.56,
     "ast": 2.85,
     "stl": 0.71,
@@ -1872,13 +3113,31 @@
     "tov": 1.53
    },
    "histComps": {
-    "pts": 15.38,
-    "tpm": 2.18,
-    "reb": 3.63,
-    "ast": 2.91,
+    "pts": 15.3,
+    "tpm": 2.17,
+    "reb": 3.62,
+    "ast": 2.89,
     "stl": 0.72,
     "blk": 0.42,
-    "tov": 1.56
+    "tov": 1.55
+   },
+   "lines": {
+    "pts": [
+     [
+      14.5,
+      0.5,
+      "-114",
+      "-114"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.368,
+      "154",
+      "-210"
+     ]
+    ]
    }
   },
   "sidy-cissoko-20040402": {
@@ -1887,15 +3146,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 20.37,
+   "exp": 20.24,
    "sd": 12.47,
-   "raw": 19.4,
-   "hist": 20.37,
+   "raw": 19.28,
+   "hist": 20.24,
    "usesProps": false,
    "estMin": 26.2,
    "sdMin": 4.1,
@@ -1903,11 +3162,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.007,
+   "pace": 1.022,
+   "blow": 1.008,
    "reasons": [],
    "upside": 0.284,
-   "sorare": 18.12,
+   "sorare": 20.86,
    "comps": {
     "pts": 7.47,
     "tpm": 1.32,
@@ -1918,11 +3177,11 @@
     "tov": 0.85
    },
    "histComps": {
-    "pts": 7.75,
-    "tpm": 1.37,
-    "reb": 3.83,
-    "ast": 1.87,
-    "stl": 0.99,
+    "pts": 7.7,
+    "tpm": 1.36,
+    "reb": 3.8,
+    "ast": 1.86,
+    "stl": 0.98,
     "blk": 0.59,
     "tov": 0.88
    }
@@ -1933,29 +3192,31 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 4.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 43.32,
-   "sd": 21.54,
-   "raw": 43.32,
-   "hist": 43.32,
-   "usesProps": false,
+   "exp": 38.8,
+   "sd": 13.51,
+   "raw": 38.8,
+   "hist": 42.86,
+   "usesProps": true,
    "estMin": 36,
    "sdMin": 3.0,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.193,
-   "sorare": 42.45,
+   "pace": 1.024,
+   "blow": 0.989,
+   "reasons": [
+    "props -9% vs historique"
+   ],
+   "upside": 0.134,
+   "sorare": 42.37,
    "comps": {
-    "pts": 20.94,
+    "pts": 17.38,
     "tpm": 3.3,
     "reb": 6.19,
     "ast": 7.32,
@@ -1964,13 +3225,59 @@
     "tov": 2.48
    },
    "histComps": {
-    "pts": 21.44,
-    "tpm": 3.38,
-    "reb": 6.34,
-    "ast": 7.5,
-    "stl": 0.85,
-    "blk": 0.74,
-    "tov": 2.54
+    "pts": 21.22,
+    "tpm": 3.34,
+    "reb": 6.27,
+    "ast": 7.42,
+    "stl": 0.84,
+    "blk": 0.73,
+    "tov": 2.51
+   },
+   "lines": {
+    "pts": [
+     [
+      14.5,
+      0.66,
+      "-240",
+      "+175"
+     ],
+     [
+      15.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      16.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      17.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      18.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      19.5,
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      20.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ]
    }
   },
   "tarris-reed-jr-20030805": {
@@ -1979,15 +3286,15 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.646,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
-   "exp": 5.72,
+   "exp": 5.6,
    "sd": 5.57,
-   "raw": 5.45,
-   "hist": 5.72,
+   "raw": 5.34,
+   "hist": 5.6,
    "usesProps": false,
    "estMin": 8,
    "sdMin": 3.4,
@@ -1995,13 +3302,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 1.025,
+   "pace": 1.024,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 65% des matchs"
    ],
    "upside": 0.33,
-   "sorare": 0.84,
+   "sorare": 8.6,
    "comps": {
     "pts": 0.99,
     "tpm": 0.0,
@@ -2012,13 +3319,13 @@
     "tov": 0.66
    },
    "histComps": {
-    "pts": 1.06,
+    "pts": 1.04,
     "tpm": 0.0,
-    "reb": 3.28,
+    "reb": 3.21,
     "ast": 0.23,
     "stl": 0.23,
     "blk": 0.23,
-    "tov": 0.7
+    "tov": 0.69
    }
   },
   "thomas-bryant-19970731": {
@@ -2027,15 +3334,15 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.818,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 16.38,
+   "exp": 16.37,
    "sd": 10.83,
-   "raw": 16.38,
-   "hist": 16.38,
+   "raw": 16.37,
+   "hist": 16.37,
    "usesProps": false,
    "estMin": 16,
    "sdMin": 4.8,
@@ -2043,13 +3350,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 1.025,
+   "pace": 0.989,
+   "blow": 1.022,
    "reasons": [
     "banc, joue 82% des matchs"
    ],
    "upside": 0.331,
-   "sorare": 9.04,
+   "sorare": 9.44,
    "comps": {
     "pts": 6.48,
     "tpm": 0.79,
@@ -2075,44 +3382,135 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 2.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 29.3,
-   "sd": 17.77,
-   "raw": 29.3,
-   "hist": 29.3,
-   "usesProps": false,
+   "pct": 0.6,
+   "pctSrc": "ESPN : Day-To-Day, compté 60% (hypothèse). Camara (illness) is listed as questionable for Tuesday's game against the Nuggets.",
+   "exp": 27.7,
+   "sd": 11.7,
+   "raw": 27.7,
+   "hist": 29.15,
+   "usesProps": true,
    "estMin": 36,
    "sdMin": 3.0,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 0.991,
-   "reasons": [],
-   "upside": 0.356,
-   "sorare": 26.12,
+   "pace": 1.022,
+   "blow": 0.994,
+   "reasons": [
+    "ESPN Day-To-Day",
+    "props -5% vs historique"
+   ],
+   "upside": 0.281,
+   "sorare": 26.92,
    "comps": {
-    "pts": 13.79,
-    "tpm": 2.74,
-    "reb": 5.58,
-    "ast": 1.79,
+    "pts": 13.89,
+    "tpm": 2.9,
+    "reb": 4.55,
+    "ast": 1.7,
     "stl": 1.05,
     "blk": 0.84,
     "tov": 1.47
    },
    "histComps": {
-    "pts": 14.08,
-    "tpm": 2.8,
-    "reb": 5.7,
-    "ast": 1.83,
+    "pts": 14.01,
+    "tpm": 2.78,
+    "reb": 5.67,
+    "ast": 1.82,
     "stl": 1.07,
-    "blk": 0.86,
-    "tov": 1.5
+    "blk": 0.85,
+    "tov": 1.49
+   },
+   "lines": {
+    "pts": [
+     [
+      11.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      12.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      13.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      14.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      15.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      16.5,
+      0.347,
+      "+170",
+      "-230"
+     ],
+     [
+      17.5,
+      0.298,
+      "+215",
+      "-295"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      3.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      4.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      5.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.51,
+      "-120",
+      "-110"
+     ]
+    ]
    }
   },
   "trevon-brazile-20030107": {
@@ -2121,15 +3519,15 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 19.24,
+   "exp": 19.8,
    "sd": 12.71,
-   "raw": 19.24,
-   "hist": 19.24,
+   "raw": 19.8,
+   "hist": 19.8,
    "usesProps": false,
    "estMin": 21.4,
    "sdMin": 6.5,
@@ -2137,11 +3535,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.021,
+   "pace": 1.033,
+   "blow": 1.02,
    "reasons": [],
    "upside": 0.289,
-   "sorare": 12.7,
+   "sorare": 9.06,
    "comps": {
     "pts": 7.36,
     "tpm": 1.07,
@@ -2152,13 +3550,13 @@
     "tov": 0.13
    },
    "histComps": {
-    "pts": 7.53,
-    "tpm": 1.09,
-    "reb": 4.25,
+    "pts": 7.75,
+    "tpm": 1.13,
+    "reb": 4.37,
     "ast": 0.28,
-    "stl": 0.55,
-    "blk": 1.23,
-    "tov": 0.13
+    "stl": 0.57,
+    "blk": 1.26,
+    "tov": 0.14
    }
   },
   "tyrese-proctor-20040401": {
@@ -2167,15 +3565,15 @@
    "opp": "SAS",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 7.33,
+   "exp": 7.36,
    "sd": 5.83,
-   "raw": 7.33,
-   "hist": 7.33,
+   "raw": 7.36,
+   "hist": 7.36,
    "usesProps": false,
    "estMin": 19,
    "sdMin": 5.4,
@@ -2183,8 +3581,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.987,
-   "blow": 1.004,
+   "pace": 0.989,
+   "blow": 1.006,
    "reasons": [],
    "upside": 0.244,
    "sorare": 7.97,
@@ -2198,13 +3596,13 @@
     "tov": 0.76
    },
    "histComps": {
-    "pts": 4.4,
+    "pts": 4.42,
     "tpm": 0.47,
     "reb": 1.41,
     "ast": 1.31,
     "stl": 0.0,
     "blk": 0.09,
-    "tov": 0.75
+    "tov": 0.76
    }
   },
   "tyus-jones-19960510": {
@@ -2213,15 +3611,15 @@
    "opp": "POR",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
-   "exp": 3.38,
+   "exp": 3.48,
    "sd": 3.3,
-   "raw": 3.38,
-   "hist": 3.38,
+   "raw": 3.48,
+   "hist": 3.48,
    "usesProps": false,
    "estMin": 8,
    "sdMin": 3.2,
@@ -2229,13 +3627,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.002,
-   "blow": 1.021,
+   "pace": 1.033,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 65% des matchs"
    ],
    "upside": 0.328,
-   "sorare": 6.14,
+   "sorare": 5.91,
    "comps": {
     "pts": 0.92,
     "tpm": 0.08,
@@ -2246,13 +3644,13 @@
     "tov": 0.67
    },
    "histComps": {
-    "pts": 0.94,
+    "pts": 0.97,
     "tpm": 0.08,
-    "reb": 0.59,
-    "ast": 1.53,
+    "reb": 0.61,
+    "ast": 1.58,
     "stl": 0.08,
-    "blk": 0.17,
-    "tov": 0.69
+    "blk": 0.18,
+    "tov": 0.71
    }
   },
   "victor-wembanyama-20040104": {
@@ -2261,29 +3659,31 @@
    "opp": "CLE",
    "game": "SAS@CLE:2026-12-15",
    "tip": "2026-12-16T01:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 5.0,
    "bonus": 0.0,
    "pct": 0.97,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 75.06,
-   "sd": 35.33,
-   "raw": 75.06,
-   "hist": 75.06,
-   "usesProps": false,
+   "exp": 66.3,
+   "sd": 21.85,
+   "raw": 66.3,
+   "hist": 74.27,
+   "usesProps": true,
    "estMin": 37.2,
    "sdMin": 3.0,
    "role": "titulaire",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.042,
-   "blow": 0.983,
-   "reasons": [],
-   "upside": 0.199,
-   "sorare": 71.84,
+   "pace": 1.024,
+   "blow": 0.989,
+   "reasons": [
+    "props -11% vs historique"
+   ],
+   "upside": 0.153,
+   "sorare": 79.64,
    "comps": {
-    "pts": 39.62,
+    "pts": 32.6,
     "tpm": 2.85,
     "reb": 13.81,
     "ast": 3.06,
@@ -2292,13 +3692,77 @@
     "tov": 2.42
    },
    "histComps": {
-    "pts": 40.57,
-    "tpm": 2.92,
-    "reb": 14.14,
-    "ast": 3.13,
-    "stl": 2.05,
-    "blk": 2.92,
-    "tov": 2.48
+    "pts": 40.15,
+    "tpm": 2.89,
+    "reb": 13.99,
+    "ast": 3.1,
+    "stl": 2.03,
+    "blk": 2.89,
+    "tov": 2.45
+   },
+   "lines": {
+    "pts": [
+     [
+      28.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      29.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      30.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      31.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      32.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      33.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      34.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      35.5,
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      36.5,
+      0.347,
+      "+170",
+      "-230"
+     ],
+     [
+      37.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ]
    }
   },
   "yang-hansen-20050626": {
@@ -2307,15 +3771,15 @@
    "opp": "DEN",
    "game": "DEN@POR:2026-12-15",
    "tip": "2026-12-16T04:00Z",
-   "recorded": "2026-12-14T23:33Z",
+   "recorded": "2026-12-15T06:57Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
    "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 2 fois sur ses 10 derniers matchs, compté 30% (recalé sur nos bilans)",
-   "exp": 3.89,
+   "exp": 3.86,
    "sd": 3.77,
-   "raw": 3.89,
-   "hist": 3.89,
+   "raw": 3.86,
+   "hist": 3.86,
    "usesProps": false,
    "estMin": 7.2,
    "sdMin": 3.8,
@@ -2323,8 +3787,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.03,
-   "blow": 1.021,
+   "pace": 1.022,
+   "blow": 1.02,
    "reasons": [
     "banc, joue 30% des matchs"
    ],
@@ -2340,34 +3804,1174 @@
     "tov": 0.75
    },
    "histComps": {
-    "pts": 1.05,
+    "pts": 1.04,
     "tpm": 0.0,
-    "reb": 1.05,
-    "ast": 1.58,
+    "reb": 1.04,
+    "ast": 1.56,
     "stl": 0.26,
     "blk": 0.0,
-    "tov": 0.79
+    "tov": 0.78
    }
   }
  },
- "teams": null,
+ "teams": {
+  "recorded": "2026-12-15T06:57Z",
+  "list": [
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "norman-powell-19930525",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Norman Powell",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 208.2,
+    "p": {
+     "150": 0.8313,
+     "180": 0.6333,
+     "210": 0.408,
+     "230": 0.2707,
+     "260": 0.123,
+     "290": 0.0437,
+     "240": 0.2107
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "austin-reaves-19980529",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Bones Hyland",
+     "Austin Reaves",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.8,
+    "p": {
+     "150": 0.8078,
+     "180": 0.6122,
+     "210": 0.3933,
+     "230": 0.2685,
+     "260": 0.1285,
+     "290": 0.0563,
+     "240": 0.213
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "kevin-durant-19880929",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Kevin Durant",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.3,
+    "p": {
+     "150": 0.7953,
+     "180": 0.5948,
+     "210": 0.384,
+     "230": 0.2673,
+     "260": 0.1302,
+     "290": 0.0525,
+     "240": 0.2027
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "donovan-clingan-20040223",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Bones Hyland",
+     "Donovan Clingan",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.3,
+    "p": {
+     "150": 0.8223,
+     "180": 0.6278,
+     "210": 0.4018,
+     "230": 0.2672,
+     "260": 0.1172,
+     "290": 0.0452,
+     "240": 0.207
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "bones-hyland-20000914",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Bones Hyland",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.3,
+    "p": {
+     "150": 0.792,
+     "180": 0.5985,
+     "210": 0.391,
+     "230": 0.2667,
+     "260": 0.1327,
+     "290": 0.0528,
+     "240": 0.207
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "mikal-bridges-19960830",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Mikal Bridges",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 207.7,
+    "p": {
+     "150": 0.8328,
+     "180": 0.6295,
+     "210": 0.4013,
+     "230": 0.266,
+     "260": 0.1208,
+     "290": 0.045,
+     "240": 0.2007
+    }
+   },
+   {
+    "slugs": [
+     "deanthony-melton-19980528",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "cedric-coward-20030911",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "De'Anthony Melton",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Cedric Coward",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.0,
+    "p": {
+     "150": 0.8178,
+     "180": 0.6245,
+     "210": 0.401,
+     "230": 0.2658,
+     "260": 0.1242,
+     "290": 0.0522,
+     "240": 0.2105
+    }
+   },
+   {
+    "slugs": [
+     "mikal-bridges-19960830",
+     "kevin-durant-19880929",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Mikal Bridges",
+     "Kevin Durant",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.4,
+    "p": {
+     "150": 0.8073,
+     "180": 0.613,
+     "210": 0.3918,
+     "230": 0.2655,
+     "260": 0.1327,
+     "290": 0.057,
+     "240": 0.205
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "jaden-mcdaniels-20000929",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Bones Hyland",
+     "Jaden McDaniels",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.9,
+    "p": {
+     "150": 0.7983,
+     "180": 0.6015,
+     "210": 0.3907,
+     "230": 0.265,
+     "260": 0.1327,
+     "290": 0.0545,
+     "240": 0.2107
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "michael-porter-jr-19980629",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Bones Hyland",
+     "Michael Porter Jr.",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 203.3,
+    "p": {
+     "150": 0.7955,
+     "180": 0.5972,
+     "210": 0.3872,
+     "230": 0.2648,
+     "260": 0.1235,
+     "290": 0.0497,
+     "240": 0.1928
+    }
+   },
+   {
+    "slugs": [
+     "tari-eason-20010510",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "isaiah-joe-19990702",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Tari Eason",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Isaiah Joe",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.2,
+    "p": {
+     "150": 0.8045,
+     "180": 0.6032,
+     "210": 0.3855,
+     "230": 0.2642,
+     "260": 0.1248,
+     "290": 0.0497,
+     "240": 0.1975
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "kelly-oubre-jr-19951209",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Kelly Oubre Jr.",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 207.6,
+    "p": {
+     "150": 0.8235,
+     "180": 0.6158,
+     "210": 0.3997,
+     "230": 0.2638,
+     "260": 0.1222,
+     "290": 0.0445,
+     "240": 0.2035
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "norman-powell-19930525",
+     "kevin-durant-19880929",
+     "cedric-coward-20030911",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Norman Powell",
+     "Kevin Durant",
+     "Cedric Coward",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 207.3,
+    "p": {
+     "150": 0.8395,
+     "180": 0.64,
+     "210": 0.405,
+     "230": 0.2637,
+     "260": 0.115,
+     "290": 0.0413,
+     "240": 0.1975
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "kevin-durant-19880929",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Kevin Durant",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.9,
+    "p": {
+     "150": 0.7988,
+     "180": 0.6048,
+     "210": 0.3853,
+     "230": 0.2627,
+     "260": 0.126,
+     "290": 0.0513,
+     "240": 0.2172
+    }
+   },
+   {
+    "slugs": [
+     "kelly-oubre-jr-19951209",
+     "bones-hyland-20000914",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kelly Oubre Jr.",
+     "Bones Hyland",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.2,
+    "p": {
+     "150": 0.7997,
+     "180": 0.5977,
+     "210": 0.3877,
+     "230": 0.2618,
+     "260": 0.1272,
+     "290": 0.051,
+     "240": 0.2098
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "mikal-bridges-19960830",
+     "kevin-durant-19880929",
+     "isaiah-joe-19990702",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Mikal Bridges",
+     "Kevin Durant",
+     "Isaiah Joe",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.2,
+    "p": {
+     "150": 0.8237,
+     "180": 0.635,
+     "210": 0.3977,
+     "230": 0.2615,
+     "260": 0.1147,
+     "290": 0.0437,
+     "240": 0.1988
+    }
+   },
+   {
+    "slugs": [
+     "deanthony-melton-19980528",
+     "norman-powell-19930525",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "De'Anthony Melton",
+     "Norman Powell",
+     "Baylor Scheierman",
+     "Victor Wembanyama",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.0,
+    "p": {
+     "150": 0.7967,
+     "180": 0.6118,
+     "210": 0.3918,
+     "230": 0.2615,
+     "260": 0.122,
+     "290": 0.0455,
+     "240": 0.2022
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "isaiah-joe-19990702",
+     "jaden-mcdaniels-20000929",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Isaiah Joe",
+     "Jaden McDaniels",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 202.7,
+    "p": {
+     "150": 0.7768,
+     "180": 0.5865,
+     "210": 0.3757,
+     "230": 0.2613,
+     "260": 0.1243,
+     "290": 0.0502,
+     "240": 0.1957
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "jabari-smith-jr-20030513",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Jabari Smith Jr.",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.4,
+    "p": {
+     "150": 0.8275,
+     "180": 0.6295,
+     "210": 0.3963,
+     "230": 0.261,
+     "260": 0.118,
+     "290": 0.0473,
+     "240": 0.202
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "bones-hyland-20000914",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Bones Hyland",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.9,
+    "p": {
+     "150": 0.8002,
+     "180": 0.6078,
+     "210": 0.3902,
+     "230": 0.261,
+     "260": 0.1315,
+     "290": 0.0547,
+     "240": 0.2122
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "isaiah-joe-19990702",
+     "austin-reaves-19980529",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Isaiah Joe",
+     "Austin Reaves",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 203.6,
+    "p": {
+     "150": 0.7937,
+     "180": 0.5967,
+     "210": 0.3853,
+     "230": 0.2603,
+     "260": 0.1302,
+     "290": 0.051,
+     "240": 0.2002
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "mikal-bridges-19960830",
+     "bones-hyland-20000914",
+     "cedric-coward-20030911",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Mikal Bridges",
+     "Bones Hyland",
+     "Cedric Coward",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.5,
+    "p": {
+     "150": 0.8293,
+     "180": 0.629,
+     "210": 0.3955,
+     "230": 0.2602,
+     "260": 0.1172,
+     "290": 0.04,
+     "240": 0.1995
+    }
+   },
+   {
+    "slugs": [
+     "tristan-da-silva-20010522",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "cedric-coward-20030911",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Tristan da Silva",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Cedric Coward",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.2,
+    "p": {
+     "150": 0.8078,
+     "180": 0.6052,
+     "210": 0.391,
+     "230": 0.26,
+     "260": 0.126,
+     "290": 0.051,
+     "240": 0.2095
+    }
+   },
+   {
+    "slugs": [
+     "bones-hyland-20000914",
+     "isaiah-joe-19990702",
+     "austin-reaves-19980529",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Bones Hyland",
+     "Isaiah Joe",
+     "Austin Reaves",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 203.5,
+    "p": {
+     "150": 0.7832,
+     "180": 0.587,
+     "210": 0.3763,
+     "230": 0.26,
+     "260": 0.1313,
+     "290": 0.0533,
+     "240": 0.21
+    }
+   },
+   {
+    "slugs": [
+     "mikal-bridges-19960830",
+     "kelly-oubre-jr-19951209",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Mikal Bridges",
+     "Kelly Oubre Jr.",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.8,
+    "p": {
+     "150": 0.8312,
+     "180": 0.6217,
+     "210": 0.3917,
+     "230": 0.2598,
+     "260": 0.1153,
+     "290": 0.0407,
+     "240": 0.2095
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "mikal-bridges-19960830",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Mikal Bridges",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 207.4,
+    "p": {
+     "150": 0.8228,
+     "180": 0.6237,
+     "210": 0.39,
+     "230": 0.2597,
+     "260": 0.121,
+     "290": 0.0485,
+     "240": 0.2135
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "cedric-coward-20030911",
+     "austin-reaves-19980529",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Cedric Coward",
+     "Austin Reaves",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.9,
+    "p": {
+     "150": 0.8057,
+     "180": 0.6062,
+     "210": 0.39,
+     "230": 0.2597,
+     "260": 0.1235,
+     "290": 0.0473,
+     "240": 0.2183
+    }
+   },
+   {
+    "slugs": [
+     "kelly-oubre-jr-19951209",
+     "kevin-durant-19880929",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kelly Oubre Jr.",
+     "Kevin Durant",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.2,
+    "p": {
+     "150": 0.8032,
+     "180": 0.6127,
+     "210": 0.3872,
+     "230": 0.2593,
+     "260": 0.1315,
+     "290": 0.0508,
+     "240": 0.212
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "kelly-oubre-jr-19951209",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Kelly Oubre Jr.",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 207.3,
+    "p": {
+     "150": 0.8245,
+     "180": 0.622,
+     "210": 0.394,
+     "230": 0.259,
+     "260": 0.1205,
+     "290": 0.0458,
+     "240": 0.2133
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "bones-hyland-20000914",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Bones Hyland",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.1,
+    "p": {
+     "150": 0.8173,
+     "180": 0.6195,
+     "210": 0.391,
+     "230": 0.2587,
+     "260": 0.1213,
+     "290": 0.0503,
+     "240": 0.215
+    }
+   },
+   {
+    "slugs": [
+     "tari-eason-20010510",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "cedric-coward-20030911",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Tari Eason",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Cedric Coward",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.5,
+    "p": {
+     "150": 0.8007,
+     "180": 0.6168,
+     "210": 0.3835,
+     "230": 0.2587,
+     "260": 0.1177,
+     "290": 0.0485,
+     "240": 0.21
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "jabari-smith-jr-20030513",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Jabari Smith Jr.",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.7,
+    "p": {
+     "150": 0.8275,
+     "180": 0.63,
+     "210": 0.3885,
+     "230": 0.2585,
+     "260": 0.1123,
+     "290": 0.0443,
+     "240": 0.1978
+    }
+   },
+   {
+    "slugs": [
+     "alex-caruso-19940228",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "cedric-coward-20030911",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Alex Caruso",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Cedric Coward",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.7,
+    "p": {
+     "150": 0.8117,
+     "180": 0.6093,
+     "210": 0.3912,
+     "230": 0.2583,
+     "260": 0.1217,
+     "290": 0.0503,
+     "240": 0.2062
+    }
+   },
+   {
+    "slugs": [
+     "bones-hyland-20000914",
+     "cedric-coward-20030911",
+     "donovan-clingan-20040223",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Bones Hyland",
+     "Cedric Coward",
+     "Donovan Clingan",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.3,
+    "p": {
+     "150": 0.8167,
+     "180": 0.6093,
+     "210": 0.392,
+     "230": 0.2582,
+     "260": 0.116,
+     "290": 0.0465,
+     "240": 0.2032
+    }
+   },
+   {
+    "slugs": [
+     "bones-hyland-20000914",
+     "evan-mobley-20010618",
+     "austin-reaves-19980529",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Bones Hyland",
+     "Evan Mobley",
+     "Austin Reaves",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 204.5,
+    "p": {
+     "150": 0.7942,
+     "180": 0.5955,
+     "210": 0.379,
+     "230": 0.2578,
+     "260": 0.1225,
+     "290": 0.049,
+     "240": 0.1977
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "cedric-coward-20030911",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Cedric Coward",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 205.2,
+    "p": {
+     "150": 0.8052,
+     "180": 0.6067,
+     "210": 0.3793,
+     "230": 0.2577,
+     "260": 0.1147,
+     "290": 0.0472,
+     "240": 0.1972
+    }
+   },
+   {
+    "slugs": [
+     "ja-morant-19990810",
+     "kevin-durant-19880929",
+     "baylor-scheierman-20000926",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ja Morant",
+     "Kevin Durant",
+     "Baylor Scheierman",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.2,
+    "p": {
+     "150": 0.8018,
+     "180": 0.6032,
+     "210": 0.3818,
+     "230": 0.2575,
+     "260": 0.1243,
+     "290": 0.0497,
+     "240": 0.2068
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "evan-mobley-20010618",
+     "baylor-scheierman-20000926",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Bones Hyland",
+     "Evan Mobley",
+     "Baylor Scheierman",
+     "Victor Wembanyama"
+    ],
+    "stars": 15.5,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 203.9,
+    "p": {
+     "150": 0.8023,
+     "180": 0.5918,
+     "210": 0.378,
+     "230": 0.2575,
+     "260": 0.1198,
+     "290": 0.05,
+     "240": 0.2042
+    }
+   },
+   {
+    "slugs": [
+     "ryan-rollins-20020703",
+     "kevin-durant-19880929",
+     "bones-hyland-20000914",
+     "isaiah-joe-19990702",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Ryan Rollins",
+     "Kevin Durant",
+     "Bones Hyland",
+     "Isaiah Joe",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 202.3,
+    "p": {
+     "150": 0.7818,
+     "180": 0.5845,
+     "210": 0.3678,
+     "230": 0.2575,
+     "260": 0.13,
+     "290": 0.048,
+     "240": 0.2005
+    }
+   },
+   {
+    "slugs": [
+     "norman-powell-19930525",
+     "kelly-oubre-jr-19951209",
+     "bones-hyland-20000914",
+     "evan-mobley-20010618",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Norman Powell",
+     "Kelly Oubre Jr.",
+     "Bones Hyland",
+     "Evan Mobley",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-16T01:00Z",
+    "mu": 206.1,
+    "p": {
+     "150": 0.8297,
+     "180": 0.6298,
+     "210": 0.3923,
+     "230": 0.257,
+     "260": 0.1127,
+     "290": 0.0418,
+     "240": 0.1988
+    }
+   }
+  ]
+ },
  "games": {
   "SAS@CLE": {
    "tip": "2026-12-16T01:00Z",
    "est": {
-    "spread_home": 7.8,
+    "spread_home": 7.5,
     "total": 228.3,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-14T23:33Z"
+    "recorded": "2026-12-15T06:57Z"
+   },
+   "odds": {
+    "spread_home": 5.0,
+    "total": 226.0,
+    "book": "Pinnacle",
+    "recorded": "2026-12-15T06:57Z",
+    "ml_home": 168,
+    "ml_away": -193
    }
   },
   "DEN@POR": {
    "tip": "2026-12-16T04:00Z",
    "est": {
-    "spread_home": -4.0,
+    "spread_home": -4.3,
     "total": 228.8,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-14T23:33Z"
+    "recorded": "2026-12-15T06:57Z"
+   },
+   "odds": {
+    "spread_home": 1.5,
+    "total": 232.0,
+    "book": "Pinnacle",
+    "recorded": "2026-12-15T06:57Z",
+    "ml_home": 105,
+    "ml_away": -118
    }
   }
  },
@@ -2385,8 +4989,8 @@
    "Spencer Jones"
   ],
   "POR": [
-   "Damian Lillard",
    "Jrue Holiday",
+   "Damian Lillard",
    "Vit Krejci",
    "Shaedon Sharpe"
   ]
