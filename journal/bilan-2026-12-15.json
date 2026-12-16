@@ -1,0 +1,2123 @@
+{
+ "night": "2026-12-15",
+ "n": 50,
+ "pending": [],
+ "score": {
+  "n": 37,
+  "biais": -0.9897297297297296,
+  "mae": 7.109189189189189,
+  "rmse": 8.418748061257025
+ },
+ "score_props": {
+  "n": 22,
+  "biais": -1.1595454545454544,
+  "mae": 6.289545454545456,
+  "rmse": 7.50104932053449
+ },
+ "score_hist_meme_joueurs": {
+  "n": 22,
+  "biais": -2.4177272727272725,
+  "mae": 7.208636363636364,
+  "rmse": 8.097023302648719
+ },
+ "score_sans_props": {
+  "n": 15,
+  "biais": -0.7406666666666666,
+  "mae": 8.311333333333334,
+  "rmse": 9.607429416862765
+ },
+ "minutes": {
+  "n": 37,
+  "biais": -0.4054054054054056,
+  "mae": 4.372972972972973,
+  "rmse": 6.092928998747957
+ },
+ "vs_sorare": {
+  "n": 37,
+  "nous": {
+   "n": 37,
+   "biais": -0.9746063454759105,
+   "mae": 6.887373398242963,
+   "rmse": 8.140265318191584
+  },
+  "sorare": {
+   "n": 37,
+   "biais": -0.914594594594595,
+   "mae": 6.765945945945945,
+   "rmse": 8.193958183563014
+  },
+  "nous_plus_proches": 19
+ },
+ "dans_1_ecart_type": 0.7297297297297297,
+ "composantes": {
+  "pts": {
+   "n": 37,
+   "biais": 0.517027027027027,
+   "mae": 3.266216216216216,
+   "rmse": 3.939532487011145
+  },
+  "reb": {
+   "n": 37,
+   "biais": -0.19135135135135137,
+   "mae": 1.6464864864864865,
+   "rmse": 2.126667231494743
+  },
+  "ast": {
+   "n": 37,
+   "biais": -0.025945945945945955,
+   "mae": 1.3762162162162164,
+   "rmse": 1.8445170758882237
+  },
+  "tpm": {
+   "n": 37,
+   "biais": -0.11729729729729729,
+   "mae": 0.7713513513513514,
+   "rmse": 0.9262011923165768
+  },
+  "stl": {
+   "n": 37,
+   "biais": 0.06756756756756757,
+   "mae": 0.835135135135135,
+   "rmse": 1.0370410088584028
+  },
+  "blk": {
+   "n": 37,
+   "biais": -0.3045945945945946,
+   "mae": 0.5348648648648648,
+   "rmse": 0.787285792402555
+  },
+  "tov": {
+   "n": 37,
+   "biais": 0.10216216216216216,
+   "mae": 0.9675675675675675,
+   "rmse": 1.1649683907091004
+  }
+ },
+ "presence": {
+  "sûr (100 %)": {
+   "n": 25,
+   "prevu": 25.0,
+   "joue": 25
+  },
+  "incertain (< 70 %)": {
+   "n": 16,
+   "prevu": 4.9639999999999995,
+   "joue": 5
+  },
+  "probable (70-99 %)": {
+   "n": 9,
+   "prevu": 7.1899999999999995,
+   "joue": 7
+  }
+ },
+ "matchs": {
+  "lignes": [
+   {
+    "match": "SAS@CLE",
+    "est": {
+     "spread_home": 7.5,
+     "total": 228.3,
+     "book": "estimation (matchs joués)",
+     "recorded": "2026-12-15T16:20Z"
+    },
+    "odds": {
+     "spread_home": 4.5,
+     "total": 224.5,
+     "book": "Pinnacle",
+     "recorded": "2026-12-15T16:20Z",
+     "ml_home": 166,
+     "ml_away": -186
+    },
+    "real_spread": 4,
+    "real_total": 230
+   },
+   {
+    "match": "DEN@POR",
+    "est": {
+     "spread_home": -4.3,
+     "total": 228.8,
+     "book": "estimation (matchs joués)",
+     "recorded": "2026-12-16T01:43Z"
+    },
+    "odds": {
+     "spread_home": 2.5,
+     "total": 234.5,
+     "book": "Pinnacle",
+     "recorded": "2026-12-16T01:43Z",
+     "ml_home": 125,
+     "ml_away": -136
+    },
+    "real_spread": 9,
+    "real_total": 231
+   }
+  ],
+  "n_estimes": 2,
+  "est_vs_cotes": {
+   "ecart": 4.9,
+   "total": 4.8
+  },
+  "est_vs_reel": {
+   "ecart": 8.4,
+   "total": 1.9
+  },
+  "cotes_vs_reel": {
+   "ecart": 3.5,
+   "total": 4.5,
+   "n": 2
+  }
+ },
+ "rythme": {
+  "rythme moyen": {
+   "n": 13,
+   "prevu": 119.54,
+   "reel": 113.59
+  },
+  "match rapide (> 1,03)": {
+   "n": 2,
+   "prevu": 36.36,
+   "reel": 31.2
+  }
+ },
+ "joueurs": [
+  {
+   "slug": "victor-wembanyama-20040104",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 5.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 64.9,
+   "sd": 21.52,
+   "hist": 73.82,
+   "usesProps": true,
+   "estMin": 37.2,
+   "min": 31,
+   "actual": 61.9,
+   "comps": {
+    "pts": 31.82,
+    "tpm": 2.3,
+    "reb": 13.25,
+    "ast": 3.45,
+    "stl": 2.0,
+    "blk": 2.85,
+    "tov": 2.42
+   },
+   "stats": {
+    "pts": 39,
+    "reb": 12,
+    "ast": 1,
+    "tpm": 2,
+    "stl": 2,
+    "blk": 0,
+    "tov": 1
+   },
+   "reasons": [
+    "props -12% vs historique"
+   ],
+   "played": true,
+   "sorare": 79.75
+  },
+  {
+   "slug": "donovan-mitchell-19960907",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 4.0,
+   "bonus": 0.1,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 44.66,
+   "sd": 13.86,
+   "hist": 46.68,
+   "usesProps": true,
+   "estMin": 35.6,
+   "min": 37,
+   "actual": 51.37,
+   "comps": {
+    "pts": 24.61,
+    "tpm": 2.45,
+    "reb": 4.5,
+    "ast": 4.55,
+    "stl": 1.72,
+    "blk": 0.51,
+    "tov": 2.64
+   },
+   "stats": {
+    "pts": 23,
+    "reb": 6,
+    "ast": 7,
+    "tpm": 2,
+    "stl": 4,
+    "blk": 0,
+    "tov": 4
+   },
+   "reasons": [
+    "props -4% vs historique"
+   ],
+   "played": true,
+   "sorare": 40.56
+  },
+  {
+   "slug": "stephon-castle-20041101",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 4.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 37.3,
+   "sd": 13.07,
+   "hist": 42.6,
+   "usesProps": true,
+   "estMin": 36,
+   "min": 36,
+   "actual": 51.2,
+   "comps": {
+    "pts": 17.63,
+    "tpm": 2.05,
+    "reb": 5.6,
+    "ast": 7.45,
+    "stl": 0.83,
+    "blk": 0.72,
+    "tov": 2.48
+   },
+   "stats": {
+    "pts": 23,
+    "reb": 6,
+    "ast": 14,
+    "tpm": 3,
+    "stl": 2,
+    "blk": 0,
+    "tov": 5
+   },
+   "reasons": [
+    "props -12% vs historique"
+   ],
+   "played": true,
+   "sorare": 42.34
+  },
+  {
+   "slug": "james-harden-19890826",
+   "tip": "2026-12-16T01:00Z",
+   "name": "James Harden",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 3.5,
+   "bonus": 0.1,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 34.43,
+   "sd": 12.64,
+   "hist": 36.59,
+   "usesProps": true,
+   "estMin": 33,
+   "min": 36,
+   "actual": 46.75,
+   "comps": {
+    "pts": 17.19,
+    "tpm": 2.45,
+    "reb": 4.6,
+    "ast": 6.55,
+    "stl": 0.66,
+    "blk": 0.19,
+    "tov": 3.1
+   },
+   "stats": {
+    "pts": 24,
+    "reb": 5,
+    "ast": 9,
+    "tpm": 3,
+    "stl": 0,
+    "blk": 0,
+    "tov": 2
+   },
+   "reasons": [
+    "props -6% vs historique"
+   ],
+   "played": true,
+   "sorare": 35.53
+  },
+  {
+   "slug": "deni-avdija-20010103",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 4.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 44.9,
+   "sd": 15.15,
+   "hist": 47.26,
+   "usesProps": true,
+   "estMin": 35.2,
+   "min": 38,
+   "actual": 37.6,
+   "comps": {
+    "pts": 25.83,
+    "tpm": 2.25,
+    "reb": 7.55,
+    "ast": 7.05,
+    "stl": 1.27,
+    "blk": 0.64,
+    "tov": 4.24
+   },
+   "stats": {
+    "pts": 25,
+    "reb": 3,
+    "ast": 6,
+    "tpm": 1,
+    "stl": 1,
+    "blk": 2,
+    "tov": 5
+   },
+   "reasons": [
+    "props -5% vs historique"
+   ],
+   "played": true,
+   "sorare": 42.33
+  },
+  {
+   "slug": "ja-morant-19990810",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Ja Morant",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 2.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 35.39,
+   "sd": 12.94,
+   "hist": 27.54,
+   "usesProps": true,
+   "estMin": 32.4,
+   "min": 35,
+   "actual": 36.12,
+   "comps": {
+    "pts": 19.97,
+    "tpm": 1.9,
+    "reb": 3.25,
+    "ast": 6.45,
+    "stl": 0.85,
+    "blk": 0.34,
+    "tov": 3.73
+   },
+   "stats": {
+    "pts": 21,
+    "reb": 7,
+    "ast": 4,
+    "tpm": 1,
+    "stl": 2,
+    "blk": 0,
+    "tov": 4
+   },
+   "reasons": [
+    "props +20% vs historique",
+    "élan props +7%"
+   ],
+   "played": true,
+   "sorare": 31.34
+  },
+  {
+   "slug": "jarrett-allen-19980421",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 2.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 26.99,
+   "sd": 10.74,
+   "hist": 27.15,
+   "usesProps": true,
+   "estMin": 29.2,
+   "min": 32,
+   "actual": 34.02,
+   "comps": {
+    "pts": 11.3,
+    "tpm": 0.0,
+    "reb": 7.75,
+    "ast": 1.94,
+    "stl": 0.78,
+    "blk": 1.07,
+    "tov": 1.65
+   },
+   "stats": {
+    "pts": 15,
+    "reb": 12,
+    "ast": 2,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 1,
+    "tov": 2
+   },
+   "reasons": [
+    "props -1% vs historique"
+   ],
+   "played": true,
+   "sorare": 30.11
+  },
+  {
+   "slug": "evan-mobley-20010618",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Evan Mobley",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 3.0,
+   "bonus": 0.15,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 39.25,
+   "sd": 17.21,
+   "hist": 27.49,
+   "usesProps": true,
+   "estMin": 29.8,
+   "min": 36,
+   "actual": 30.59,
+   "comps": {
+    "pts": 14.93,
+    "tpm": 1.3,
+    "reb": 8.05,
+    "ast": 3.2,
+    "stl": 1.0,
+    "blk": 0.75,
+    "tov": 2.0
+   },
+   "stats": {
+    "pts": 12,
+    "reb": 8,
+    "ast": 4,
+    "tpm": 2,
+    "stl": 0,
+    "blk": 1,
+    "tov": 3
+   },
+   "reasons": [
+    "props +33% vs historique",
+    "élan props +7%"
+   ],
+   "played": true,
+   "sorare": 33.16
+  },
+  {
+   "slug": "donovan-clingan-20040223",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Donovan Clingan",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 3.5,
+   "bonus": 0.1,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 41.03,
+   "sd": 13.97,
+   "hist": 41.09,
+   "usesProps": true,
+   "estMin": 31,
+   "min": 27,
+   "actual": 29.81,
+   "comps": {
+    "pts": 13.09,
+    "tpm": 1.2,
+    "reb": 12.0,
+    "ast": 2.55,
+    "stl": 0.41,
+    "blk": 1.93,
+    "tov": 1.12
+   },
+   "stats": {
+    "pts": 13,
+    "reb": 8,
+    "ast": 3,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "props -0% vs historique"
+   ],
+   "played": true,
+   "sorare": 37.49
+  },
+  {
+   "slug": "aaron-gordon-19950916",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Aaron Gordon",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 2.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 21.4,
+   "sd": 8.36,
+   "hist": 21.8,
+   "usesProps": true,
+   "estMin": 26,
+   "min": 28,
+   "actual": 26.6,
+   "comps": {
+    "pts": 9.16,
+    "tpm": 1.0,
+    "reb": 4.55,
+    "ast": 2.3,
+    "stl": 0.56,
+    "blk": 0.56,
+    "tov": 0.56
+   },
+   "stats": {
+    "pts": 8,
+    "reb": 8,
+    "ast": 2,
+    "tpm": 0,
+    "stl": 2,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "props -2% vs historique"
+   ],
+   "played": true,
+   "sorare": 23.8
+  },
+  {
+   "slug": "cameron-johnson-19960303",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Cameron Johnson",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 2.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 23.73,
+   "sd": 9.9,
+   "hist": 26.6,
+   "usesProps": true,
+   "estMin": 26.2,
+   "min": 27,
+   "actual": 23.73,
+   "comps": {
+    "pts": 11.57,
+    "tpm": 1.95,
+    "reb": 3.1,
+    "ast": 2.2,
+    "stl": 1.28,
+    "blk": 0.37,
+    "tov": 1.46
+   },
+   "stats": {
+    "pts": 9,
+    "reb": 3,
+    "ast": 2,
+    "tpm": 1,
+    "stl": 2,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "props -11% vs historique"
+   ],
+   "played": true,
+   "sorare": 23.55
+  },
+  {
+   "slug": "devin-vassell-20000823",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Devin Vassell",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 3.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 30.7,
+   "sd": 11.71,
+   "hist": 31.72,
+   "usesProps": true,
+   "estMin": 34,
+   "min": 37,
+   "actual": 23.4,
+   "comps": {
+    "pts": 12.42,
+    "tpm": 2.3,
+    "reb": 4.15,
+    "ast": 3.1,
+    "stl": 1.92,
+    "blk": 0.81,
+    "tov": 0.91
+   },
+   "stats": {
+    "pts": 16,
+    "reb": 2,
+    "ast": 0,
+    "tpm": 2,
+    "stl": 0,
+    "blk": 1,
+    "tov": 0
+   },
+   "reasons": [
+    "props -3% vs historique"
+   ],
+   "played": true,
+   "sorare": 29.67
+  },
+  {
+   "slug": "sam-merrill-19960515",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Sam Merrill",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 1.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 19.64,
+   "sd": 9.82,
+   "hist": 20.62,
+   "usesProps": true,
+   "estMin": 25.4,
+   "min": 31,
+   "actual": 22.47,
+   "comps": {
+    "pts": 7.32,
+    "tpm": 1.6,
+    "reb": 2.2,
+    "ast": 2.16,
+    "stl": 1.23,
+    "blk": 0.51,
+    "tov": 0.62
+   },
+   "stats": {
+    "pts": 12,
+    "reb": 2,
+    "ast": 2,
+    "tpm": 4,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "props -5% vs historique"
+   ],
+   "played": true,
+   "sorare": 19.1
+  },
+  {
+   "slug": "marvin-bagley-iii-19990314",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Marvin Bagley III",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 16.31,
+   "sd": 10.65,
+   "hist": 16.31,
+   "usesProps": false,
+   "estMin": 15.4,
+   "min": 14,
+   "actual": 22.2,
+   "comps": {
+    "pts": 7.24,
+    "tpm": 0.69,
+    "reb": 4.25,
+    "ast": 0.46,
+    "stl": 0.46,
+    "blk": 0.23,
+    "tov": 0.23
+   },
+   "stats": {
+    "pts": 10,
+    "reb": 1,
+    "ast": 2,
+    "tpm": 2,
+    "stl": 1,
+    "blk": 1,
+    "tov": 0
+   },
+   "reasons": [],
+   "played": true,
+   "sorare": 9.94
+  },
+  {
+   "slug": "demar-derozan-19890807",
+   "tip": "2026-12-16T04:00Z",
+   "name": "DeMar DeRozan",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 16.3,
+   "sd": 7.04,
+   "hist": 17.91,
+   "usesProps": true,
+   "estMin": 21.4,
+   "min": 22,
+   "actual": 21.3,
+   "comps": {
+    "pts": 10.01,
+    "tpm": 0.1,
+    "reb": 2.11,
+    "ast": 2.05,
+    "stl": 0.8,
+    "blk": 0.0,
+    "tov": 0.9
+   },
+   "stats": {
+    "pts": 17,
+    "reb": 4,
+    "ast": 1,
+    "tpm": 1,
+    "stl": 1,
+    "blk": 0,
+    "tov": 3
+   },
+   "reasons": [
+    "props -9% vs historique"
+   ],
+   "played": true,
+   "sorare": 15.23
+  },
+  {
+   "slug": "jordan-mclaughlin-19960409",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Jordan McLaughlin",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.0,
+   "bonus": 0.05,
+   "pct": 0.818,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
+   "exp": 8.07,
+   "sd": 6.22,
+   "hist": 8.07,
+   "usesProps": false,
+   "estMin": 10.8,
+   "min": 16,
+   "actual": 21.21,
+   "comps": {
+    "pts": 2.05,
+    "tpm": 0.18,
+    "reb": 1.25,
+    "ast": 1.16,
+    "stl": 0.71,
+    "blk": 0.18,
+    "tov": 0.36
+   },
+   "stats": {
+    "pts": 5,
+    "reb": 1,
+    "ast": 4,
+    "tpm": 1,
+    "stl": 3,
+    "blk": 0,
+    "tov": 1
+   },
+   "reasons": [
+    "banc, joue 82% des matchs"
+   ],
+   "played": true,
+   "sorare": 11.31
+  },
+  {
+   "slug": "sidy-cissoko-20040402",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Sidy Cissoko",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 2.0,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 20.79,
+   "sd": 8.83,
+   "hist": 20.34,
+   "usesProps": true,
+   "estMin": 26.2,
+   "min": 25,
+   "actual": 21.0,
+   "comps": {
+    "pts": 7.98,
+    "tpm": 1.45,
+    "reb": 3.5,
+    "ast": 2.2,
+    "stl": 0.95,
+    "blk": 0.57,
+    "tov": 0.85
+   },
+   "stats": {
+    "pts": 9,
+    "reb": 5,
+    "ast": 0,
+    "tpm": 1,
+    "stl": 2,
+    "blk": 0,
+    "tov": 1
+   },
+   "reasons": [
+    "props +2% vs historique"
+   ],
+   "played": true,
+   "sorare": 20.77
+  },
+  {
+   "slug": "christian-braun-20010417",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Christian Braun",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 2.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 26.14,
+   "sd": 9.75,
+   "hist": 30.63,
+   "usesProps": true,
+   "estMin": 32.2,
+   "min": 32,
+   "actual": 20.89,
+   "comps": {
+    "pts": 12.07,
+    "tpm": 1.4,
+    "reb": 4.45,
+    "ast": 2.45,
+    "stl": 1.08,
+    "blk": 0.39,
+    "tov": 0.98
+   },
+   "stats": {
+    "pts": 9,
+    "reb": 7,
+    "ast": 1,
+    "tpm": 1,
+    "stl": 2,
+    "blk": 0,
+    "tov": 3
+   },
+   "reasons": [
+    "props -15% vs historique"
+   ],
+   "played": true,
+   "sorare": 26.83
+  },
+  {
+   "slug": "scoot-henderson-20040203",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Scoot Henderson",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 2.5,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 26.3,
+   "sd": 10.95,
+   "hist": 26.54,
+   "usesProps": true,
+   "estMin": 29,
+   "min": 30,
+   "actual": 20.8,
+   "comps": {
+    "pts": 15.81,
+    "tpm": 2.1,
+    "reb": 3.0,
+    "ast": 3.05,
+    "stl": 0.71,
+    "blk": 0.41,
+    "tov": 1.53
+   },
+   "stats": {
+    "pts": 11,
+    "reb": 4,
+    "ast": 2,
+    "tpm": 2,
+    "stl": 2,
+    "blk": 0,
+    "tov": 3
+   },
+   "reasons": [
+    "props -1% vs historique"
+   ],
+   "played": true,
+   "sorare": 19.98
+  },
+  {
+   "slug": "jayson-kent-20020203",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Jayson Kent",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.818,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
+   "exp": 8.07,
+   "sd": 6.86,
+   "hist": 8.07,
+   "usesProps": false,
+   "estMin": 13.2,
+   "min": 26,
+   "actual": 20.5,
+   "comps": {
+    "pts": 4.05,
+    "tpm": 1.16,
+    "reb": 1.83,
+    "ast": 0.29,
+    "stl": 0.29,
+    "blk": 0.0,
+    "tov": 0.48
+   },
+   "stats": {
+    "pts": 10,
+    "reb": 5,
+    "ast": 1,
+    "tpm": 2,
+    "stl": 1,
+    "blk": 0,
+    "tov": 1
+   },
+   "reasons": [
+    "banc, joue 82% des matchs"
+   ],
+   "played": true,
+   "sorare": 10.78
+  },
+  {
+   "slug": "meleek-thomas-20060806",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Meleek Thomas",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 2.0,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 22.26,
+   "sd": 7.9,
+   "hist": 27.91,
+   "usesProps": true,
+   "estMin": 30.7,
+   "min": 17,
+   "actual": 19.84,
+   "comps": {
+    "pts": 9.16,
+    "tpm": 1.5,
+    "reb": 3.48,
+    "ast": 2.83,
+    "stl": 1.68,
+    "blk": 0.13,
+    "tov": 1.68
+   },
+   "stats": {
+    "pts": 13,
+    "reb": 2,
+    "ast": 1,
+    "tpm": 2,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "PROMU titulaire",
+    "props -20% vs historique"
+   ],
+   "played": true,
+   "sorare": 13.66
+  },
+  {
+   "slug": "toumani-camara-20000508",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Toumani Camara",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 2.5,
+   "bonus": 0.0,
+   "pct": 0.5,
+   "pctSrc": "RotoWire : titulaire probable (Ques), probabilité affichée 50%",
+   "exp": 27.8,
+   "sd": 11.69,
+   "hist": 29.29,
+   "usesProps": true,
+   "estMin": 36,
+   "min": 36,
+   "actual": 19.8,
+   "comps": {
+    "pts": 13.75,
+    "tpm": 2.85,
+    "reb": 4.8,
+    "ast": 1.8,
+    "stl": 1.05,
+    "blk": 0.84,
+    "tov": 1.47
+   },
+   "stats": {
+    "pts": 13,
+    "reb": 4,
+    "ast": 2,
+    "tpm": 3,
+    "stl": 0,
+    "blk": 0,
+    "tov": 2
+   },
+   "reasons": [
+    "props -5% vs historique"
+   ],
+   "played": true,
+   "sorare": 26.78
+  },
+  {
+   "slug": "tarris-reed-jr-20030805",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Tarris Reed Jr.",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.0,
+   "bonus": 0.05,
+   "pct": 0.646,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
+   "exp": 5.56,
+   "sd": 5.57,
+   "hist": 5.56,
+   "usesProps": false,
+   "estMin": 8,
+   "min": 19,
+   "actual": 19.74,
+   "comps": {
+    "pts": 0.99,
+    "tpm": 0.0,
+    "reb": 3.07,
+    "ast": 0.22,
+    "stl": 0.22,
+    "blk": 0.22,
+    "tov": 0.66
+   },
+   "stats": {
+    "pts": 8,
+    "reb": 4,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 1,
+    "blk": 1,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 65% des matchs"
+   ],
+   "played": true,
+   "sorare": 8.63
+  },
+  {
+   "slug": "julian-strawther-20020418",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Julian Strawther",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 0.732,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
+   "exp": 14.7,
+   "sd": 4.91,
+   "hist": 22.29,
+   "usesProps": true,
+   "estMin": 19.8,
+   "min": 17,
+   "actual": 17.2,
+   "comps": {
+    "pts": 8.19,
+    "tpm": 1.45,
+    "reb": 2.75,
+    "ast": 1.5,
+    "stl": 0.3,
+    "blk": 0.0,
+    "tov": 0.76
+   },
+   "stats": {
+    "pts": 10,
+    "reb": 1,
+    "ast": 4,
+    "tpm": 0,
+    "stl": 2,
+    "blk": 0,
+    "tov": 3
+   },
+   "reasons": [
+    "banc, joue 73% des matchs",
+    "props -34% vs historique"
+   ],
+   "played": true,
+   "sorare": 10.58
+  },
+  {
+   "slug": "julian-champagnie-20010629",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Julian Champagnie",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 2.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 23.6,
+   "sd": 9.86,
+   "hist": 21.95,
+   "usesProps": true,
+   "estMin": 28.4,
+   "min": 33,
+   "actual": 14.8,
+   "comps": {
+    "pts": 10.43,
+    "tpm": 2.35,
+    "reb": 5.15,
+    "ast": 1.84,
+    "stl": 0.74,
+    "blk": 0.65,
+    "tov": 1.11
+   },
+   "stats": {
+    "pts": 6,
+    "reb": 4,
+    "ast": 2,
+    "tpm": 1,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "props +7% vs historique"
+   ],
+   "played": true,
+   "sorare": 25.77
+  },
+  {
+   "slug": "carter-bryant-20051126",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Carter Bryant",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 17.35,
+   "sd": 10.77,
+   "hist": 17.35,
+   "usesProps": false,
+   "estMin": 22.2,
+   "min": 27,
+   "actual": 14.1,
+   "comps": {
+    "pts": 4.91,
+    "tpm": 1.12,
+    "reb": 4.69,
+    "ast": 1.34,
+    "stl": 0.56,
+    "blk": 0.78,
+    "tov": 0.45
+   },
+   "stats": {
+    "pts": 5,
+    "reb": 3,
+    "ast": 3,
+    "tpm": 1,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [],
+   "played": true,
+   "sorare": 12.09
+  },
+  {
+   "slug": "peyton-watson-20020911",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Peyton Watson",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 2.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 24.36,
+   "sd": 9.92,
+   "hist": 26.43,
+   "usesProps": true,
+   "estMin": 28.8,
+   "min": 21,
+   "actual": 9.87,
+   "comps": {
+    "pts": 10.01,
+    "tpm": 1.35,
+    "reb": 4.2,
+    "ast": 1.95,
+    "stl": 1.13,
+    "blk": 1.33,
+    "tov": 1.74
+   },
+   "stats": {
+    "pts": 10,
+    "reb": 2,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 1,
+    "tov": 3
+   },
+   "reasons": [
+    "props -8% vs historique"
+   ],
+   "played": true,
+   "sorare": 25.47
+  },
+  {
+   "slug": "harrison-barnes-19920530",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Harrison Barnes",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.0,
+   "bonus": 0.05,
+   "pct": 0.904,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
+   "exp": 8.29,
+   "sd": 5.8,
+   "hist": 8.29,
+   "usesProps": false,
+   "estMin": 14.4,
+   "min": 14,
+   "actual": 9.35,
+   "comps": {
+    "pts": 3.45,
+    "tpm": 0.49,
+    "reb": 1.58,
+    "ast": 1.18,
+    "stl": 0.1,
+    "blk": 0.0,
+    "tov": 0.2
+   },
+   "stats": {
+    "pts": 4,
+    "reb": 2,
+    "ast": 1,
+    "tpm": 1,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 90% des matchs"
+   ],
+   "played": true,
+   "sorare": 6.77
+  },
+  {
+   "slug": "trevon-brazile-20030107",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Trevon Brazile",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 20.05,
+   "sd": 12.71,
+   "hist": 20.05,
+   "usesProps": false,
+   "estMin": 21.4,
+   "min": 21,
+   "actual": 9.0,
+   "comps": {
+    "pts": 7.36,
+    "tpm": 1.07,
+    "reb": 4.15,
+    "ast": 0.27,
+    "stl": 0.54,
+    "blk": 1.2,
+    "tov": 0.13
+   },
+   "stats": {
+    "pts": 2,
+    "reb": 5,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 1,
+    "blk": 0,
+    "tov": 1
+   },
+   "reasons": [],
+   "played": true,
+   "sorare": 9.04
+  },
+  {
+   "slug": "branden-carlson-19990614",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Branden Carlson",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.732,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
+   "exp": 2.73,
+   "sd": 2.99,
+   "hist": 2.73,
+   "usesProps": false,
+   "estMin": 5.4,
+   "min": 8,
+   "actual": 6.7,
+   "comps": {
+    "pts": 1.09,
+    "tpm": 0.06,
+    "reb": 1.22,
+    "ast": 0.19,
+    "stl": 0.0,
+    "blk": 0.13,
+    "tov": 0.39
+   },
+   "stats": {
+    "pts": 3,
+    "reb": 1,
+    "ast": 1,
+    "tpm": 1,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 73% des matchs"
+   ],
+   "played": true,
+   "sorare": 0.0
+  },
+  {
+   "slug": "chris-youngblood-20020209",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Chris Youngblood",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.0,
+   "bonus": 0.05,
+   "pct": 0.388,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
+   "exp": 0.99,
+   "sd": 1.77,
+   "hist": 0.99,
+   "usesProps": false,
+   "estMin": 10.3,
+   "min": 2,
+   "actual": 5.78,
+   "comps": {
+    "pts": 1.67,
+    "tpm": 0.33,
+    "reb": 1.33,
+    "ast": 0.0,
+    "stl": 0.0,
+    "blk": 0.0,
+    "tov": 1.33
+   },
+   "stats": {
+    "pts": 3,
+    "reb": 0,
+    "ast": 1,
+    "tpm": 1,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 39% des matchs"
+   ],
+   "played": true,
+   "sorare": 7.4
+  },
+  {
+   "slug": "john-tonje-20010423",
+   "tip": "2026-12-16T04:00Z",
+   "name": "John Tonje",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.474,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
+   "exp": 3.88,
+   "sd": 3.07,
+   "hist": 3.88,
+   "usesProps": false,
+   "estMin": 4,
+   "min": 2,
+   "actual": 5.2,
+   "comps": {
+    "pts": 1.57,
+    "tpm": 0.14,
+    "reb": 1.14,
+    "ast": 0.57,
+    "stl": 0.0,
+    "blk": 0.0,
+    "tov": 0.14
+   },
+   "stats": {
+    "pts": 3,
+    "reb": 1,
+    "ast": 0,
+    "tpm": 1,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 47% des matchs"
+   ],
+   "played": true,
+   "sorare": 0.0
+  },
+  {
+   "slug": "ja-kobi-gillespie-20040310",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Ja'Kobi Gillespie",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.0,
+   "bonus": 0.05,
+   "pct": 0.56,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
+   "exp": 12.87,
+   "sd": 12.79,
+   "hist": 12.87,
+   "usesProps": false,
+   "estMin": 10.4,
+   "min": 11,
+   "actual": 4.41,
+   "comps": {
+    "pts": 4.0,
+    "tpm": 1.2,
+    "reb": 0.8,
+    "ast": 1.2,
+    "stl": 1.2,
+    "blk": 0.2,
+    "tov": 0.2
+   },
+   "stats": {
+    "pts": 0,
+    "reb": 1,
+    "ast": 2,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 56% des matchs"
+   ],
+   "played": true,
+   "sorare": 10.25
+  },
+  {
+   "slug": "robert-williams-iii-19971017",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Robert Williams III",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 0.732,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
+   "exp": 17.51,
+   "sd": 8.97,
+   "hist": 17.51,
+   "usesProps": false,
+   "estMin": 17.6,
+   "min": 16,
+   "actual": 4.4,
+   "comps": {
+    "pts": 3.99,
+    "tpm": 0.0,
+    "reb": 6.34,
+    "ast": 1.02,
+    "stl": 0.41,
+    "blk": 1.13,
+    "tov": 0.51
+   },
+   "stats": {
+    "pts": 0,
+    "reb": 7,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 0,
+    "tov": 2
+   },
+   "reasons": [
+    "banc, joue 73% des matchs"
+   ],
+   "played": true,
+   "sorare": 17.61
+  },
+  {
+   "slug": "tyrese-proctor-20040401",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Tyrese Proctor",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 7.34,
+   "sd": 5.83,
+   "hist": 7.34,
+   "usesProps": false,
+   "estMin": 19,
+   "min": 6,
+   "actual": 2.2,
+   "comps": {
+    "pts": 4.44,
+    "tpm": 0.47,
+    "reb": 1.42,
+    "ast": 1.32,
+    "stl": 0.0,
+    "blk": 0.09,
+    "tov": 0.76
+   },
+   "stats": {
+    "pts": 0,
+    "reb": 1,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 1,
+    "tov": 1
+   },
+   "reasons": [],
+   "played": true,
+   "sorare": 7.99
+  },
+  {
+   "slug": "alpha-diallo-19970629",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Alpha Diallo",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.56,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
+   "exp": 4.69,
+   "sd": 3.17,
+   "hist": 4.69,
+   "usesProps": false,
+   "estMin": 6.4,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 1.55,
+    "tpm": 0.0,
+    "reb": 0.97,
+    "ast": 0.39,
+    "stl": 0.19,
+    "blk": 0.39,
+    "tov": 0.39
+   },
+   "stats": null,
+   "reasons": [
+    "banc, joue 56% des matchs"
+   ],
+   "played": false,
+   "sorare": 0.73
+  },
+  {
+   "slug": "bryce-hopkins-20020907",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Bryce Hopkins",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.216,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
+   "exp": 2.35,
+   "sd": 1.8,
+   "hist": 2.35,
+   "usesProps": false,
+   "estMin": 8.3,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 1.33,
+    "tpm": 0.0,
+    "reb": 1.33,
+    "ast": 0.0,
+    "stl": 0.0,
+    "blk": 0.0,
+    "tov": 0.33
+   },
+   "stats": null,
+   "reasons": [
+    "banc, joue 22% des matchs"
+   ],
+   "played": false,
+   "sorare": 0.66
+  },
+  {
+   "slug": "craig-porter-jr-20000226",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Craig Porter Jr.",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.474,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
+   "exp": 6.44,
+   "sd": 7.19,
+   "hist": 6.44,
+   "usesProps": false,
+   "estMin": 8,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 1.81,
+    "tpm": 0.0,
+    "reb": 1.65,
+    "ast": 1.4,
+    "stl": 0.33,
+    "blk": 0.33,
+    "tov": 0.74
+   },
+   "stats": null,
+   "reasons": [
+    "banc, joue 47% des matchs"
+   ],
+   "played": false,
+   "sorare": 0.0
+  },
+  {
+   "slug": "damian-lillard-19900715",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Damian Lillard",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 3.0,
+   "bonus": 0.1,
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 39.18,
+   "sd": 17.39,
+   "hist": 39.18,
+   "usesProps": false,
+   "estMin": 32.8,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 22.82,
+    "tpm": 3.5,
+    "reb": 3.24,
+    "ast": 4.28,
+    "stl": 0.65,
+    "blk": 0.26,
+    "tov": 2.2
+   },
+   "stats": null,
+   "reasons": [
+    "RotoWire Out"
+   ],
+   "played": false,
+   "sorare": 0.0
+  },
+  {
+   "slug": "deaaron-fox-19971220",
+   "tip": "2026-12-16T01:00Z",
+   "name": "De'Aaron Fox",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 2.0,
+   "bonus": 0.0,
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 21.35,
+   "sd": 14.76,
+   "hist": 21.35,
+   "usesProps": false,
+   "estMin": 31.2,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 10.81,
+    "tpm": 0.71,
+    "reb": 3.77,
+    "ast": 5.81,
+    "stl": 0.31,
+    "blk": 0.31,
+    "tov": 2.65
+   },
+   "stats": null,
+   "reasons": [
+    "RotoWire Out"
+   ],
+   "played": false,
+   "sorare": 0.0
+  },
+  {
+   "slug": "dylan-harper-20060302",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 3.0,
+   "bonus": 0.0,
+   "pct": 0.5,
+   "pctSrc": "RotoWire : titulaire probable (Ques), probabilité affichée 50%",
+   "exp": 29.3,
+   "sd": 12.17,
+   "hist": 26.59,
+   "usesProps": true,
+   "estMin": 27,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 17.98,
+    "tpm": 1.2,
+    "reb": 4.7,
+    "ast": 4.8,
+    "stl": 0.42,
+    "blk": 0.0,
+    "tov": 2.0
+   },
+   "stats": null,
+   "reasons": [
+    "props +10% vs historique"
+   ],
+   "played": false,
+   "sorare": 34.47
+  },
+  {
+   "slug": "jaylon-tyson-20021202",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Jaylon Tyson",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 1.5,
+   "bonus": 0.05,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 16.29,
+   "sd": 12.83,
+   "hist": 16.29,
+   "usesProps": false,
+   "estMin": 28,
+   "min": 13,
+   "actual": 0.0,
+   "comps": {
+    "pts": 7.65,
+    "tpm": 1.55,
+    "reb": 3.51,
+    "ast": 2.07,
+    "stl": 0.83,
+    "blk": 0.31,
+    "tov": 1.96
+   },
+   "stats": {
+    "pts": 0,
+    "reb": 0,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [],
+   "played": true,
+   "sorare": 18.98
+  },
+  {
+   "slug": "jrue-holiday-19900612",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Jrue Holiday",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 3.0,
+   "bonus": 0.05,
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 34.19,
+   "sd": 18.15,
+   "hist": 34.19,
+   "usesProps": false,
+   "estMin": 31.8,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 15.64,
+    "tpm": 2.49,
+    "reb": 4.45,
+    "ast": 5.39,
+    "stl": 1.55,
+    "blk": 0.31,
+    "tov": 2.59
+   },
+   "stats": null,
+   "reasons": [
+    "RotoWire Out"
+   ],
+   "played": false,
+   "sorare": 0.0
+  },
+  {
+   "slug": "keldon-johnson-19991011",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Keldon Johnson",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 15.26,
+   "sd": 9.62,
+   "hist": 15.26,
+   "usesProps": false,
+   "estMin": 19.8,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 6.83,
+    "tpm": 0.52,
+    "reb": 3.89,
+    "ast": 1.82,
+    "stl": 0.52,
+    "blk": 0.09,
+    "tov": 0.86
+   },
+   "stats": null,
+   "reasons": [
+    "RotoWire Out"
+   ],
+   "played": false,
+   "sorare": 0.0
+  },
+  {
+   "slug": "luke-kornet-19950715",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Luke Kornet",
+   "team": "SAS",
+   "opp": "CLE",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 10.18,
+   "sd": 7.46,
+   "hist": 10.18,
+   "usesProps": false,
+   "estMin": 14.2,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 3.94,
+    "tpm": 0.0,
+    "reb": 2.75,
+    "ast": 1.47,
+    "stl": 0.18,
+    "blk": 0.09,
+    "tov": 0.18
+   },
+   "stats": null,
+   "reasons": [
+    "RotoWire Out"
+   ],
+   "played": false,
+   "sorare": 0.0
+  },
+  {
+   "slug": "mario-hezonja-19950225",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Mario Hezonja",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 0.818,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
+   "exp": 11.98,
+   "sd": 9.47,
+   "hist": 11.98,
+   "usesProps": false,
+   "estMin": 13,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 6.02,
+    "tpm": 0.66,
+    "reb": 3.6,
+    "ast": 1.32,
+    "stl": 0.15,
+    "blk": 0.0,
+    "tov": 0.73
+   },
+   "stats": null,
+   "reasons": [
+    "banc, joue 82% des matchs"
+   ],
+   "played": false,
+   "sorare": 9.79
+  },
+  {
+   "slug": "micah-potter-19980406",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Micah Potter",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.818,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
+   "exp": 10.59,
+   "sd": 7.94,
+   "hist": 10.59,
+   "usesProps": false,
+   "estMin": 12.4,
+   "min": 2,
+   "actual": 0.0,
+   "comps": {
+    "pts": 3.16,
+    "tpm": 0.58,
+    "reb": 3.51,
+    "ast": 1.05,
+    "stl": 0.23,
+    "blk": 0.23,
+    "tov": 0.47
+   },
+   "stats": {
+    "pts": 0,
+    "reb": 0,
+    "ast": 0,
+    "tpm": 0,
+    "stl": 0,
+    "blk": 0,
+    "tov": 0
+   },
+   "reasons": [
+    "banc, joue 82% des matchs"
+   ],
+   "played": true,
+   "sorare": 7.65
+  },
+  {
+   "slug": "thomas-bryant-19970731",
+   "tip": "2026-12-16T01:00Z",
+   "name": "Thomas Bryant",
+   "team": "CLE",
+   "opp": "SAS",
+   "stars": 1.5,
+   "bonus": 0.0,
+   "pct": 0.818,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
+   "exp": 16.3,
+   "sd": 10.83,
+   "hist": 16.3,
+   "usesProps": false,
+   "estMin": 16,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 6.48,
+    "tpm": 0.79,
+    "reb": 5.5,
+    "ast": 0.79,
+    "stl": 0.29,
+    "blk": 0.39,
+    "tov": 0.49
+   },
+   "stats": null,
+   "reasons": [
+    "banc, joue 82% des matchs"
+   ],
+   "played": false,
+   "sorare": 9.46
+  },
+  {
+   "slug": "tyus-jones-19960510",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Tyus Jones",
+   "team": "DEN",
+   "opp": "POR",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.646,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
+   "exp": 3.52,
+   "sd": 3.3,
+   "hist": 3.52,
+   "usesProps": false,
+   "estMin": 8,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 0.92,
+    "tpm": 0.08,
+    "reb": 0.58,
+    "ast": 1.5,
+    "stl": 0.08,
+    "blk": 0.17,
+    "tov": 0.67
+   },
+   "stats": null,
+   "reasons": [
+    "banc, joue 65% des matchs"
+   ],
+   "played": false,
+   "sorare": 5.88
+  },
+  {
+   "slug": "yang-hansen-20050626",
+   "tip": "2026-12-16T04:00Z",
+   "name": "Yang Hansen",
+   "team": "POR",
+   "opp": "DEN",
+   "stars": 1.0,
+   "bonus": 0.0,
+   "pct": 0.0,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 3.88,
+   "sd": 3.77,
+   "hist": 3.88,
+   "usesProps": false,
+   "estMin": 7.2,
+   "min": null,
+   "actual": null,
+   "comps": {
+    "pts": 1.0,
+    "tpm": 0.0,
+    "reb": 1.0,
+    "ast": 1.5,
+    "stl": 0.25,
+    "blk": 0.0,
+    "tov": 0.75
+   },
+   "stats": null,
+   "reasons": [
+    "RotoWire Out"
+   ],
+   "played": false,
+   "sorare": 0.0
+  }
+ ]
+}
