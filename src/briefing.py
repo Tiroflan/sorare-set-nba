@@ -17,6 +17,11 @@ from espn import PARIS
 URL = "https://tiroflan.github.io/sorare-set-nba/"
 LOCAL = Path(__file__).resolve().parent.parent / "site" / "index.html"
 JOURS = ["lun.", "mar.", "mer.", "jeu.", "ven.", "sam.", "dim."]
+# Paliers 4 à 6 depuis le 14/12 (Sorare a bougé 240 et 270 à 230 et 260).
+PALIERS = (230, 260, 290)
+# Seuil de suivi : ancien palier 4, gardé seulement pour comparer toutes les nuits depuis le 12/11
+# (les nuits d'avant le 14/12 n'ont pas de chance calculée pour 230). Ce n'est plus un palier.
+SUIVI = "240"
 VISE = 210  # palier où en est Romain (palier 3, 4 vies, dit le 14/12) : plan B et équipes en parallèle
 
 
@@ -70,33 +75,49 @@ def bilan_block(rows, title):
     return out
 
 
-def top1(b, t="240"):
+def top1(b, t=SUIVI):
     """Équipe n°1 d'une nuit pour un palier (les suivantes n'en changent qu'un ou deux joueurs)."""
-    return max(b["teams"], key=lambda x: x["p"][t]) if b["teams"] else None
+    teams = [x for x in b["teams"] if t in x["p"]]
+    return max(teams, key=lambda x: x["p"][t]) if teams else None
+
+
+def verdict_paliers(t):
+    """Passe ou rate, pour le palier visé et les paliers suivants, avec la chance prévue."""
+    return " ; ".join(f"{'passe' if t['score'] >= c else 'rate'} {c} (prévu {pct(t['p'][str(c)])})"
+                      for c in (VISE,) + PALIERS if str(c) in t["p"])
 
 
 def teams_block(B):
     """L'équipe n°1 de chaque nuit fait-elle ce qu'on lui prédit ? En choisissant les plus hautes
     projections, l'outil attrape aussi les joueurs surestimés par hasard : on le surveille."""
-    out, nights, sel, oth = [], [], [], []
+    out, nights, sel, oth, vis = [], [], [], [], {}
     for b in sorted(B, key=lambda b: b["night"]):
         t = top1(b)
         if not t or t["score"] is None or not t.get("mu"):
             continue
-        nights.append((t["mu"], t["score"], t["score"] >= 240, t["p"]["240"]))
+        nights.append((t["mu"], t["score"], t["score"] >= 240, t["p"][SUIVI]))
         out.append(f"- {night_label(b['night'])} : projetée {t['mu']:.0f}, réel {t['score']:.0f} ({t['score'] - t['mu']:+.0f}), "
-                   f"{'passe' if t['score'] >= 240 else 'rate'} 240 (prévu {pct(t['p']['240'])})")
+                   f"{'passe' if t['score'] >= 240 else 'rate'} 240 (prévu {pct(t['p'][SUIVI])})")
+        for c in (VISE,) + PALIERS:
+            tc = top1(b, str(c))
+            if tc and tc["score"] is not None and "230" in tc["p"]:  # nuits depuis le 14/12
+                vis.setdefault(c, []).append((tc["score"] >= c, tc["p"][str(c)]))
         names = {n for x in b["teams"] for n in x["names"]}
         for r in b["rows"]:
             if r["pl"]:
                 (sel if r["n"] in names else oth).append(r["a"] - r["e"])
     if not nights:
         return []
-    head = [f"\n**Équipe n°1 de chaque nuit, projeté contre réel** ({len(nights)} nuits)"]
+    head = [f"\n**Équipe n°1 de chaque nuit, projeté contre réel** ({len(nights)} nuits, sur le seuil de suivi 240 : "
+            "ancien palier 4, gardé pour comparer toutes les nuits depuis le 12/11, ce n'est plus un palier)"]
     tail = [f"- cumul : {mean([n[1] - n[0] for n in nights]):+.0f} pts par nuit ; 240 passé {sum(n[2] for n in nights)} nuits "
             f"sur {len(nights)}, {sum(n[3] for n in nights):.1f} attendues",
             f"- joueurs retenus dans les équipes proposées : {mean(sel):+.1f} pts contre leur projection ({len(sel)} joueurs), "
             f"les autres {mean(oth):+.1f} ({len(oth)}). Un écart qui se creuse = les équipes sont trop optimistes"]
+    if vis:
+        tail.append("- sur les vrais paliers depuis le 14/12, équipe n°1 de chaque palier : " + " ; ".join(
+            f"{c} passé {sum(v[0] for v in vis[c])} nuits sur {len(vis[c])}, {sum(v[1] for v in vis[c]):.1f} attendues"
+            for c in sorted(vis)))
     return head + out + tail
 
 
@@ -151,11 +172,11 @@ def main():
         print("- plus gros écarts : " + " ; ".join(
             f"{r['n']} {r['a']:.0f} pour {r['e']:.0f} prévus ({r['em']:.0f} → {r['m']} min)" for r in top if r["pl"]))
         for b in B[:2]:
-            t = top1(b)
+            t = top1(b, str(VISE)) or top1(b)
             if not t or t["score"] is None:
                 continue
-            print(f"\nÉquipe n°1 figée la {night_label(b['night'])} : {t['score']:.1f} pts "
-                  f"({'passe' if t['score'] >= 240 else 'rate'} 240, prévu {pct(t['p']['240'])}) : "
+            print(f"\nÉquipe n°1 pour {VISE} figée la {night_label(b['night'])} : {t['score']:.1f} pts, "
+                  f"{verdict_paliers(t)}. Joueurs : "
                   + ", ".join(f"{n.split()[-1]} {x:.0f}" for n, x in zip(t["names"], t["pts"])))
         print("\n".join(teams_block(B)))
         print()
