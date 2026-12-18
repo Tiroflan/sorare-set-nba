@@ -7,15 +7,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "ESPN : Out. Gordon is out for Friday's game against Miami, per Tomer Azarly of ClutchPoints.com.",
-   "exp": 21.21,
+   "exp": 21.09,
    "sd": 11.02,
-   "raw": 21.21,
-   "hist": 21.21,
+   "raw": 21.09,
+   "hist": 21.09,
    "usesProps": false,
    "estMin": 25.2,
    "sdMin": 4.6,
@@ -23,8 +23,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 0.99,
+   "pace": 1.048,
+   "blow": 0.987,
    "reasons": [
     "ESPN Out"
    ],
@@ -40,11 +40,11 @@
     "tov": 0.36
    },
    "histComps": {
-    "pts": 8.04,
+    "pts": 7.99,
     "tpm": 0.57,
-    "reb": 4.64,
-    "ast": 2.84,
-    "stl": 0.67,
+    "reb": 4.61,
+    "ast": 2.82,
+    "stl": 0.66,
     "blk": 0.57,
     "tov": 0.37
    }
@@ -55,15 +55,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 27.7,
-   "sd": 10.24,
-   "raw": 27.7,
-   "hist": 27.93,
+   "exp": 28.4,
+   "sd": 10.54,
+   "raw": 28.4,
+   "hist": 27.81,
    "usesProps": true,
    "estMin": 31.4,
    "sdMin": 5.6,
@@ -71,16 +71,16 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 0.99,
+   "pace": 1.018,
+   "blow": 0.987,
    "reasons": [
-    "props -1% vs historique"
+    "props +2% vs historique"
    ],
    "upside": 0.174,
    "sorare": 30.82,
    "comps": {
-    "pts": 15.94,
-    "tpm": 2.85,
+    "pts": 16.43,
+    "tpm": 3.05,
     "reb": 3.9,
     "ast": 2.55,
     "stl": 1.13,
@@ -88,77 +88,71 @@
     "tov": 1.93
    },
    "histComps": {
-    "pts": 16.58,
-    "tpm": 3.2,
-    "reb": 3.54,
-    "ast": 2.29,
-    "stl": 1.14,
+    "pts": 16.51,
+    "tpm": 3.18,
+    "reb": 3.52,
+    "ast": 2.28,
+    "stl": 1.13,
     "blk": 0.34,
-    "tov": 1.95
+    "tov": 1.94
    },
    "lines": {
     "pts": [
      [
-      12.5,
-      0.697,
-      "-290",
-      "+210"
-     ],
-     [
       13.5,
-      0.64,
-      "-215",
-      "+160"
+      0.665,
+      "-245",
+      "+180"
      ],
      [
       14.5,
-      0.583,
-      "-165",
-      "+125"
+      0.609,
+      "-185",
+      "+140"
      ],
      [
       15.5,
-      0.52,
-      "-125",
-      "-105"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       16.5,
-      0.459,
-      "+105",
-      "-135"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       17.5,
-      0.408,
-      "+130",
-      "-170"
+      0.437,
+      "+115",
+      "-150"
      ],
      [
       18.5,
-      0.354,
-      "+165",
-      "-220"
+      0.384,
+      "+145",
+      "-190"
      ],
      [
       19.5,
-      0.308,
-      "+205",
-      "-280"
+      0.335,
+      "+180",
+      "-245"
      ]
     ],
     "tpm": [
      [
       2.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       3.5,
-      0.323,
-      "+190",
-      "-260"
+      0.367,
+      "+155",
+      "-210"
      ]
     ],
     "reb": [
@@ -237,15 +231,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 4.72,
+   "exp": 4.66,
    "sd": 3.02,
-   "raw": 4.72,
-   "hist": 4.72,
+   "raw": 4.66,
+   "hist": 4.66,
    "usesProps": false,
    "estMin": 6.4,
    "sdMin": 3.0,
@@ -253,8 +247,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.022,
+   "pace": 1.048,
+   "blow": 1.011,
    "reasons": [
     "banc, joue 56% des matchs"
    ],
@@ -270,13 +264,13 @@
     "tov": 0.4
    },
    "histComps": {
-    "pts": 1.72,
+    "pts": 1.7,
     "tpm": 0.0,
-    "reb": 1.07,
-    "ast": 0.43,
+    "reb": 1.06,
+    "ast": 0.42,
     "stl": 0.21,
-    "blk": 0.43,
-    "tov": 0.43
+    "blk": 0.42,
+    "tov": 0.42
    }
   },
   "anfernee-simons-19990608": {
@@ -479,15 +473,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 26.36,
-   "sd": 10.85,
+   "sd": 10.91,
    "raw": 25.1,
-   "hist": 23.47,
+   "hist": 23.34,
    "usesProps": true,
    "estMin": 24.2,
    "sdMin": 6.0,
@@ -495,10 +489,10 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 0.99,
+   "pace": 1.048,
+   "blow": 0.987,
    "reasons": [
-    "props +12% vs historique"
+    "props +13% vs historique"
    ],
    "upside": 0.167,
    "sorare": 23.54,
@@ -512,13 +506,13 @@
     "tov": 1.27
    },
    "histComps": {
-    "pts": 10.95,
-    "tpm": 2.03,
-    "reb": 2.65,
-    "ast": 2.65,
-    "stl": 1.24,
+    "pts": 10.89,
+    "tpm": 2.02,
+    "reb": 2.64,
+    "ast": 2.64,
+    "stl": 1.23,
     "blk": 0.35,
-    "tov": 1.32
+    "tov": 1.31
    },
    "lines": {
     "pts": [
@@ -540,9 +534,9 @@
     "reb": [
      [
       3.5,
-      0.462,
-      "102",
-      "-136"
+      0.46,
+      "103",
+      "-137"
      ]
     ]
    }
@@ -601,15 +595,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.93,
-   "sd": 10.43,
-   "raw": 26.6,
-   "hist": 30.02,
+   "exp": 27.72,
+   "sd": 10.41,
+   "raw": 26.4,
+   "hist": 29.85,
    "usesProps": true,
    "estMin": 32.2,
    "sdMin": 3.0,
@@ -617,15 +611,15 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 0.99,
+   "pace": 1.048,
+   "blow": 0.987,
    "reasons": [
     "props -7% vs historique"
    ],
    "upside": 0.186,
    "sorare": 26.54,
    "comps": {
-    "pts": 13.1,
+    "pts": 12.9,
     "tpm": 1.6,
     "reb": 4.85,
     "ast": 2.55,
@@ -634,57 +628,51 @@
     "tov": 1.09
    },
    "histComps": {
-    "pts": 14.17,
-    "tpm": 1.85,
-    "reb": 4.93,
-    "ast": 2.88,
+    "pts": 14.09,
+    "tpm": 1.84,
+    "reb": 4.9,
+    "ast": 2.86,
     "stl": 1.13,
-    "blk": 0.42,
+    "blk": 0.41,
     "tov": 1.13
    },
    "lines": {
     "pts": [
      [
       10.5,
-      0.665,
-      "-245",
-      "+180"
+      0.653,
+      "-230",
+      "+170"
      ],
      [
       11.5,
-      0.602,
-      "-180",
-      "+135"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       12.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.52,
+      "-125",
+      "-105"
      ],
      [
       13.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       14.5,
-      0.408,
-      "+130",
-      "-170"
+      0.398,
+      "+135",
+      "-180"
      ],
      [
       15.5,
-      0.354,
-      "+165",
-      "-220"
-     ],
-     [
-      16.5,
-      0.303,
-      "+210",
-      "-290"
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "tpm": [
@@ -731,15 +719,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 34.41,
+   "exp": 34.26,
    "sd": 14.46,
-   "raw": 32.77,
-   "hist": 34.41,
+   "raw": 32.63,
+   "hist": 34.26,
    "usesProps": false,
    "estMin": 27.5,
    "sdMin": 4.2,
@@ -747,8 +735,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 0.99,
+   "pace": 1.018,
+   "blow": 0.987,
    "reasons": [
     "RotoWire Out"
    ],
@@ -764,12 +752,12 @@
     "tov": 1.5
    },
    "histComps": {
-    "pts": 17.64,
+    "pts": 17.57,
     "tpm": 1.76,
-    "reb": 3.02,
-    "ast": 3.53,
+    "reb": 3.01,
+    "ast": 3.51,
     "stl": 1.51,
-    "blk": 1.01,
+    "blk": 1.0,
     "tov": 1.51
    }
   },
@@ -779,15 +767,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 15.5,
-   "sd": 7.22,
-   "raw": 15.5,
-   "hist": 19.05,
+   "exp": 15.9,
+   "sd": 7.49,
+   "raw": 15.9,
+   "hist": 18.83,
    "usesProps": true,
    "estMin": 20,
    "sdMin": 3.4,
@@ -795,96 +783,96 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 1.022,
+   "pace": 1.018,
+   "blow": 1.011,
    "reasons": [
-    "props -19% vs historique"
+    "props -16% vs historique"
    ],
    "upside": 0.246,
    "sorare": 21.62,
    "comps": {
-    "pts": 10.01,
-    "tpm": 1.9,
-    "reb": 2.85,
+    "pts": 10.16,
+    "tpm": 1.95,
+    "reb": 2.9,
     "ast": 1.22,
     "stl": 0.11,
     "blk": 0.11,
     "tov": 1.1
    },
    "histComps": {
-    "pts": 10.93,
-    "tpm": 1.96,
-    "reb": 4.94,
-    "ast": 1.27,
+    "pts": 10.81,
+    "tpm": 1.93,
+    "reb": 4.89,
+    "ast": 1.26,
     "stl": 0.11,
     "blk": 0.11,
-    "tov": 1.14
+    "tov": 1.13
    },
    "lines": {
     "pts": [
      [
       7.5,
-      0.677,
-      "-260",
-      "+190"
+      0.692,
+      "-280",
+      "+205"
      ],
      [
       8.5,
-      0.609,
-      "-185",
-      "+140"
+      0.616,
+      "-190",
+      "+145"
      ],
      [
       9.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       10.5,
-      0.459,
-      "+105",
-      "-135"
+      0.469,
+      "EVEN",
+      "-130"
      ],
      [
       11.5,
-      0.391,
-      "+140",
-      "-185"
+      0.408,
+      "+130",
+      "-170"
      ],
      [
       12.5,
-      0.335,
-      "+180",
-      "-245"
+      0.34,
+      "+175",
+      "-240"
      ]
     ],
     "tpm": [
      [
       1.5,
-      0.554,
-      "-145",
-      "+110"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       2.5,
-      0.303,
-      "+210",
-      "-290"
+      0.323,
+      "+190",
+      "-260"
      ]
     ],
     "reb": [
      [
       2.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       3.5,
-      0.34,
-      "+175",
-      "-240"
+      0.354,
+      "+165",
+      "-220"
      ]
     ]
    }
@@ -989,15 +977,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 17.9,
-   "sd": 7.66,
-   "raw": 17.9,
-   "hist": 18.19,
+   "exp": 17.5,
+   "sd": 7.56,
+   "raw": 17.5,
+   "hist": 18.01,
    "usesProps": true,
    "estMin": 21.6,
    "sdMin": 4.6,
@@ -1005,15 +993,15 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.006,
+   "pace": 1.048,
+   "blow": 0.999,
    "reasons": [
-    "props -2% vs historique"
+    "props -3% vs historique"
    ],
    "upside": 0.266,
    "sorare": 15.25,
    "comps": {
-    "pts": 12.07,
+    "pts": 11.73,
     "tpm": 0.1,
     "reb": 2.38,
     "ast": 1.65,
@@ -1022,51 +1010,51 @@
     "tov": 1.24
    },
    "histComps": {
-    "pts": 12.02,
-    "tpm": 0.11,
-    "reb": 2.52,
-    "ast": 1.74,
-    "stl": 0.98,
+    "pts": 11.9,
+    "tpm": 0.1,
+    "reb": 2.49,
+    "ast": 1.73,
+    "stl": 0.97,
     "blk": 0.0,
-    "tov": 1.31
+    "tov": 1.3
    },
    "lines": {
     "pts": [
      [
       9.5,
-      0.671,
-      "-250",
-      "+185"
+      0.646,
+      "-220",
+      "+165"
      ],
      [
       10.5,
-      0.602,
-      "-180",
-      "+135"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       11.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       12.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.446,
+      "+110",
+      "-145"
      ],
      [
       13.5,
-      0.408,
-      "+130",
-      "-170"
+      0.384,
+      "+145",
+      "-190"
      ],
      [
       14.5,
-      0.347,
-      "+170",
-      "-230"
+      0.329,
+      "+185",
+      "-250"
      ]
     ]
    }
@@ -1677,15 +1665,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 17.81,
+   "exp": 17.61,
    "sd": 11.34,
-   "raw": 16.96,
-   "hist": 17.81,
+   "raw": 16.77,
+   "hist": 17.61,
    "usesProps": false,
    "estMin": 14.8,
    "sdMin": 6.7,
@@ -1693,8 +1681,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 1.022,
+   "pace": 1.018,
+   "blow": 1.011,
    "reasons": [
     "banc, joue 39% des matchs"
    ],
@@ -1710,13 +1698,13 @@
     "tov": 1.6
    },
    "histComps": {
-    "pts": 9.37,
-    "tpm": 1.67,
-    "reb": 4.37,
+    "pts": 9.26,
+    "tpm": 1.65,
+    "reb": 4.32,
     "ast": 0.62,
-    "stl": 0.42,
+    "stl": 0.41,
     "blk": 0.62,
-    "tov": 1.67
+    "tov": 1.65
    }
   },
   "joel-embiid-19940316": {
@@ -1975,46 +1963,46 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.5,
    "bonus": 0.0,
-   "pct": 1.0,
-   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 25.44,
-   "sd": 11.56,
-   "raw": 25.44,
-   "hist": 25.44,
+   "pct": 0.818,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
+   "exp": 19.5,
+   "sd": 9.51,
+   "raw": 19.5,
+   "hist": 19.5,
    "usesProps": false,
-   "estMin": 22.7,
+   "estMin": 17.6,
    "sdMin": 4.3,
    "role": "remplaçant",
-   "starter": true,
-   "promoted": true,
+   "starter": false,
+   "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.022,
+   "pace": 1.048,
+   "blow": 1.011,
    "reasons": [
-    "PROMU titulaire"
+    "banc, joue 82% des matchs"
    ],
-   "upside": 0.225,
+   "upside": 0.23,
    "sorare": 10.5,
    "comps": {
-    "pts": 13.48,
-    "tpm": 1.99,
-    "reb": 3.98,
-    "ast": 2.76,
-    "stl": 0.61,
+    "pts": 10.46,
+    "tpm": 1.55,
+    "reb": 3.09,
+    "ast": 2.14,
+    "stl": 0.48,
     "blk": 0.0,
-    "tov": 1.23
+    "tov": 0.95
    },
    "histComps": {
-    "pts": 14.47,
-    "tpm": 2.14,
-    "reb": 4.27,
-    "ast": 2.96,
-    "stl": 0.65,
+    "pts": 11.08,
+    "tpm": 1.64,
+    "reb": 3.27,
+    "ast": 2.27,
+    "stl": 0.51,
     "blk": 0.0,
-    "tov": 1.32
+    "tov": 1.01
    }
   },
   "justin-edwards-20031216": {
@@ -2071,15 +2059,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 29.0,
-   "sd": 13.28,
+   "sd": 13.39,
    "raw": 29.0,
-   "hist": 21.12,
+   "hist": 20.95,
    "usesProps": true,
    "estMin": 31.2,
    "sdMin": 6.0,
@@ -2087,83 +2075,83 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 1.006,
+   "pace": 1.018,
+   "blow": 0.999,
    "reasons": [
-    "props +28% vs historique",
+    "props +29% vs historique",
     "élan props +7%"
    ],
    "upside": 0.249,
    "sorare": 24.51,
    "comps": {
-    "pts": 12.58,
-    "tpm": 0.85,
+    "pts": 12.42,
+    "tpm": 0.8,
     "reb": 3.9,
-    "ast": 7.05,
+    "ast": 7.25,
     "stl": 0.67,
     "blk": 0.11,
     "tov": 2.01
    },
    "histComps": {
-    "pts": 8.25,
-    "tpm": 0.23,
-    "reb": 3.67,
-    "ast": 6.65,
-    "stl": 0.69,
+    "pts": 8.19,
+    "tpm": 0.22,
+    "reb": 3.64,
+    "ast": 6.6,
+    "stl": 0.68,
     "blk": 0.11,
-    "tov": 2.06
+    "tov": 2.04
    },
    "lines": {
     "pts": [
      [
       9.5,
-      0.702,
-      "-295",
-      "+215"
+      0.692,
+      "-280",
+      "+205"
      ],
      [
       10.5,
-      0.633,
-      "-210",
-      "+155"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       11.5,
-      0.563,
-      "-150",
-      "+115"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       12.5,
-      0.5,
-      "-115",
-      "-115"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       13.5,
-      0.437,
-      "+115",
-      "-150"
+      0.425,
+      "+120",
+      "-160"
      ],
      [
       14.5,
-      0.375,
-      "+150",
-      "-200"
+      0.367,
+      "+155",
+      "-210"
      ],
      [
       15.5,
-      0.323,
-      "+190",
-      "-260"
+      0.312,
+      "+200",
+      "-275"
      ]
     ],
     "tpm": [
      [
       0.5,
-      0.563,
-      "-150",
-      "+115"
+      0.554,
+      "-145",
+      "+110"
      ]
     ],
     "reb": [
@@ -2182,22 +2170,22 @@
     ],
     "ast": [
      [
-      5.5,
-      0.692,
-      "-280",
-      "+205"
-     ],
-     [
       6.5,
-      0.554,
-      "-145",
-      "+110"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       7.5,
-      0.417,
-      "+125",
-      "-165"
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      8.5,
+      0.312,
+      "+200",
+      "-275"
      ]
     ]
    }
@@ -2392,15 +2380,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 25.05,
-   "sd": 12.13,
-   "raw": 23.86,
-   "hist": 17.79,
+   "exp": 24.6,
+   "sd": 11.96,
+   "raw": 23.43,
+   "hist": 17.71,
    "usesProps": true,
    "estMin": 23.8,
    "sdMin": 7.9,
@@ -2408,89 +2396,83 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 0.99,
+   "pace": 1.018,
+   "blow": 0.987,
    "reasons": [
-    "props +32% vs historique",
+    "props +30% vs historique",
     "élan props +7%"
    ],
    "upside": 0.259,
    "sorare": 21.45,
    "comps": {
-    "pts": 11.3,
-    "tpm": 2.05,
+    "pts": 11.13,
+    "tpm": 2.0,
     "reb": 3.7,
-    "ast": 1.7,
+    "ast": 1.65,
     "stl": 1.22,
     "blk": 0.19,
     "tov": 1.22
    },
    "histComps": {
-    "pts": 9.39,
+    "pts": 9.35,
     "tpm": 1.42,
-    "reb": 2.84,
+    "reb": 2.83,
     "ast": 0.56,
-    "stl": 1.23,
+    "stl": 1.22,
     "blk": 0.19,
-    "tov": 1.23
+    "tov": 1.22
    },
    "lines": {
     "pts": [
      [
       8.5,
-      0.688,
-      "-275",
-      "+200"
+      0.677,
+      "-260",
+      "+190"
      ],
      [
       9.5,
-      0.616,
-      "-190",
-      "+145"
+      0.609,
+      "-185",
+      "+140"
      ],
      [
       10.5,
-      0.554,
-      "-145",
-      "+110"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       11.5,
-      0.48,
-      "-105",
-      "-125"
+      0.469,
+      "EVEN",
+      "-130"
      ],
      [
       12.5,
-      0.417,
-      "+125",
-      "-165"
+      0.408,
+      "+130",
+      "-170"
      ],
      [
       13.5,
-      0.354,
-      "+165",
-      "-220"
-     ],
-     [
-      14.5,
-      0.303,
-      "+210",
-      "-290"
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "tpm": [
      [
       1.5,
-      0.592,
-      "-170",
-      "+130"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       2.5,
-      0.34,
-      "+175",
-      "-240"
+      0.329,
+      "+185",
+      "-250"
      ]
     ],
     "reb": [
@@ -2516,9 +2498,9 @@
     "ast": [
      [
       1.5,
-      0.5,
-      "-115",
-      "-115"
+      0.49,
+      "-110",
+      "-120"
      ]
     ]
    }
@@ -2529,15 +2511,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 12.77,
+   "exp": 12.61,
    "sd": 8.57,
-   "raw": 12.77,
-   "hist": 12.77,
+   "raw": 12.61,
+   "hist": 12.61,
    "usesProps": false,
    "estMin": 12.8,
    "sdMin": 4.8,
@@ -2545,8 +2527,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.022,
+   "pace": 1.048,
+   "blow": 1.011,
    "reasons": [],
    "upside": 0.241,
    "sorare": 10.01,
@@ -2560,10 +2542,10 @@
     "tov": 0.19
    },
    "histComps": {
-    "pts": 6.32,
-    "tpm": 0.6,
-    "reb": 3.21,
-    "ast": 0.6,
+    "pts": 6.24,
+    "tpm": 0.59,
+    "reb": 3.17,
+    "ast": 0.59,
     "stl": 0.3,
     "blk": 0.2,
     "tov": 0.2
@@ -2623,15 +2605,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 37.17,
-   "sd": 11.35,
-   "raw": 35.4,
-   "hist": 32.92,
+   "exp": 36.96,
+   "sd": 11.34,
+   "raw": 35.2,
+   "hist": 32.79,
    "usesProps": true,
    "estMin": 33.4,
    "sdMin": 3.0,
@@ -2639,16 +2621,16 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 0.99,
+   "pace": 1.018,
+   "blow": 0.987,
    "reasons": [
     "props +13% vs historique"
    ],
    "upside": 0.157,
    "sorare": 35.4,
    "comps": {
-    "pts": 22.41,
-    "tpm": 3.35,
+    "pts": 22.17,
+    "tpm": 3.3,
     "reb": 3.35,
     "ast": 3.05,
     "stl": 0.73,
@@ -2656,11 +2638,11 @@
     "tov": 1.36
    },
    "histComps": {
-    "pts": 19.89,
-    "tpm": 2.63,
-    "reb": 3.06,
-    "ast": 2.73,
-    "stl": 0.74,
+    "pts": 19.81,
+    "tpm": 2.62,
+    "reb": 3.04,
+    "ast": 2.72,
+    "stl": 0.73,
     "blk": 0.52,
     "tov": 1.37
    },
@@ -2668,71 +2650,71 @@
     "pts": [
      [
       18.5,
-      0.688,
-      "-275",
-      "+200"
+      0.677,
+      "-260",
+      "+190"
      ],
      [
       19.5,
-      0.64,
-      "-215",
-      "+160"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       20.5,
-      0.592,
-      "-170",
-      "+130"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       21.5,
-      0.541,
-      "-135",
-      "+105"
+      0.531,
+      "-130",
+      "EVEN"
      ],
      [
       22.5,
-      0.49,
-      "-110",
-      "-120"
+      0.48,
+      "-105",
+      "-125"
      ],
      [
       23.5,
-      0.446,
-      "+110",
-      "-145"
+      0.437,
+      "+115",
+      "-150"
      ],
      [
       24.5,
-      0.398,
-      "+135",
-      "-180"
+      0.384,
+      "+145",
+      "-190"
      ],
      [
       25.5,
-      0.354,
-      "+165",
-      "-220"
+      0.34,
+      "+175",
+      "-240"
      ],
      [
       26.5,
-      0.312,
-      "+200",
-      "-275"
+      0.303,
+      "+210",
+      "-290"
      ]
     ],
     "tpm": [
      [
       2.5,
-      0.646,
-      "-220",
-      "+165"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       3.5,
-      0.437,
-      "+115",
-      "-150"
+      0.425,
+      "+120",
+      "-160"
      ]
     ],
     "reb": [
@@ -2771,15 +2753,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 33.0,
-   "sd": 11.66,
-   "raw": 33.0,
-   "hist": 29.04,
+   "exp": 32.8,
+   "sd": 11.64,
+   "raw": 32.8,
+   "hist": 28.92,
    "usesProps": true,
    "estMin": 30.6,
    "sdMin": 3.8,
@@ -2787,16 +2769,16 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 0.99,
+   "pace": 1.018,
+   "blow": 0.987,
    "reasons": [
-    "props +14% vs historique"
+    "props +13% vs historique"
    ],
    "upside": 0.182,
    "sorare": 32.63,
    "comps": {
-    "pts": 14.93,
-    "tpm": 2.2,
+    "pts": 14.77,
+    "tpm": 2.1,
     "reb": 8.05,
     "ast": 3.1,
     "stl": 0.58,
@@ -2804,71 +2786,71 @@
     "tov": 1.36
    },
    "histComps": {
-    "pts": 12.93,
+    "pts": 12.87,
     "tpm": 1.76,
-    "reb": 7.25,
-    "ast": 2.74,
+    "reb": 7.22,
+    "ast": 2.73,
     "stl": 0.58,
-    "blk": 0.88,
+    "blk": 0.87,
     "tov": 1.37
    },
    "lines": {
     "pts": [
      [
+      11.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
       12.5,
-      0.646,
-      "-220",
-      "+165"
-     ],
-     [
-      13.5,
-      0.583,
-      "-165",
-      "+125"
-     ],
-     [
-      14.5,
-      0.52,
-      "-125",
-      "-105"
-     ],
-     [
-      15.5,
-      0.459,
-      "+105",
-      "-135"
-     ],
-     [
-      16.5,
-      0.408,
-      "+130",
-      "-170"
-     ],
-     [
-      17.5,
-      0.354,
-      "+165",
-      "-220"
-     ],
-     [
-      18.5,
-      0.303,
-      "+210",
-      "-290"
-     ]
-    ],
-    "tpm": [
-     [
-      1.5,
       0.633,
       "-210",
       "+155"
      ],
      [
+      13.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      14.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      15.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      16.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      17.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
       2.5,
-      0.384,
-      "+145",
-      "-190"
+      0.354,
+      "+165",
+      "-220"
      ]
     ],
     "reb": [
@@ -2967,15 +2949,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 10.41,
+   "exp": 10.29,
    "sd": 6.19,
-   "raw": 10.41,
-   "hist": 10.41,
+   "raw": 10.29,
+   "hist": 10.29,
    "usesProps": false,
    "estMin": 8.2,
    "sdMin": 3.6,
@@ -2983,8 +2965,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 1.022,
+   "pace": 1.018,
+   "blow": 1.011,
    "reasons": [
     "banc, joue 39% des matchs"
    ],
@@ -3000,13 +2982,13 @@
     "tov": 0.8
    },
    "histComps": {
-    "pts": 4.37,
-    "tpm": 0.42,
-    "reb": 1.87,
-    "ast": 2.08,
+    "pts": 4.32,
+    "tpm": 0.41,
+    "reb": 1.85,
+    "ast": 2.06,
     "stl": 0.62,
     "blk": 0.0,
-    "tov": 0.83
+    "tov": 0.82
    }
   },
   "robert-williams-iii-19971017": {
@@ -3494,86 +3476,87 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
-   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 20.4,
-   "sd": 9.11,
-   "raw": 20.4,
-   "hist": 17.06,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 21.5,
+   "sd": 9.38,
+   "raw": 21.5,
+   "hist": 20.98,
    "usesProps": true,
-   "estMin": 20,
+   "estMin": 25,
    "sdMin": 6.5,
    "role": "remplaçant",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.022,
+   "pace": 1.048,
+   "blow": 1.011,
    "reasons": [
-    "props +20% vs historique"
+    "PROMU titulaire",
+    "props +2% vs historique"
    ],
-   "upside": 0.235,
+   "upside": 0.23,
    "sorare": 8.83,
    "comps": {
-    "pts": 7.59,
-    "tpm": 0.9,
+    "pts": 7.7,
+    "tpm": 0.95,
     "reb": 6.4,
-    "ast": 0.24,
-    "stl": 0.59,
-    "blk": 0.83,
-    "tov": 0.24
+    "ast": 0.3,
+    "stl": 0.74,
+    "blk": 1.04,
+    "tov": 0.3
    },
    "histComps": {
-    "pts": 6.73,
-    "tpm": 1.02,
-    "reb": 4.07,
-    "ast": 0.26,
-    "stl": 0.63,
-    "blk": 0.89,
-    "tov": 0.26
+    "pts": 8.31,
+    "tpm": 1.25,
+    "reb": 5.01,
+    "ast": 0.32,
+    "stl": 0.78,
+    "blk": 1.1,
+    "tov": 0.32
    },
    "lines": {
     "pts": [
      [
       5.5,
-      0.671,
-      "-250",
-      "+185"
+      0.677,
+      "-260",
+      "+190"
      ],
      [
       6.5,
-      0.583,
-      "-165",
-      "+125"
+      0.592,
+      "-170",
+      "+130"
      ],
      [
       7.5,
-      0.5,
-      "-115",
-      "-115"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       8.5,
-      0.425,
-      "+120",
-      "-160"
+      0.437,
+      "+115",
+      "-150"
      ],
      [
       9.5,
-      0.354,
-      "+165",
-      "-220"
+      0.36,
+      "+160",
+      "-215"
      ]
     ],
     "tpm": [
      [
       0.5,
-      0.602,
-      "-180",
-      "+135"
+      0.609,
+      "-185",
+      "+140"
      ]
     ],
     "reb": [
@@ -3604,15 +3587,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 3.54,
+   "exp": 3.5,
    "sd": 3.3,
-   "raw": 3.54,
-   "hist": 3.54,
+   "raw": 3.5,
+   "hist": 3.5,
    "usesProps": false,
    "estMin": 8,
    "sdMin": 3.2,
@@ -3620,8 +3603,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.022,
+   "pace": 1.048,
+   "blow": 1.011,
    "reasons": [
     "banc, joue 56% des matchs"
    ],
@@ -3637,13 +3620,13 @@
     "tov": 0.67
    },
    "histComps": {
-    "pts": 0.99,
-    "tpm": 0.09,
-    "reb": 0.62,
-    "ast": 1.61,
-    "stl": 0.09,
+    "pts": 0.97,
+    "tpm": 0.08,
+    "reb": 0.61,
+    "ast": 1.59,
+    "stl": 0.08,
     "blk": 0.18,
-    "tov": 0.72
+    "tov": 0.71
    }
   },
   "vj-edgecombe-20050730": {
@@ -3836,15 +3819,15 @@
    "opp": "DEN",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 15.44,
-   "sd": 6.72,
-   "raw": 14.7,
-   "hist": 15.52,
+   "exp": 15.96,
+   "sd": 7.03,
+   "raw": 15.2,
+   "hist": 15.34,
    "usesProps": true,
    "estMin": 19,
    "sdMin": 4.4,
@@ -3852,70 +3835,76 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.019,
-   "blow": 1.022,
+   "pace": 1.018,
+   "blow": 1.011,
    "reasons": [
-    "props -1% vs historique"
+    "props +4% vs historique"
    ],
    "upside": 0.245,
    "sorare": 15.1,
    "comps": {
-    "pts": 6.82,
+    "pts": 7.07,
     "tpm": 0.43,
-    "reb": 4.05,
+    "reb": 4.25,
     "ast": 1.49,
     "stl": 0.43,
     "blk": 0.21,
     "tov": 0.75
    },
    "histComps": {
-    "pts": 6.44,
-    "tpm": 0.45,
-    "reb": 4.33,
-    "ast": 1.55,
-    "stl": 0.45,
+    "pts": 6.37,
+    "tpm": 0.44,
+    "reb": 4.28,
+    "ast": 1.53,
+    "stl": 0.44,
     "blk": 0.22,
-    "tov": 0.78
+    "tov": 0.77
    },
    "lines": {
     "pts": [
      [
       5.5,
-      0.616,
-      "-190",
-      "+145"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       6.5,
-      0.52,
-      "-125",
-      "-105"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       7.5,
-      0.437,
-      "+115",
-      "-150"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       8.5,
-      0.367,
-      "+155",
-      "-210"
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      9.5,
+      0.312,
+      "+200",
+      "-275"
      ]
     ],
     "reb": [
      [
       3.5,
-      0.563,
-      "-150",
-      "+115"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       4.5,
-      0.398,
-      "+135",
-      "-180"
+      0.437,
+      "+115",
+      "-150"
      ]
     ]
    }
@@ -3926,15 +3915,15 @@
    "opp": "ATL",
    "game": "ATL@DEN:2026-12-17",
    "tip": "2026-12-18T02:00Z",
-   "recorded": "2026-12-17T22:53Z",
+   "recorded": "2026-12-18T01:47Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 7.62,
+   "exp": 7.52,
    "sd": 5.49,
-   "raw": 7.62,
-   "hist": 7.62,
+   "raw": 7.52,
+   "hist": 7.52,
    "usesProps": false,
    "estMin": 18.2,
    "sdMin": 3.7,
@@ -3942,8 +3931,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.051,
-   "blow": 1.022,
+   "pace": 1.048,
+   "blow": 1.011,
    "reasons": [
     "RotoWire Out"
    ],
@@ -3959,13 +3948,13 @@
     "tov": 0.78
    },
    "histComps": {
-    "pts": 2.97,
+    "pts": 2.94,
     "tpm": 0.47,
-    "reb": 2.26,
-    "ast": 0.72,
-    "stl": 0.24,
+    "reb": 2.24,
+    "ast": 0.71,
+    "stl": 0.23,
     "blk": 0.47,
-    "tov": 0.84
+    "tov": 0.83
    }
   },
   "aaron-nesmith-19991016": {
@@ -6284,930 +6273,342 @@
   }
  },
  "teams": {
-  "recorded": "2026-12-17T22:53Z",
+  "recorded": "2026-12-18T01:47Z",
   "list": [
    {
     "slugs": [
-     "cedric-coward-20030911",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Cedric Coward",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 213.4,
-    "p": {
-     "150": 0.8495,
-     "180": 0.6572,
-     "210": 0.4283,
-     "230": 0.2953,
-     "260": 0.146,
-     "290": 0.059,
-     "240": 0.229
-    }
-   },
-   {
-    "slugs": [
-     "evan-mobley-20010618",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Evan Mobley",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.4,
-    "p": {
-     "150": 0.833,
-     "180": 0.6355,
-     "210": 0.417,
-     "230": 0.2938,
-     "260": 0.152,
-     "290": 0.062,
-     "240": 0.2297
-    }
-   },
-   {
-    "slugs": [
+     "og-anunoby-19970717",
      "kevin-durant-19880929",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Kevin Durant",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 210.1,
-    "p": {
-     "150": 0.8118,
-     "180": 0.6107,
-     "210": 0.4,
-     "230": 0.2892,
-     "260": 0.154,
-     "290": 0.0713,
-     "240": 0.2275
-    }
-   },
-   {
-    "slugs": [
-     "og-anunoby-19970717",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "OG Anunoby",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 213.5,
-    "p": {
-     "150": 0.8372,
-     "180": 0.6427,
-     "210": 0.4137,
-     "230": 0.2882,
-     "260": 0.1458,
-     "290": 0.066,
-     "240": 0.2403
-    }
-   },
-   {
-    "slugs": [
-     "ja-morant-19990810",
-     "cedric-coward-20030911",
-     "naji-marshall-19980124",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ja Morant",
-     "Cedric Coward",
-     "Naji Marshall",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.6,
-    "p": {
-     "150": 0.8105,
-     "180": 0.6153,
-     "210": 0.4063,
-     "230": 0.2877,
-     "260": 0.1362,
-     "290": 0.0587,
-     "240": 0.2063
-    }
-   },
-   {
-    "slugs": [
-     "kevin-durant-19880929",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Kevin Durant",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 213.5,
-    "p": {
-     "150": 0.8487,
-     "180": 0.6513,
-     "210": 0.4223,
-     "230": 0.285,
-     "260": 0.1412,
-     "290": 0.061,
-     "240": 0.2272
-    }
-   },
-   {
-    "slugs": [
-     "ja-morant-19990810",
-     "og-anunoby-19970717",
-     "kingston-flemings-20070103",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ja Morant",
-     "OG Anunoby",
-     "Kingston Flemings",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.4,
-    "p": {
-     "150": 0.8092,
-     "180": 0.6137,
-     "210": 0.4042,
-     "230": 0.2823,
-     "260": 0.1418,
-     "290": 0.0605,
-     "240": 0.2185
-    }
-   },
-   {
-    "slugs": [
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "alperen-sengun-20020725",
-     "stephon-castle-20041101",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Alperen Şengün",
-     "Stephon Castle",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 209.1,
-    "p": {
-     "150": 0.806,
-     "180": 0.6105,
-     "210": 0.3957,
-     "230": 0.282,
-     "260": 0.1403,
-     "290": 0.062,
-     "240": 0.2213
-    }
-   },
-   {
-    "slugs": [
-     "cedric-coward-20030911",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Cedric Coward",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 210.0,
-    "p": {
-     "150": 0.8213,
-     "180": 0.6347,
-     "210": 0.4132,
-     "230": 0.2818,
-     "260": 0.1463,
-     "290": 0.0652,
-     "240": 0.2155
-    }
-   },
-   {
-    "slugs": [
-     "cedric-coward-20030911",
-     "naji-marshall-19980124",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Cedric Coward",
-     "Naji Marshall",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.3,
-    "p": {
-     "150": 0.8392,
-     "180": 0.635,
-     "210": 0.407,
-     "230": 0.2813,
-     "260": 0.1387,
-     "290": 0.0535,
-     "240": 0.2203
-    }
-   },
-   {
-    "slugs": [
-     "kevin-durant-19880929",
-     "naji-marshall-19980124",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Kevin Durant",
-     "Naji Marshall",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.4,
-    "p": {
-     "150": 0.8385,
-     "180": 0.633,
-     "210": 0.4058,
-     "230": 0.28,
-     "260": 0.1382,
-     "290": 0.0573,
-     "240": 0.226
-    }
-   },
-   {
-    "slugs": [
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "donovan-mitchell-19960907",
-     "stephon-castle-20041101",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Donovan Mitchell",
-     "Stephon Castle",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 209.1,
-    "p": {
-     "150": 0.8122,
-     "180": 0.6247,
-     "210": 0.4015,
-     "230": 0.2795,
-     "260": 0.145,
-     "290": 0.0662,
-     "240": 0.218
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "og-anunoby-19970717",
-     "kingston-flemings-20070103",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "OG Anunoby",
-     "Kingston Flemings",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.2,
-    "p": {
-     "150": 0.8147,
-     "180": 0.6117,
-     "210": 0.3978,
-     "230": 0.2795,
-     "260": 0.134,
-     "290": 0.0602,
-     "240": 0.2158
-    }
-   },
-   {
-    "slugs": [
-     "evan-mobley-20010618",
-     "naji-marshall-19980124",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Evan Mobley",
-     "Naji Marshall",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 209.2,
-    "p": {
-     "150": 0.8207,
-     "180": 0.6293,
-     "210": 0.4062,
-     "230": 0.279,
-     "260": 0.1367,
-     "290": 0.0545,
-     "240": 0.2112
-    }
-   },
-   {
-    "slugs": [
-     "og-anunoby-19970717",
-     "kingston-flemings-20070103",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "OG Anunoby",
-     "Kingston Flemings",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.1,
-    "p": {
-     "150": 0.8365,
-     "180": 0.6342,
-     "210": 0.4035,
-     "230": 0.2782,
-     "260": 0.1423,
-     "290": 0.0643,
-     "240": 0.2235
-    }
-   },
-   {
-    "slugs": [
-     "og-anunoby-19970717",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "OG Anunoby",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 210.1,
-    "p": {
-     "150": 0.8078,
-     "180": 0.61,
-     "210": 0.4025,
-     "230": 0.2782,
-     "260": 0.154,
-     "290": 0.0737,
-     "240": 0.2347
-    }
-   },
-   {
-    "slugs": [
-     "kevin-durant-19880929",
-     "kingston-flemings-20070103",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Kevin Durant",
-     "Kingston Flemings",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.1,
-    "p": {
-     "150": 0.8303,
-     "180": 0.6228,
-     "210": 0.4007,
-     "230": 0.2778,
-     "260": 0.1433,
-     "290": 0.0635,
-     "240": 0.2258
-    }
-   },
-   {
-    "slugs": [
-     "ja-morant-19990810",
-     "kevin-durant-19880929",
-     "kingston-flemings-20070103",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ja Morant",
-     "Kevin Durant",
-     "Kingston Flemings",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.4,
-    "p": {
-     "150": 0.7975,
-     "180": 0.6073,
-     "210": 0.4,
-     "230": 0.2775,
-     "260": 0.1415,
-     "290": 0.0602,
-     "240": 0.225
-    }
-   },
-   {
-    "slugs": [
-     "cedric-coward-20030911",
-     "kingston-flemings-20070103",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Cedric Coward",
-     "Kingston Flemings",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.0,
-    "p": {
-     "150": 0.837,
-     "180": 0.6343,
-     "210": 0.4047,
-     "230": 0.2772,
-     "260": 0.136,
-     "290": 0.054,
-     "240": 0.2263
-    }
-   },
-   {
-    "slugs": [
-     "evan-mobley-20010618",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "anthony-davis-19930311"
-    ],
-    "names": [
-     "Evan Mobley",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Anthony Davis"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 206.3,
-    "p": {
-     "150": 0.7865,
-     "180": 0.5937,
-     "210": 0.3963,
-     "230": 0.2772,
-     "260": 0.1385,
-     "290": 0.0592,
-     "240": 0.2078
-    }
-   },
-   {
-    "slugs": [
-     "og-anunoby-19970717",
-     "naji-marshall-19980124",
-     "julian-strawther-20020418",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "OG Anunoby",
-     "Naji Marshall",
-     "Julian Strawther",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 210.4,
-    "p": {
-     "150": 0.8388,
-     "180": 0.6272,
-     "210": 0.4012,
-     "230": 0.2768,
-     "260": 0.1265,
-     "290": 0.0518,
-     "240": 0.225
-    }
-   },
-   {
-    "slugs": [
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "donovan-mitchell-19960907",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Donovan Mitchell",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 211.3,
-    "p": {
-     "150": 0.8203,
-     "180": 0.6167,
-     "210": 0.3985,
-     "230": 0.2767,
-     "260": 0.15,
-     "290": 0.0708,
-     "240": 0.2335
-    }
-   },
-   {
-    "slugs": [
-     "walker-kessler-20010726",
-     "kingston-flemings-20070103",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Walker Kessler",
-     "Kingston Flemings",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 210.7,
-    "p": {
-     "150": 0.8435,
-     "180": 0.631,
-     "210": 0.3997,
-     "230": 0.2767,
-     "260": 0.1337,
-     "290": 0.058,
-     "240": 0.2203
-    }
-   },
-   {
-    "slugs": [
-     "og-anunoby-19970717",
-     "kingston-flemings-20070103",
-     "julian-strawther-20020418",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "OG Anunoby",
-     "Kingston Flemings",
-     "Julian Strawther",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 210.1,
-    "p": {
-     "150": 0.8245,
-     "180": 0.6223,
-     "210": 0.405,
-     "230": 0.2765,
-     "260": 0.1412,
-     "290": 0.0607,
-     "240": 0.2193
-    }
-   },
-   {
-    "slugs": [
-     "evan-mobley-20010618",
-     "kingston-flemings-20070103",
-     "zaccharie-risacher-20050408",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Evan Mobley",
-     "Kingston Flemings",
-     "Zaccharie Risacher",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.9,
-    "p": {
-     "150": 0.8148,
-     "180": 0.623,
-     "210": 0.4043,
-     "230": 0.2763,
-     "260": 0.136,
-     "290": 0.059,
-     "240": 0.2087
-    }
-   },
-   {
-    "slugs": [
-     "ja-morant-19990810",
-     "cedric-coward-20030911",
-     "kingston-flemings-20070103",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ja Morant",
-     "Cedric Coward",
-     "Kingston Flemings",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.3,
-    "p": {
-     "150": 0.8147,
-     "180": 0.6135,
-     "210": 0.3957,
-     "230": 0.2763,
-     "260": 0.1377,
-     "290": 0.0597,
-     "240": 0.2268
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "kevin-durant-19880929",
-     "kingston-flemings-20070103",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "Kevin Durant",
-     "Kingston Flemings",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.2,
-    "p": {
-     "150": 0.8013,
-     "180": 0.605,
-     "210": 0.3922,
-     "230": 0.2752,
-     "260": 0.14,
-     "290": 0.0602,
-     "240": 0.2143
-    }
-   },
-   {
-    "slugs": [
-     "ja-morant-19990810",
-     "kevin-durant-19880929",
-     "naji-marshall-19980124",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ja Morant",
-     "Kevin Durant",
-     "Naji Marshall",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.7,
-    "p": {
-     "150": 0.81,
-     "180": 0.6132,
-     "210": 0.4023,
-     "230": 0.2747,
-     "260": 0.1377,
-     "290": 0.0602,
-     "240": 0.2135
-    }
-   },
-   {
-    "slugs": [
-     "evan-mobley-20010618",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Evan Mobley",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.0,
-    "p": {
-     "150": 0.795,
-     "180": 0.6085,
-     "210": 0.3958,
-     "230": 0.2747,
-     "260": 0.1465,
-     "290": 0.0627,
-     "240": 0.2297
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "cedric-coward-20030911",
-     "kingston-flemings-20070103",
-     "alperen-sengun-20020725",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "Cedric Coward",
-     "Kingston Flemings",
-     "Alperen Şengün",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.1,
-    "p": {
-     "150": 0.7972,
-     "180": 0.6022,
-     "210": 0.3888,
-     "230": 0.2747,
-     "260": 0.1353,
-     "290": 0.0588,
-     "240": 0.2147
-    }
-   },
-   {
-    "slugs": [
-     "walker-kessler-20010726",
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Walker Kessler",
-     "Naji Marshall",
-     "Kingston Flemings",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 213.1,
-    "p": {
-     "150": 0.8452,
-     "180": 0.6352,
-     "210": 0.4055,
-     "230": 0.2745,
-     "260": 0.1368,
-     "290": 0.0575,
-     "240": 0.222
-    }
-   },
-   {
-    "slugs": [
-     "ja-morant-19990810",
-     "og-anunoby-19970717",
-     "naji-marshall-19980124",
-     "donovan-mitchell-19960907",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ja Morant",
-     "OG Anunoby",
-     "Naji Marshall",
-     "Donovan Mitchell",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 208.7,
-    "p": {
-     "150": 0.8135,
-     "180": 0.6078,
-     "210": 0.3938,
-     "230": 0.2742,
-     "260": 0.1365,
-     "290": 0.0618,
-     "240": 0.222
-    }
-   },
-   {
-    "slugs": [
-     "naji-marshall-19980124",
-     "kingston-flemings-20070103",
      "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104",
-     "karl-anthony-towns-19951115"
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
     ],
     "names": [
-     "Naji Marshall",
-     "Kingston Flemings",
+     "OG Anunoby",
+     "Kevin Durant",
      "Jaden McDaniels",
-     "Victor Wembanyama",
-     "Karl-Anthony Towns"
+     "Kingston Flemings",
+     "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 207.9,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.8,
     "p": {
-     "150": 0.7898,
-     "180": 0.5848,
-     "210": 0.3793,
-     "230": 0.2742,
-     "260": 0.151,
-     "290": 0.0782,
-     "240": 0.2258
+     "150": 0.7802,
+     "180": 0.5838,
+     "210": 0.3812,
+     "230": 0.2692,
+     "260": 0.1387,
+     "290": 0.0637,
+     "240": 0.2138
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "kevin-durant-19880929",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Kevin Durant",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 205.5,
+    "p": {
+     "150": 0.7862,
+     "180": 0.5858,
+     "210": 0.374,
+     "230": 0.2672,
+     "260": 0.141,
+     "290": 0.0593,
+     "240": 0.2035
+    }
+   },
+   {
+    "slugs": [
+     "dillon-brooks-19960122",
+     "kevin-durant-19880929",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Dillon Brooks",
+     "Kevin Durant",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.0,
+    "p": {
+     "150": 0.7863,
+     "180": 0.592,
+     "210": 0.386,
+     "230": 0.2658,
+     "260": 0.133,
+     "290": 0.0587,
+     "240": 0.202
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 205.6,
+    "p": {
+     "150": 0.7947,
+     "180": 0.5885,
+     "210": 0.3772,
+     "230": 0.2645,
+     "260": 0.1385,
+     "290": 0.0562,
+     "240": 0.2082
+    }
+   },
+   {
+    "slugs": [
+     "cedric-coward-20030911",
+     "walker-kessler-20010726",
+     "jaden-mcdaniels-20000929",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Cedric Coward",
+     "Walker Kessler",
+     "Jaden McDaniels",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.2,
+    "p": {
+     "150": 0.7873,
+     "180": 0.5837,
+     "210": 0.3757,
+     "230": 0.2635,
+     "260": 0.1373,
+     "290": 0.0652,
+     "240": 0.2023
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "walker-kessler-20010726",
+     "jaden-mcdaniels-20000929",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Walker Kessler",
+     "Jaden McDaniels",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.3,
+    "p": {
+     "150": 0.7705,
+     "180": 0.58,
+     "210": 0.3812,
+     "230": 0.2615,
+     "260": 0.1318,
+     "290": 0.0607,
+     "240": 0.2067
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "stephon-castle-20041101",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Stephon Castle",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.1,
+    "p": {
+     "150": 0.7813,
+     "180": 0.588,
+     "210": 0.3777,
+     "230": 0.2613,
+     "260": 0.127,
+     "290": 0.0593,
+     "240": 0.1937
+    }
+   },
+   {
+    "slugs": [
+     "kingston-flemings-20070103",
+     "luguentz-dort-19990419",
+     "donovan-mitchell-19960907",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kingston Flemings",
+     "Luguentz Dort",
+     "Donovan Mitchell",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 206.4,
+    "p": {
+     "150": 0.7968,
+     "180": 0.5925,
+     "210": 0.3838,
+     "230": 0.2608,
+     "260": 0.13,
+     "290": 0.0578,
+     "240": 0.2105
+    }
+   },
+   {
+    "slugs": [
+     "darius-garland-20000126",
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Darius Garland",
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.5,
+    "p": {
+     "150": 0.7907,
+     "180": 0.5862,
+     "210": 0.3773,
+     "230": 0.2603,
+     "260": 0.128,
+     "290": 0.0547,
+     "240": 0.2072
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "cedric-coward-20030911",
+     "jaden-mcdaniels-20000929",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Cedric Coward",
+     "Jaden McDaniels",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.7,
+    "p": {
+     "150": 0.7637,
+     "180": 0.5685,
+     "210": 0.3665,
+     "230": 0.2597,
+     "260": 0.1352,
+     "290": 0.0568,
+     "240": 0.206
+    }
+   },
+   {
+    "slugs": [
+     "og-anunoby-19970717",
+     "kevin-durant-19880929",
+     "michael-porter-jr-19980629",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "OG Anunoby",
+     "Kevin Durant",
+     "Michael Porter Jr.",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.8,
+    "p": {
+     "150": 0.775,
+     "180": 0.5758,
+     "210": 0.3732,
+     "230": 0.2595,
+     "260": 0.1253,
+     "290": 0.0555,
+     "240": 0.2055
+    }
+   },
+   {
+    "slugs": [
+     "trevon-brazile-20030107",
+     "og-anunoby-19970717",
+     "evan-mobley-20010618",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Trevon Brazile",
+     "OG Anunoby",
+     "Evan Mobley",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 201.2,
+    "p": {
+     "150": 0.7512,
+     "180": 0.5587,
+     "210": 0.3692,
+     "230": 0.2595,
+     "260": 0.1297,
+     "290": 0.0575,
+     "240": 0.1982
     }
    },
    {
@@ -7227,15 +6628,155 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-18T02:00Z",
-    "mu": 206.8,
+    "mu": 205.5,
     "p": {
-     "150": 0.7972,
-     "180": 0.605,
-     "210": 0.4008,
-     "230": 0.2742,
-     "260": 0.1425,
-     "290": 0.0653,
+     "150": 0.7873,
+     "180": 0.5945,
+     "210": 0.3812,
+     "230": 0.2592,
+     "260": 0.1253,
+     "290": 0.0553,
+     "240": 0.2008
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "evan-mobley-20010618",
+     "james-harden-19890826",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Evan Mobley",
+     "James Harden",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.8,
+    "p": {
+     "150": 0.764,
+     "180": 0.5718,
+     "210": 0.375,
+     "230": 0.2592,
+     "260": 0.1338,
+     "290": 0.0533,
      "240": 0.2113
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "kevin-durant-19880929",
+     "kingston-flemings-20070103",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Kevin Durant",
+     "Kingston Flemings",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 206.2,
+    "p": {
+     "150": 0.7908,
+     "180": 0.5918,
+     "210": 0.3797,
+     "230": 0.259,
+     "260": 0.1292,
+     "290": 0.0558,
+     "240": 0.2108
+    }
+   },
+   {
+    "slugs": [
+     "trevon-brazile-20030107",
+     "cedric-coward-20030911",
+     "evan-mobley-20010618",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Trevon Brazile",
+     "Cedric Coward",
+     "Evan Mobley",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 201.7,
+    "p": {
+     "150": 0.7662,
+     "180": 0.5708,
+     "210": 0.3708,
+     "230": 0.2588,
+     "260": 0.1227,
+     "290": 0.0477,
+     "240": 0.1897
+    }
+   },
+   {
+    "slugs": [
+     "mikal-bridges-19960830",
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Mikal Bridges",
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 205.6,
+    "p": {
+     "150": 0.7882,
+     "180": 0.5897,
+     "210": 0.3762,
+     "230": 0.2587,
+     "260": 0.1372,
+     "290": 0.0518,
+     "240": 0.2075
+    }
+   },
+   {
+    "slugs": [
+     "cedric-coward-20030911",
+     "evan-mobley-20010618",
+     "james-harden-19890826",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Cedric Coward",
+     "Evan Mobley",
+     "James Harden",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.7,
+    "p": {
+     "150": 0.7687,
+     "180": 0.5688,
+     "210": 0.3688,
+     "230": 0.2587,
+     "260": 0.1247,
+     "290": 0.053,
+     "240": 0.2033
     }
    },
    {
@@ -7243,167 +6784,615 @@
      "mikal-bridges-19960830",
      "kevin-durant-19880929",
      "kingston-flemings-20070103",
-     "donovan-mitchell-19960907",
+     "alperen-sengun-20020725",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Mikal Bridges",
      "Kevin Durant",
      "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 205.0,
+    "p": {
+     "150": 0.7885,
+     "180": 0.5807,
+     "210": 0.3732,
+     "230": 0.2583,
+     "260": 0.1357,
+     "290": 0.054,
+     "240": 0.2038
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "evan-mobley-20010618",
+     "kingston-flemings-20070103",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Evan Mobley",
+     "Kingston Flemings",
      "Donovan Mitchell",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-18T02:00Z",
-    "mu": 206.3,
+    "mu": 204.5,
     "p": {
-     "150": 0.7952,
-     "180": 0.6,
-     "210": 0.3895,
-     "230": 0.2742,
-     "260": 0.1378,
-     "290": 0.0582,
-     "240": 0.2162
+     "150": 0.7827,
+     "180": 0.5875,
+     "210": 0.3803,
+     "230": 0.2583,
+     "260": 0.1313,
+     "290": 0.0565,
+     "240": 0.2013
     }
    },
    {
     "slugs": [
-     "og-anunoby-19970717",
+     "dillon-brooks-19960122",
+     "evan-mobley-20010618",
      "kingston-flemings-20070103",
-     "sam-merrill-19960515",
-     "victor-wembanyama-20040104",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "OG Anunoby",
-     "Kingston Flemings",
-     "Sam Merrill",
-     "Victor Wembanyama",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 207.1,
-    "p": {
-     "150": 0.811,
-     "180": 0.6078,
-     "210": 0.3917,
-     "230": 0.2738,
-     "260": 0.1388,
-     "290": 0.0575,
-     "240": 0.2097
-    }
-   },
-   {
-    "slugs": [
-     "og-anunoby-19970717",
-     "kevin-durant-19880929",
-     "kingston-flemings-20070103",
-     "austin-reaves-19980529",
+     "donovan-mitchell-19960907",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "OG Anunoby",
-     "Kevin Durant",
+     "Dillon Brooks",
+     "Evan Mobley",
      "Kingston Flemings",
-     "Austin Reaves",
+     "Donovan Mitchell",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-18T02:00Z",
-    "mu": 205.7,
+    "mu": 203.0,
     "p": {
-     "150": 0.7832,
-     "180": 0.5923,
-     "210": 0.3877,
-     "230": 0.2738,
-     "260": 0.1423,
-     "290": 0.0588,
-     "240": 0.2087
+     "150": 0.7772,
+     "180": 0.5812,
+     "210": 0.37,
+     "230": 0.258,
+     "260": 0.1278,
+     "290": 0.0512,
+     "240": 0.193
+    }
+   },
+   {
+    "slugs": [
+     "og-anunoby-19970717",
+     "evan-mobley-20010618",
+     "james-harden-19890826",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "OG Anunoby",
+     "Evan Mobley",
+     "James Harden",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.9,
+    "p": {
+     "150": 0.7663,
+     "180": 0.5698,
+     "210": 0.376,
+     "230": 0.2577,
+     "260": 0.127,
+     "290": 0.0585,
+     "240": 0.2085
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "donovan-mitchell-19960907",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Donovan Mitchell",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 206.2,
+    "p": {
+     "150": 0.7847,
+     "180": 0.5833,
+     "210": 0.3797,
+     "230": 0.2573,
+     "260": 0.131,
+     "290": 0.0563,
+     "240": 0.2092
+    }
+   },
+   {
+    "slugs": [
+     "dillon-brooks-19960122",
+     "cedric-coward-20030911",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Dillon Brooks",
+     "Cedric Coward",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.9,
+    "p": {
+     "150": 0.774,
+     "180": 0.5757,
+     "210": 0.3753,
+     "230": 0.2573,
+     "260": 0.1245,
+     "290": 0.056,
+     "240": 0.199
+    }
+   },
+   {
+    "slugs": [
+     "trevon-brazile-20030107",
+     "kevin-durant-19880929",
+     "cedric-coward-20030911",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Trevon Brazile",
+     "Kevin Durant",
+     "Cedric Coward",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.7,
+    "p": {
+     "150": 0.7597,
+     "180": 0.564,
+     "210": 0.3642,
+     "230": 0.2568,
+     "260": 0.1255,
+     "290": 0.0513,
+     "240": 0.196
+    }
+   },
+   {
+    "slugs": [
+     "og-anunoby-19970717",
+     "cedric-coward-20030911",
+     "austin-reaves-19980529",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "OG Anunoby",
+     "Cedric Coward",
+     "Austin Reaves",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.1,
+    "p": {
+     "150": 0.7733,
+     "180": 0.5763,
+     "210": 0.3637,
+     "230": 0.2563,
+     "260": 0.1262,
+     "290": 0.0537,
+     "240": 0.2052
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "cedric-coward-20030911",
+     "james-harden-19890826",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Cedric Coward",
+     "James Harden",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.4,
+    "p": {
+     "150": 0.7765,
+     "180": 0.572,
+     "210": 0.3685,
+     "230": 0.2562,
+     "260": 0.1227,
+     "290": 0.0497,
+     "240": 0.1987
+    }
+   },
+   {
+    "slugs": [
+     "og-anunoby-19970717",
+     "evan-mobley-20010618",
+     "jaden-mcdaniels-20000929",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "OG Anunoby",
+     "Evan Mobley",
+     "Jaden McDaniels",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.2,
+    "p": {
+     "150": 0.7623,
+     "180": 0.568,
+     "210": 0.363,
+     "230": 0.2562,
+     "260": 0.1348,
+     "290": 0.064,
+     "240": 0.2083
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "walker-kessler-20010726",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Walker Kessler",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 205.0,
+    "p": {
+     "150": 0.7913,
+     "180": 0.5832,
+     "210": 0.3692,
+     "230": 0.256,
+     "260": 0.1207,
+     "290": 0.0503,
+     "240": 0.201
+    }
+   },
+   {
+    "slugs": [
+     "cedric-coward-20030911",
+     "evan-mobley-20010618",
+     "michael-porter-jr-19980629",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Cedric Coward",
+     "Evan Mobley",
+     "Michael Porter Jr.",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.0,
+    "p": {
+     "150": 0.7668,
+     "180": 0.5657,
+     "210": 0.3663,
+     "230": 0.256,
+     "260": 0.1265,
+     "290": 0.0538,
+     "240": 0.2052
+    }
+   },
+   {
+    "slugs": [
+     "jabari-smith-jr-20030513",
+     "evan-mobley-20010618",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jabari Smith Jr.",
+     "Evan Mobley",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.9,
+    "p": {
+     "150": 0.7772,
+     "180": 0.5807,
+     "210": 0.3723,
+     "230": 0.2555,
+     "260": 0.1268,
+     "290": 0.0522,
+     "240": 0.2047
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "evan-mobley-20010618",
+     "jaden-mcdaniels-20000929",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Evan Mobley",
+     "Jaden McDaniels",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.2,
+    "p": {
+     "150": 0.7543,
+     "180": 0.562,
+     "210": 0.3665,
+     "230": 0.2553,
+     "260": 0.133,
+     "290": 0.0637,
+     "240": 0.2185
+    }
+   },
+   {
+    "slugs": [
+     "mikal-bridges-19960830",
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Mikal Bridges",
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 205.0,
+    "p": {
+     "150": 0.7868,
+     "180": 0.5903,
+     "210": 0.3767,
+     "230": 0.255,
+     "260": 0.1345,
+     "290": 0.057,
+     "240": 0.21
+    }
+   },
+   {
+    "slugs": [
+     "og-anunoby-19970717",
+     "kingston-flemings-20070103",
+     "luguentz-dort-19990419",
+     "victor-wembanyama-20040104",
+     "giannis-antetokounmpo-19941206"
+    ],
+    "names": [
+     "OG Anunoby",
+     "Kingston Flemings",
+     "Luguentz Dort",
+     "Victor Wembanyama",
+     "Giannis Antetokounmpo"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.3,
+    "p": {
+     "150": 0.774,
+     "180": 0.5683,
+     "210": 0.3642,
+     "230": 0.2548,
+     "260": 0.1342,
+     "290": 0.0558,
+     "240": 0.1958
+    }
+   },
+   {
+    "slugs": [
+     "kevin-durant-19880929",
+     "evan-mobley-20010618",
+     "austin-reaves-19980529",
+     "kingston-flemings-20070103",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Kevin Durant",
+     "Evan Mobley",
+     "Austin Reaves",
+     "Kingston Flemings",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.5,
+    "p": {
+     "150": 0.7612,
+     "180": 0.5643,
+     "210": 0.3693,
+     "230": 0.254,
+     "260": 0.129,
+     "290": 0.0587,
+     "240": 0.2085
+    }
+   },
+   {
+    "slugs": [
+     "mikel-brown-20060403",
+     "cedric-coward-20030911",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Mikel Brown Jr.",
+     "Cedric Coward",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 202.6,
+    "p": {
+     "150": 0.7707,
+     "180": 0.5745,
+     "210": 0.3688,
+     "230": 0.2537,
+     "260": 0.1243,
+     "290": 0.0512,
+     "240": 0.1863
+    }
+   },
+   {
+    "slugs": [
+     "mikal-bridges-19960830",
+     "evan-mobley-20010618",
+     "kingston-flemings-20070103",
+     "alperen-sengun-20020725",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Mikal Bridges",
+     "Evan Mobley",
+     "Kingston Flemings",
+     "Alperen Şengün",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 203.3,
+    "p": {
+     "150": 0.7642,
+     "180": 0.5787,
+     "210": 0.3743,
+     "230": 0.2532,
+     "260": 0.1267,
+     "290": 0.0538,
+     "240": 0.206
     }
    },
    {
     "slugs": [
      "jabari-smith-jr-20030513",
      "cedric-coward-20030911",
-     "naji-marshall-19980124",
-     "alperen-sengun-20020725",
+     "kingston-flemings-20070103",
+     "donovan-mitchell-19960907",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Jabari Smith Jr.",
      "Cedric Coward",
-     "Naji Marshall",
-     "Alperen Şengün",
+     "Kingston Flemings",
+     "Donovan Mitchell",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 207.1,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 206.1,
     "p": {
      "150": 0.7945,
-     "180": 0.5965,
-     "210": 0.39,
-     "230": 0.2735,
-     "260": 0.1355,
-     "290": 0.0628,
-     "240": 0.213
+     "180": 0.5973,
+     "210": 0.3782,
+     "230": 0.253,
+     "260": 0.1243,
+     "290": 0.0505,
+     "240": 0.1995
     }
    },
    {
     "slugs": [
-     "naji-marshall-19980124",
-     "zaccharie-risacher-20050408",
-     "donovan-mitchell-19960907",
-     "stephon-castle-20041101",
+     "og-anunoby-19970717",
+     "cedric-coward-20030911",
+     "jaden-mcdaniels-20000929",
+     "kingston-flemings-20070103",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Naji Marshall",
-     "Zaccharie Risacher",
-     "Donovan Mitchell",
-     "Stephon Castle",
+     "OG Anunoby",
+     "Cedric Coward",
+     "Jaden McDaniels",
+     "Kingston Flemings",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 207.0,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.8,
     "p": {
-     "150": 0.789,
-     "180": 0.6007,
-     "210": 0.393,
-     "230": 0.2735,
-     "260": 0.1383,
-     "290": 0.063,
-     "240": 0.2047
+     "150": 0.7697,
+     "180": 0.5693,
+     "210": 0.3623,
+     "230": 0.253,
+     "260": 0.1357,
+     "290": 0.0645,
+     "240": 0.2163
     }
    },
    {
     "slugs": [
      "kingston-flemings-20070103",
-     "zaccharie-risacher-20050408",
+     "goga-bitadze-19990720",
      "donovan-mitchell-19960907",
-     "stephon-castle-20041101",
+     "alperen-sengun-20020725",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Kingston Flemings",
-     "Zaccharie Risacher",
+     "Goga Bitadze",
      "Donovan Mitchell",
-     "Stephon Castle",
+     "Alperen Şengün",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-18T00:00Z",
-    "mu": 206.7,
+    "lock": "2026-12-18T02:00Z",
+    "mu": 204.5,
     "p": {
-     "150": 0.7982,
-     "180": 0.5953,
-     "210": 0.3887,
-     "230": 0.2735,
-     "260": 0.1342,
-     "290": 0.0622,
-     "240": 0.2017
+     "150": 0.7873,
+     "180": 0.5792,
+     "210": 0.373,
+     "230": 0.253,
+     "260": 0.1292,
+     "290": 0.0545,
+     "240": 0.1987
     }
    }
   ]
@@ -7449,15 +7438,15 @@
     "spread_home": 0.2,
     "total": 230.0,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-17T22:53Z"
+    "recorded": "2026-12-18T01:47Z"
    },
    "odds": {
     "spread_home": -4.5,
     "total": 234.0,
     "book": "Pinnacle",
-    "recorded": "2026-12-17T22:53Z",
-    "ml_home": -174,
-    "ml_away": 156
+    "recorded": "2026-12-18T01:47Z",
+    "ml_home": -162,
+    "ml_away": 146
    }
   }
  },
