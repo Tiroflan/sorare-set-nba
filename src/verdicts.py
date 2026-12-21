@@ -33,6 +33,8 @@ BIAS_FROM = "2026-11-24"  # biais moyen compté depuis les réglages du 24/11 (o
 LOWTAIL_FROM = "2026-12-14"  # premier soir avec DISP_HIST bas 1,4 (passe du lundi 14/12) ; verdict ajouté le 30/11, conclu le 07/12 (z 3,5)
 NOPROPS_FROM = "2026-12-14"  # verdict « sans_props » ajouté le 14/12 (passe du lundi) : jugé seulement sur les nuits suivantes
 BENCH_RECAL = "2026-11-24"  # premier soir avec la règle des fins de banc du 24/11 (mi-chemin)
+LENTBANC_FROM = "2026-12-21"  # verdict « lent_banc » ajouté le 21/12 (passe du lundi) : jugé seulement sur les nuits suivantes
+CHOIX_FROM = "2026-12-21"  # verdict « choix_sans_props » ajouté le 21/12 (passe du lundi) : idem
 
 
 def _load():
@@ -273,22 +275,65 @@ def compute():
             f"{exp_ / len(unc):.0%} prévu, {obs / len(unc):.0%} ont joué ({len(unc)} joueurs)", z, len(unc),
             len(unc) / n_nights, "réajuster BENCH_PCT_A et BENCH_PCT_B (règle des fins de banc du 24/11)"))
 
-    # 7. Rythme : les joueurs à l'historique des matchs rapides et lents sont-ils bien dosés ?
-    fast, slow = [], []
-    for _, r, p in played:
-        if p.get("usesProps") or not p.get("sd") or "pace" not in p:
-            continue
-        zz = (r["actual"] - p["exp"]) / p["sd"]
-        (fast if p["pace"] > 1.03 else slow if p["pace"] < 0.97 else []).append(zz)
-    if len(fast) > 2 and len(slow) > 2:
-        z = (st.mean(fast) - st.mean(slow)) / math.sqrt(1 / len(fast) + 1 / len(slow))
+    # 7. Rythme (matchs rapides contre lents, toutes nuits) : chantier fermé le 14/12, verdict retiré le 21/12 (il
+    # mélangeait les nuits d'avant le retrait d'ADJ_LOW_TOTAL). Remplacé par « lent_banc » ci-dessous.
+    # 7 bis. Remplaçants sans props des matchs lents (passe du lundi 21/12). Trouvé sur le passé : du 14 au 19/12,
+    # +0,96 écart-type et +2,4 min (76 joueurs) contre +0,16 pour les autres remplaçants sans props (219) ; du 24/11
+    # au 13/12, +0,09 (161) contre +0,00 (476). Jugé seulement sur les nuits à partir du 21/12.
+    lb = [(r, p) for n, r, p in played if n >= LENTBANC_FROM and not p.get("usesProps") and p.get("sd")
+          and p.get("role") == "remplaçant" and "pace" in p]
+    slow = [(r["actual"] - p["exp"]) / p["sd"] for r, p in lb if p["pace"] < 0.97]
+    rest = [(r["actual"] - p["exp"]) / p["sd"] for r, p in lb if p["pace"] >= 0.97]
+    act_lb = ("ajouter aux minutes des remplaçants sans props des matchs lents (rythme < 0,97) l'écart de minutes mesuré, "
+              "après test hors échantillon (apprendre avant le 21/12, vérifier depuis), à la passe du lundi")
+    if len(slow) > 10 and len(rest) > 10:
+        z = (st.mean(slow) - st.mean(rest)) / math.sqrt(1 / len(slow) + 1 / len(rest))
+        dm = [r["min"] - p["estMin"] for r, p in lb if p["pace"] < 0.97 and r.get("min") is not None and p.get("estMin")]
+        nn = len({n for n, _, _ in played if n >= LENTBANC_FROM})
         out.append(_item(
-            "rythme", "L'effet rythme est-il bien dosé (matchs rapides contre lents) ?",
-            f"écart réduit {st.mean(fast):+.2f} en match rapide ({len(fast)} joueurs), {st.mean(slow):+.2f} en match lent ({len(slow)})",
-            z, len(fast) + len(slow), (len(fast) + len(slow)) / n_nights,
-            "les matchs rapides font mieux que prévu par rapport aux lents : augmenter la pente du rythme (pace_slope)" if z > 0
-            else "testé le 05/12 : réduire pace_slope ne comble pas l'écart (z -2,18 même sans effet rythme) ; "
-                 "les matchs lents sont surtout des petits totaux, relire après le retrait d'ADJ_LOW_TOTAL (échéancier)"))
+            "lent_banc", "Les remplaçants sans props des matchs lents font-ils mieux que prévu ?",
+            f"écart réduit {st.mean(slow):+.2f} en match lent ({len(slow)} joueurs, {st.mean(dm) if dm else 0:+.1f} min) contre "
+            f"{st.mean(rest):+.2f} pour les autres remplaçants sans props ({len(rest)}) depuis le "
+            f"{LENTBANC_FROM[8:]}/{LENTBANC_FROM[5:7]}", z, len(slow), len(slow) / max(1, nn), act_lb))
+    else:
+        out.append(_item("lent_banc", "Les remplaçants sans props des matchs lents font-ils mieux que prévu ?",
+                         "piste du 21/12 (+0,96 écart-type et +2,4 min du 14 au 19/12, 76 joueurs, contre +0,16 pour les "
+                         f"autres remplaçants sans props), jugée sur les nuits à partir du {LENTBANC_FROM[8:]}/{LENTBANC_FROM[5:7]} : "
+                         f"pas encore assez de joueurs ({len(slow)})", None, 0, 1, act_lb))
+
+    # 7 ter. Joueurs sans props retenus dans les équipes proposées (passe du lundi 21/12). Trouvé sur le passé
+    # (diag_equipes.py) : -6,9 pts contre leur projection (75 cas, z -3,6) ; jugé seulement à partir du 21/12.
+    ch = []
+    for b, j in nights:
+        if b["night"] < CHOIX_FROM:
+            continue
+        teams = (j.get("teams") or {}).get("list") or []
+        if not teams:
+            continue
+        slugs = {s for t in teams for s in t["slugs"]}  # joueurs choisis dans au moins une équipe proposée
+        nxt = (date.fromisoformat(b["night"]) + timedelta(days=1)).isoformat()
+        jn = jall.get(nxt)
+        rows_n = {r["slug"]: r for r in b["joueurs"]}
+        bn = next((bb for bb, _ in nights if bb["night"] == nxt), None)
+        rows_x = {r["slug"]: r for r in bn["joueurs"]} if bn else {}
+        for s in slugs:
+            r, p = rows_n.get(s), j["players"].get(s, {})
+            if not r and jn:
+                r, p = rows_x.get(s), jn["players"].get(s, {})
+            if r and r["played"] and r.get("actual") is not None and "exp" in p and not p.get("usesProps") and p.get("sd"):
+                ch.append((r["actual"] - p["exp"], p["sd"]))
+    act_ch = ("dans le choix des équipes, rabaisser les projections sans props de l'écart mesuré (en plus de TEAM_SHRINK), "
+              "après test hors échantillon (apprendre avant le 21/12, vérifier depuis), à la passe du lundi")
+    if len(ch) > 5:
+        z = sum(d for d, _ in ch) / math.sqrt(sum(s * s for _, s in ch))
+        out.append(_item(
+            "choix_sans_props", "Les joueurs sans props retenus dans les équipes proposées font-ils moins que leur projection ?",
+            f"{st.mean(d for d, _ in ch):+.1f} pts par joueur ({len(ch)} cas) depuis le {CHOIX_FROM[8:]}/{CHOIX_FROM[5:7]}",
+            z, len(ch), len(ch) / max(1, len({b['night'] for b, _ in nights if b['night'] >= CHOIX_FROM})), act_ch))
+    else:
+        out.append(_item("choix_sans_props", "Les joueurs sans props retenus dans les équipes proposées font-ils moins que leur projection ?",
+                         "piste du 21/12 (-6,9 pts, 75 cas sur toutes les nuits, z -3,6, diag_equipes.py), jugée sur les nuits "
+                         f"à partir du {CHOIX_FROM[8:]}/{CHOIX_FROM[5:7]} : pas encore assez de cas ({len(ch)})", None, 0, 1, act_ch))
 
     # 8. Tag explosif : verdict clos le 05/12 (12 % des tagués à +12 pts contre 15 % des autres, z -0,87),
     # tag retiré de la page. Voir CONNAISSANCES.md.
@@ -527,7 +572,9 @@ ECHEANCES = [
                 "anciennes, le vérifier sur les récentes, appliquer à la passe du lundi suivante si le test ne dégrade pas"},
     {"date": None, "verdict": "sans_props", "sujet": "Biais des joueurs sans props non promus",
      "contexte": "passe du lundi 14/12 : -2,2 pts et -1,8 min par joueur du 03 au 12/12 (284 joueurs, 9 nuits sur 9), "
-                 "contre +0,2 pt avant ; titulaires -1,0 min, milieux -1,1, remplaçants -0,8. Pèse sur les équipes et sur hist25",
+                 "contre +0,2 pt avant ; titulaires -1,0 min, milieux -1,1, remplaçants -0,8. Pèse sur les équipes et sur hist25. "
+                 "Passe du lundi 21/12 : sens inversé depuis le 14/12, +1,0 pt et +0,8 min (345 joueurs, z +1,85), porté par les "
+                 "remplaçants des matchs lents (verdict lent_banc). Appris avant le 14/12, l'écart de minutes aurait le mauvais signe",
      "analyse": "mesurer l'écart de minutes sur les nuits avant le 14/12, le vérifier sur les nuits depuis ; s'il améliore "
                 "l'erreur moyenne, le retirer aux minutes des joueurs sans props non promus à la passe du lundi"},
     {"date": "2026-12-28", "verdict": None, "sujet": "Queue basse des joueurs sans props après DISP_HIST bas 1,4",
@@ -535,6 +582,18 @@ ECHEANCES = [
                  "Une partie de l'excès vient du biais des joueurs sans props depuis le 03/12 (-2,2 pts, 284 joueurs)",
      "analyse": "relire le verdict queue_basse depuis le 14/12 : entre 7 et 13 %, clore ; au-dessus, distinguer biais et largeur "
                 "avant de toucher DISP_HIST ; sous 7 %, revenir à 1,3"},
+    {"date": "2027-01-04", "verdict": "lent_banc", "sujet": "Remplaçants sans props des matchs lents",
+     "contexte": "passe du lundi 21/12 : du 14 au 19/12, +0,96 écart-type et +2,4 min (76 joueurs) contre +0,16 pour les autres "
+                 "remplaçants sans props (219) ; du 24/11 au 13/12, +0,09 (161) contre +0,00 (476). Rouvre le chantier rythme "
+                 "(fermé le 14/12) sur données nouvelles ; l'effet passe par les minutes, pas par pace_slope",
+     "analyse": "si tranché : mesurer l'écart de minutes des remplaçants sans props des matchs lents avant le 21/12, le vérifier "
+                "depuis, l'ajouter à leurs minutes à la passe du lundi si l'erreur moyenne ne se dégrade pas ; le 04/01 sans "
+                "conclusion, clore"},
+    {"date": "2027-01-04", "verdict": "choix_sans_props", "sujet": "Joueurs sans props retenus dans les équipes",
+     "contexte": "passe du lundi 21/12 : -6,7 pts contre leur projection sur toutes les nuits (71 cas, z -3,4) ; du 14 au 19/12, "
+                 "après la piste du 14/12, -8,1 pts (9 cas). Recoupe hist25 et le trou des équipes",
+     "analyse": "si tranché : mesurer sur les nuits avant le 21/12 le rabais qui annule l'écart des sans props choisis, le "
+                "vérifier depuis (erreur des équipes proposées), l'appliquer à la passe du lundi ; le 04/01 sans conclusion, clore"},
     {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
      "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
      "analyse": "coder le report de minutes"},
@@ -577,6 +636,11 @@ A_FAIRE = [_label(e) for e in ECHEANCES]  # lu par build_page.py
 # - 14/12, équipes : renforcer TEAM_SHRINK (action écrite) n'est pas confirmé hors échantillon. Pente réel contre
 #   projection au sein d'un niveau d'étoiles 0,865 avant le 07/12 (2 665 joueurs), 0,944 depuis (512) ; erreur moyenne
 #   depuis le 07/12 7,668 sans rétrécissement, 7,679 à 0,87. TEAM_SHRINK gardé. Glissement -3 pts par soir depuis le 30/11.
+# - 21/12, back-to-back des joueurs sans props (piste du 07/12, +0,45 écart-type contre +0,03 sur le passé) : sur les nuits
+#   nouvelles du 14 au 19/12, +0,26 écart-type (46 joueurs) contre +0,29 pour les autres (313). Ne tient pas, non suivi.
+# - 21/12, verdict « rythme » (toutes nuits, z -4,21) retiré : il mélangeait les nuits d'avant le retrait d'ADJ_LOW_TOTAL.
+#   L'écart lents contre rapides est revenu du 14 au 19/12 (z -5,53, 162 joueurs sans props), mais il passe par les minutes
+#   des remplaçants : suivi par « lent_banc », pas par pace_slope (gardé).
 # - 23/11, titulaire qui revient : ses coéquipiers sans props ne font pas moins que prévu (22 joueurs, -0,2 min,
 #   +0,5 pt). Pas de correction.
 # - 07/12, totaux de match après SHRINK_GAMES 12 : +0,2 pt d'erreur de plus que les cotes (29 matchs, z 0,22), contre

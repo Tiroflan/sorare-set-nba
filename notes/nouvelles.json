@@ -1,5 +1,33 @@
 [
  {
+  "date": "2026-12-21",
+  "type": "note",
+  "titre": "Note du lundi",
+  "texte": "Aucune correction du modèle cette semaine. Les joueurs sans props font maintenant mieux que prévu (+1,0 pt depuis le 14/12), surtout les remplaçants des matchs lents ; deux verdicts ajoutés, rien à décider.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-21.md"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "note",
+  "titre": "Verdict ajouté : remplaçants des matchs lents",
+  "texte": "Du 14 au 19/12, les remplaçants sans props des matchs lents font +0,96 écart-type et +2,4 min au-dessus de leur projection (76 joueurs), contre +0,16 pour les autres. Jugé à partir de ce soir ; s'il se confirme, leurs minutes seront relevées après test hors échantillon. Clos le 04/01 sinon.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "note",
+  "titre": "Verdict ajouté : sans props choisis dans les équipes",
+  "texte": "Les joueurs sans props retenus dans les équipes proposées font -6,7 pts contre leur projection (71 cas, z -3,4 sur le passé). Jugé à partir de ce soir ; s'il se confirme, ils seront rabaissés dans le choix des équipes après test. Clos le 04/01 sinon.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "refute",
+  "titre": "Back-to-back : la piste ne tient pas",
+  "texte": "Sur les nuits du 14 au 19/12, les joueurs sans props en back-to-back font +0,26 écart-type (46) contre +0,29 pour les autres (313). La piste du 07/12 est abandonnée.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
   "date": "2026-12-14",
   "type": "alerte",
   "titre": "Run du matin en échec, corrigé",
