@@ -53,7 +53,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 0.0,
@@ -101,7 +101,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -1387,14 +1387,14 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 36.96,
-   "sd": 13.44,
-   "raw": 33.6,
+   "exp": 36.6,
+   "sd": 13.31,
+   "raw": 33.28,
    "hist": 26.85,
    "usesProps": true,
    "estMin": 32.4,
@@ -1406,16 +1406,16 @@
    "pace": 1.018,
    "blow": 0.987,
    "reasons": [
-    "props +29% vs historique",
+    "props +27% vs historique",
     "élan props +7%"
    ],
    "upside": 0.168,
    "sorare": 25.52,
    "comps": {
     "pts": 13.29,
-    "tpm": 1.9,
+    "tpm": 1.8,
     "reb": 3.2,
-    "ast": 8.0,
+    "ast": 7.9,
     "stl": 1.28,
     "blk": 0.2,
     "tov": 2.07
@@ -1477,15 +1477,9 @@
     "tpm": [
      [
       1.5,
-      0.554,
-      "-145",
-      "+110"
-     ],
-     [
-      2.5,
-      0.303,
-      "+210",
-      "-290"
+      0.541,
+      "-135",
+      "+105"
      ]
     ],
     "reb": [
@@ -1505,27 +1499,21 @@
     "ast": [
      [
       6.5,
-      0.671,
-      "-250",
-      "+185"
+      0.66,
+      "-240",
+      "+175"
      ],
      [
       7.5,
-      0.541,
-      "-135",
-      "+105"
+      0.531,
+      "-130",
+      "EVEN"
      ],
      [
       8.5,
-      0.417,
-      "+125",
-      "-165"
-     ],
-     [
-      9.5,
-      0.303,
-      "+210",
-      "-290"
+      0.408,
+      "+130",
+      "-170"
      ]
     ]
    }
@@ -1909,7 +1897,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -2515,7 +2503,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.5,
@@ -2705,7 +2693,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 0.75,
@@ -2828,9 +2816,9 @@
     "ast": [
      [
       3.5,
-      0.592,
-      "-170",
-      "+130"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       4.5,
@@ -3159,7 +3147,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
@@ -4744,14 +4732,14 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.5,
    "bonus": 0.15,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 34.96,
-   "sd": 12.93,
-   "raw": 30.4,
+   "exp": 34.5,
+   "sd": 12.76,
+   "raw": 30.0,
    "hist": 31.95,
    "usesProps": true,
    "estMin": 31.8,
@@ -4763,7 +4751,7 @@
    "pace": 0.987,
    "blow": 0.987,
    "reasons": [
-    "props +9% vs historique"
+    "props +8% vs historique"
    ],
    "upside": 0.174,
    "sorare": 31.91,
@@ -4771,7 +4759,7 @@
     "pts": 18.76,
     "tpm": 2.55,
     "reb": 2.6,
-    "ast": 6.8,
+    "ast": 6.55,
     "stl": 0.92,
     "blk": 0.0,
     "tov": 3.48
@@ -4855,21 +4843,21 @@
     "ast": [
      [
       5.5,
-      0.665,
-      "-245",
-      "+180"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       6.5,
-      0.52,
-      "-125",
-      "-105"
+      0.48,
+      "-105",
+      "-125"
      ],
      [
       7.5,
-      0.384,
-      "+145",
-      "-190"
+      0.347,
+      "+170",
+      "-230"
      ]
     ]
    }
@@ -7818,7 +7806,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
@@ -8514,7 +8502,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.75,
@@ -8807,7 +8795,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
@@ -9540,7 +9528,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.904,
@@ -9950,7 +9938,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.646,
@@ -10610,7 +10598,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -12296,14 +12284,14 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 30.91,
-   "sd": 10.51,
-   "raw": 28.1,
+   "exp": 30.58,
+   "sd": 10.4,
+   "raw": 27.8,
    "hist": 35.03,
    "usesProps": true,
    "estMin": 30.4,
@@ -12315,12 +12303,12 @@
    "pace": 1.018,
    "blow": 0.987,
    "reasons": [
-    "props -12% vs historique"
+    "props -13% vs historique"
    ],
    "upside": 0.149,
    "sorare": 26.85,
    "comps": {
-    "pts": 13.43,
+    "pts": 13.1,
     "tpm": 1.7,
     "reb": 4.4,
     "ast": 1.15,
@@ -12341,45 +12329,45 @@
     "pts": [
      [
       10.5,
-      0.688,
-      "-275",
-      "+200"
+      0.665,
+      "-245",
+      "+180"
      ],
      [
       11.5,
-      0.616,
-      "-190",
-      "+145"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       12.5,
-      0.554,
-      "-145",
-      "+110"
+      0.531,
+      "-130",
+      "EVEN"
      ],
      [
       13.5,
-      0.49,
-      "-110",
-      "-120"
+      0.469,
+      "EVEN",
+      "-130"
      ],
      [
       14.5,
-      0.425,
-      "+120",
-      "-160"
+      0.408,
+      "+130",
+      "-170"
      ],
      [
       15.5,
-      0.375,
-      "+150",
-      "-200"
+      0.354,
+      "+165",
+      "-220"
      ],
      [
       16.5,
-      0.323,
-      "+190",
-      "-260"
+      0.303,
+      "+210",
+      "-290"
      ]
     ],
     "tpm": [
@@ -13245,14 +13233,14 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 23.01,
-   "sd": 10.24,
-   "raw": 23.01,
+   "exp": 22.9,
+   "sd": 10.19,
+   "raw": 22.9,
    "hist": 17.27,
    "usesProps": true,
    "estMin": 27.7,
@@ -13274,7 +13262,7 @@
     "pts": 9.42,
     "tpm": 1.9,
     "reb": 3.3,
-    "ast": 2.55,
+    "ast": 2.45,
     "stl": 1.11,
     "blk": 0.19,
     "tov": 0.74
@@ -13351,10 +13339,16 @@
     ],
     "ast": [
      [
+      1.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
       2.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -13900,7 +13894,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.818,
@@ -14576,7 +14570,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
@@ -16104,7 +16098,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -16466,7 +16460,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
@@ -17298,7 +17292,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -19004,14 +18998,14 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 20.4,
-   "sd": 7.59,
-   "raw": 20.4,
+   "exp": 20.3,
+   "sd": 7.55,
+   "raw": 20.3,
    "hist": 20.37,
    "usesProps": true,
    "estMin": 17,
@@ -19024,12 +19018,12 @@
    "blow": 1.011,
    "reasons": [
     "banc, joue 73% des matchs",
-    "props +0% vs historique"
+    "props -0% vs historique"
    ],
    "upside": 0.189,
    "sorare": 23.39,
    "comps": {
-    "pts": 7.98,
+    "pts": 7.88,
     "tpm": 0.1,
     "reb": 2.15,
     "ast": 4.95,
@@ -19050,21 +19044,21 @@
     "pts": [
      [
       5.5,
-      0.702,
-      "-295",
-      "+215"
+      0.692,
+      "-280",
+      "+205"
      ],
      [
       6.5,
-      0.616,
-      "-190",
-      "+145"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       7.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.52,
+      "-125",
+      "-105"
      ],
      [
       8.5,
@@ -19074,15 +19068,15 @@
      ],
      [
       9.5,
-      0.384,
-      "+145",
-      "-190"
+      0.375,
+      "+150",
+      "-200"
      ],
      [
       10.5,
-      0.312,
-      "+200",
-      "-275"
+      0.308,
+      "+205",
+      "-280"
      ]
     ],
     "ast": [
@@ -20011,7 +20005,7 @@
    "opp": "LAC",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 0.0,
@@ -20367,7 +20361,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
@@ -20767,7 +20761,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
@@ -20864,7 +20858,7 @@
    "opp": "IND",
    "game": "IND@LAC:2026-12-20",
    "tip": "2026-12-21T03:00Z",
-   "recorded": "2026-12-21T00:31Z",
+   "recorded": "2026-12-21T01:23Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.302,
@@ -21893,762 +21887,258 @@
   }
  },
  "teams": {
-  "recorded": "2026-12-21T00:31Z",
+  "recorded": "2026-12-21T01:23Z",
   "list": [
    {
     "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "brayden-burries-20050918",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Brayden Burries",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 210.1,
-    "p": {
-     "150": 0.8223,
-     "180": 0.6345,
-     "210": 0.4273,
-     "230": 0.3113,
-     "260": 0.1617,
-     "290": 0.0815,
-     "240": 0.2508
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
      "andrew-nembhard-20000116",
      "jalen-suggs-20010603",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 211.9,
-    "p": {
-     "150": 0.8178,
-     "180": 0.636,
-     "210": 0.4272,
-     "230": 0.3057,
-     "260": 0.1712,
-     "290": 0.0872,
-     "240": 0.2547
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "ja-morant-19990810",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Ja Morant",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.7,
-    "p": {
-     "150": 0.8037,
-     "180": 0.618,
-     "210": 0.4245,
-     "230": 0.3047,
-     "260": 0.1632,
-     "290": 0.0783,
-     "240": 0.2357
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "ja-morant-19990810",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Ja Morant",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 211.4,
-    "p": {
-     "150": 0.8368,
-     "180": 0.642,
-     "210": 0.4307,
-     "230": 0.3038,
-     "260": 0.1593,
-     "290": 0.0757,
-     "240": 0.242
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
      "darius-garland-20000126",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Darius Garland",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 212.8,
-    "p": {
-     "150": 0.8473,
-     "180": 0.6447,
-     "210": 0.429,
-     "230": 0.3033,
-     "260": 0.1595,
-     "290": 0.0705,
-     "240": 0.24
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
-     "ja-morant-19990810",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
      "Andrew Nembhard",
      "Jalen Suggs",
-     "Ja Morant",
+     "Darius Garland",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-21T03:00Z",
-    "mu": 208.3,
+    "mu": 209.1,
     "p": {
-     "150": 0.8025,
-     "180": 0.607,
-     "210": 0.4072,
-     "230": 0.3002,
-     "260": 0.1593,
-     "290": 0.0757,
-     "240": 0.2352
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "darius-garland-20000126",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Darius Garland",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 210.1,
-    "p": {
-     "150": 0.8067,
-     "180": 0.6143,
-     "210": 0.4148,
-     "230": 0.2993,
-     "260": 0.1588,
-     "290": 0.0775,
-     "240": 0.2387
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
-     "darius-acuff-20061116",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "Darius Acuff Jr.",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.4,
-    "p": {
-     "150": 0.8077,
-     "180": 0.6175,
+     "150": 0.8152,
+     "180": 0.617,
      "210": 0.4155,
-     "230": 0.298,
-     "260": 0.1607,
-     "290": 0.073,
-     "240": 0.2317
+     "230": 0.2982,
+     "260": 0.1582,
+     "290": 0.0692,
+     "240": 0.245
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
-     "brayden-burries-20050918",
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 207.6,
+    "p": {
+     "150": 0.7945,
+     "180": 0.6057,
+     "210": 0.405,
+     "230": 0.2922,
+     "260": 0.1555,
+     "290": 0.0713,
+     "240": 0.2342
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "ja-morant-19990810",
      "darius-garland-20000126",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
-     "Brayden Burries",
+     "Andrew Nembhard",
+     "Ja Morant",
      "Darius Garland",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 211.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 208.6,
     "p": {
-     "150": 0.8282,
-     "180": 0.6287,
-     "210": 0.4185,
-     "230": 0.2977,
-     "260": 0.1533,
-     "290": 0.0733,
-     "240": 0.2337
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 210.3,
-    "p": {
-     "150": 0.823,
-     "180": 0.6305,
-     "210": 0.4205,
-     "230": 0.2977,
-     "260": 0.1568,
-     "290": 0.0718,
-     "240": 0.2463
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "ja-morant-19990810",
-     "brayden-burries-20050918",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Ja Morant",
-     "Brayden Burries",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.6,
-    "p": {
-     "150": 0.8275,
-     "180": 0.6278,
-     "210": 0.4102,
-     "230": 0.297,
-     "260": 0.155,
-     "290": 0.0722,
-     "240": 0.2377
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
-     "lamelo-ball-20010822",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "LaMelo Ball",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.2,
-    "p": {
-     "150": 0.8325,
-     "180": 0.6397,
-     "210": 0.4245,
-     "230": 0.2967,
-     "260": 0.1595,
+     "150": 0.8147,
+     "180": 0.6123,
+     "210": 0.4113,
+     "230": 0.2848,
+     "260": 0.1433,
      "290": 0.0677,
-     "240": 0.2323
+     "240": 0.223
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
      "andrew-nembhard-20000116",
-     "brayden-burries-20050918",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Brayden Burries",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 211.2,
-    "p": {
-     "150": 0.842,
-     "180": 0.6467,
-     "210": 0.4248,
-     "230": 0.2963,
-     "260": 0.1565,
-     "290": 0.068,
-     "240": 0.2402
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
+     "jalen-suggs-20010603",
      "ja-morant-19990810",
-     "darius-garland-20000126",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Ja Morant",
-     "Darius Garland",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.6,
-    "p": {
-     "150": 0.8223,
-     "180": 0.6193,
-     "210": 0.4127,
-     "230": 0.2938,
-     "260": 0.1505,
-     "290": 0.0683,
-     "240": 0.2415
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "brayden-burries-20050918",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Brayden Burries",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.5,
-    "p": {
-     "150": 0.8145,
-     "180": 0.6185,
-     "210": 0.4202,
-     "230": 0.2938,
-     "260": 0.1527,
-     "290": 0.0667,
-     "240": 0.239
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
-     "darius-garland-20000126",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Andrew Nembhard",
      "Jalen Suggs",
-     "Darius Garland",
+     "Ja Morant",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-21T03:00Z",
-    "mu": 209.7,
+    "mu": 208.0,
     "p": {
-     "150": 0.8165,
-     "180": 0.625,
-     "210": 0.4115,
-     "230": 0.292,
-     "260": 0.1548,
-     "290": 0.0738,
-     "240": 0.2488
+     "150": 0.7978,
+     "180": 0.5978,
+     "210": 0.398,
+     "230": 0.2837,
+     "260": 0.1488,
+     "290": 0.076,
+     "240": 0.233
     }
    },
    {
     "slugs": [
      "andrew-nembhard-20000116",
      "jalen-suggs-20010603",
-     "miles-bridges-19980321",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "Miles Bridges",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T03:00Z",
-    "mu": 207.9,
-    "p": {
-     "150": 0.8007,
-     "180": 0.6092,
-     "210": 0.4143,
-     "230": 0.2913,
-     "260": 0.1588,
-     "290": 0.0755,
-     "240": 0.236
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
      "ja-morant-19990810",
      "jaden-mcdaniels-20000929",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
      "Andrew Nembhard",
+     "Jalen Suggs",
      "Ja Morant",
      "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.8,
-    "p": {
-     "150": 0.8197,
-     "180": 0.6275,
-     "210": 0.4192,
-     "230": 0.2902,
-     "260": 0.1515,
-     "290": 0.0658,
-     "240": 0.2272
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "ja-morant-19990810",
-     "darius-garland-20000126",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "Ja Morant",
-     "Darius Garland",
-     "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-21T03:00Z",
-    "mu": 209.2,
+    "mu": 206.4,
     "p": {
-     "150": 0.8232,
-     "180": 0.6262,
-     "210": 0.411,
-     "230": 0.29,
-     "260": 0.1508,
-     "290": 0.0657,
-     "240": 0.2298
+     "150": 0.7947,
+     "180": 0.6097,
+     "210": 0.4015,
+     "230": 0.2832,
+     "260": 0.1457,
+     "290": 0.0663,
+     "240": 0.2217
     }
    },
    {
     "slugs": [
      "andrew-nembhard-20000116",
      "jalen-suggs-20010603",
-     "brayden-burries-20050918",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "Brayden Burries",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.1,
-    "p": {
-     "150": 0.8145,
-     "180": 0.618,
-     "210": 0.4122,
-     "230": 0.2898,
-     "260": 0.1532,
-     "290": 0.067,
-     "240": 0.2327
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "miles-bridges-19980321",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Miles Bridges",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 206.7,
-    "p": {
-     "150": 0.7973,
-     "180": 0.603,
-     "210": 0.4062,
-     "230": 0.2897,
-     "260": 0.1532,
-     "290": 0.0722,
-     "240": 0.2333
-    }
-   },
-   {
-    "slugs": [
-     "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
-     "brayden-burries-20050918",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Andrew Nembhard",
-     "Jalen Suggs",
-     "Brayden Burries",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.7,
-    "p": {
-     "150": 0.816,
-     "180": 0.6203,
-     "210": 0.4112,
-     "230": 0.2895,
-     "260": 0.1548,
-     "290": 0.0768,
-     "240": 0.237
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
      "toumani-camara-20000508",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
      "Andrew Nembhard",
+     "Jalen Suggs",
      "Toumani Camara",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 205.6,
     "p": {
-     "150": 0.8005,
-     "180": 0.6135,
-     "210": 0.4048,
-     "230": 0.2893,
-     "260": 0.1573,
-     "290": 0.0725,
-     "240": 0.2398
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "miles-bridges-19980321",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Miles Bridges",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.3,
-    "p": {
-     "150": 0.7897,
-     "180": 0.6008,
-     "210": 0.401,
-     "230": 0.2893,
-     "260": 0.155,
-     "290": 0.0762,
-     "240": 0.2362
+     "150": 0.7807,
+     "180": 0.5898,
+     "210": 0.3988,
+     "230": 0.2828,
+     "260": 0.1508,
+     "290": 0.0688,
+     "240": 0.2313
     }
    },
    {
     "slugs": [
      "andrew-nembhard-20000116",
-     "darius-garland-20000126",
+     "jalen-suggs-20010603",
      "miles-bridges-19980321",
+     "jaden-mcdaniels-20000929",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Jaden McDaniels",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.0,
+    "p": {
+     "150": 0.7902,
+     "180": 0.6058,
+     "210": 0.4047,
+     "230": 0.281,
+     "260": 0.1498,
+     "290": 0.0713,
+     "240": 0.2273
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "darius-garland-20000126",
+     "jaden-mcdaniels-20000929",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Darius Garland",
+     "Jaden McDaniels",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 207.5,
+    "p": {
+     "150": 0.813,
+     "180": 0.612,
+     "210": 0.4,
+     "230": 0.2807,
+     "260": 0.148,
+     "290": 0.0657,
+     "240": 0.238
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "ja-morant-19990810",
+     "toumani-camara-20000508",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Andrew Nembhard",
-     "Darius Garland",
-     "Miles Bridges",
+     "Ja Morant",
+     "Toumani Camara",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-21T03:00Z",
-    "mu": 208.8,
+    "mu": 205.2,
     "p": {
-     "150": 0.8175,
-     "180": 0.61,
-     "210": 0.4032,
-     "230": 0.2893,
-     "260": 0.1512,
-     "290": 0.0692,
-     "240": 0.2227
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "brayden-burries-20050918",
-     "bam-adebayo-19970718",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Brayden Burries",
-     "Bam Adebayo",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 212.8,
-    "p": {
-     "150": 0.8392,
-     "180": 0.6438,
-     "210": 0.4212,
-     "230": 0.289,
-     "260": 0.1525,
-     "290": 0.0653,
-     "240": 0.241
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "brayden-burries-20050918",
-     "devin-booker-19961030",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Brayden Burries",
-     "Devin Booker",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.4,
-    "p": {
-     "150": 0.8335,
-     "180": 0.6402,
-     "210": 0.4165,
-     "230": 0.2875,
-     "260": 0.1397,
-     "290": 0.0557,
-     "240": 0.2162
+     "150": 0.7992,
+     "180": 0.5978,
+     "210": 0.401,
+     "230": 0.2792,
+     "260": 0.1385,
+     "290": 0.0617,
+     "240": 0.2205
     }
    },
    {
@@ -22668,351 +22158,771 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-21T03:00Z",
-    "mu": 206.8,
+    "mu": 207.0,
     "p": {
-     "150": 0.8155,
-     "180": 0.6167,
-     "210": 0.4015,
-     "230": 0.2873,
-     "260": 0.147,
-     "290": 0.0618,
-     "240": 0.2252
+     "150": 0.81,
+     "180": 0.6128,
+     "210": 0.4013,
+     "230": 0.2777,
+     "260": 0.142,
+     "290": 0.0622,
+     "240": 0.2317
     }
    },
    {
     "slugs": [
-     "andrew-nembhard-20000116",
-     "brayden-burries-20050918",
+     "jalen-suggs-20010603",
+     "ja-morant-19990810",
      "darius-garland-20000126",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Andrew Nembhard",
-     "Brayden Burries",
+     "Jalen Suggs",
+     "Ja Morant",
      "Darius Garland",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 210.6,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.2,
     "p": {
-     "150": 0.8318,
-     "180": 0.6383,
-     "210": 0.4127,
-     "230": 0.287,
-     "260": 0.1388,
-     "290": 0.0598,
-     "240": 0.2363
+     "150": 0.7842,
+     "180": 0.5997,
+     "210": 0.3962,
+     "230": 0.2768,
+     "260": 0.1495,
+     "290": 0.0685,
+     "240": 0.2343
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
      "jalen-suggs-20010603",
-     "walker-kessler-20010726",
+     "pascal-siakam-19940402",
+     "bam-adebayo-19970718",
+     "quentin-grimes-20000508",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
      "Jalen Suggs",
-     "Walker Kessler",
+     "Pascal Siakam",
+     "Bam Adebayo",
+     "Quentin Grimes",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 203.6,
     "p": {
-     "150": 0.8215,
-     "180": 0.626,
-     "210": 0.41,
-     "230": 0.287,
-     "260": 0.1478,
-     "290": 0.064,
-     "240": 0.2335
+     "150": 0.7792,
+     "180": 0.5865,
+     "210": 0.3845,
+     "230": 0.2753,
+     "260": 0.146,
+     "290": 0.0673,
+     "240": 0.2233
+    }
+   },
+   {
+    "slugs": [
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
+     "pascal-siakam-19940402",
+     "ayo-dosunmu-20000117",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Pascal Siakam",
+     "Ayo Dosunmu",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 203.7,
+    "p": {
+     "150": 0.7837,
+     "180": 0.5857,
+     "210": 0.3885,
+     "230": 0.2747,
+     "260": 0.1423,
+     "290": 0.0653,
+     "240": 0.206
+    }
+   },
+   {
+    "slugs": [
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
+     "darius-garland-20000126",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Darius Garland",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 205.8,
+    "p": {
+     "150": 0.7833,
+     "180": 0.5933,
+     "210": 0.3957,
+     "230": 0.2742,
+     "260": 0.1455,
+     "290": 0.0638,
+     "240": 0.2288
     }
    },
    {
     "slugs": [
      "andrew-nembhard-20000116",
-     "jalen-suggs-20010603",
+     "ja-morant-19990810",
      "darius-garland-20000126",
      "jaden-mcdaniels-20000929",
      "victor-wembanyama-20040104"
     ],
     "names": [
      "Andrew Nembhard",
-     "Jalen Suggs",
+     "Ja Morant",
      "Darius Garland",
      "Jaden McDaniels",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
     "lock": "2026-12-21T03:00Z",
-    "mu": 208.1,
+    "mu": 207.0,
     "p": {
-     "150": 0.8185,
-     "180": 0.6193,
-     "210": 0.4045,
-     "230": 0.2868,
-     "260": 0.1508,
-     "290": 0.069,
-     "240": 0.237
+     "150": 0.8103,
+     "180": 0.6042,
+     "210": 0.3967,
+     "230": 0.2737,
+     "260": 0.138,
+     "290": 0.0553,
+     "240": 0.2075
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
+     "andrew-nembhard-20000116",
+     "miles-bridges-19980321",
+     "darius-garland-20000126",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Miles Bridges",
+     "Darius Garland",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 208.2,
+    "p": {
+     "150": 0.809,
+     "180": 0.6092,
+     "210": 0.3917,
+     "230": 0.2728,
+     "260": 0.1455,
+     "290": 0.0633,
+     "240": 0.228
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "ja-morant-19990810",
+     "miles-bridges-19980321",
+     "jaden-mcdaniels-20000929",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Ja Morant",
+     "Miles Bridges",
+     "Jaden McDaniels",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 205.5,
+    "p": {
+     "150": 0.793,
+     "180": 0.5923,
+     "210": 0.389,
+     "230": 0.2723,
+     "260": 0.1413,
+     "290": 0.0582,
+     "240": 0.2157
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
      "ja-morant-19990810",
      "miles-bridges-19980321",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
+     "Andrew Nembhard",
      "Ja Morant",
      "Miles Bridges",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 207.9,
-    "p": {
-     "150": 0.8128,
-     "180": 0.6187,
-     "210": 0.405,
-     "230": 0.2863,
-     "260": 0.1483,
-     "290": 0.0715,
-     "240": 0.24
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "jalen-suggs-20010603",
-     "ja-morant-19990810",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Jalen Suggs",
-     "Ja Morant",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
+    "lock": "2026-12-21T03:00Z",
     "mu": 207.1,
     "p": {
-     "150": 0.7957,
-     "180": 0.6108,
-     "210": 0.4042,
-     "230": 0.2862,
-     "260": 0.1578,
-     "290": 0.0672,
-     "240": 0.2313
+     "150": 0.8018,
+     "180": 0.5957,
+     "210": 0.3962,
+     "230": 0.272,
+     "260": 0.1457,
+     "290": 0.0692,
+     "240": 0.2227
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
      "jalen-suggs-20010603",
+     "darius-garland-20000126",
      "toumani-camara-20000508",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
      "Jalen Suggs",
+     "Darius Garland",
      "Toumani Camara",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 206.4,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 203.8,
     "p": {
-     "150": 0.777,
-     "180": 0.5987,
-     "210": 0.3977,
-     "230": 0.2858,
-     "260": 0.1492,
-     "290": 0.0675,
-     "240": 0.2337
+     "150": 0.775,
+     "180": 0.5867,
+     "210": 0.38,
+     "230": 0.2717,
+     "260": 0.1445,
+     "290": 0.0645,
+     "240": 0.236
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "miles-bridges-19980321",
-     "jaden-mcdaniels-20000929",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Miles Bridges",
-     "Jaden McDaniels",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.4,
-    "p": {
-     "150": 0.8255,
-     "180": 0.622,
-     "210": 0.4113,
-     "230": 0.2855,
-     "260": 0.1483,
-     "290": 0.067,
-     "240": 0.2273
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
-     "andrew-nembhard-20000116",
-     "miles-bridges-19980321",
-     "lamelo-ball-20010822",
-     "victor-wembanyama-20040104"
-    ],
-    "names": [
-     "Ryan Rollins",
-     "Andrew Nembhard",
-     "Miles Bridges",
-     "LaMelo Ball",
-     "Victor Wembanyama"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.4,
-    "p": {
-     "150": 0.8245,
-     "180": 0.6223,
-     "210": 0.406,
-     "230": 0.2848,
-     "260": 0.1428,
-     "290": 0.0643,
-     "240": 0.2192
-    }
-   },
-   {
-    "slugs": [
-     "ryan-rollins-20020703",
      "andrew-nembhard-20000116",
      "ja-morant-19990810",
-     "lamelo-ball-20010822",
+     "pascal-siakam-19940402",
+     "ayo-dosunmu-20000117",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
      "Andrew Nembhard",
      "Ja Morant",
-     "LaMelo Ball",
+     "Pascal Siakam",
+     "Ayo Dosunmu",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.8,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.6,
     "p": {
-     "150": 0.8273,
-     "180": 0.6365,
-     "210": 0.4132,
-     "230": 0.2845,
-     "260": 0.1423,
-     "290": 0.0557,
-     "240": 0.2265
+     "150": 0.8218,
+     "180": 0.6175,
+     "210": 0.3958,
+     "230": 0.2708,
+     "260": 0.1337,
+     "290": 0.0587,
+     "240": 0.2163
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
      "andrew-nembhard-20000116",
      "jalen-suggs-20010603",
+     "darius-garland-20000126",
      "devin-booker-19961030",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
      "Andrew Nembhard",
      "Jalen Suggs",
+     "Darius Garland",
      "Devin Booker",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.5,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 205.8,
     "p": {
-     "150": 0.806,
-     "180": 0.6145,
-     "210": 0.406,
-     "230": 0.2842,
-     "260": 0.142,
-     "290": 0.06,
-     "240": 0.232
+     "150": 0.8143,
+     "180": 0.6108,
+     "210": 0.3868,
+     "230": 0.2705,
+     "260": 0.1373,
+     "290": 0.055,
+     "240": 0.2208
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "toumani-camara-20000508",
+     "jaden-mcdaniels-20000929",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Toumani Camara",
+     "Jaden McDaniels",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.0,
+    "p": {
+     "150": 0.7877,
+     "180": 0.5798,
+     "210": 0.3782,
+     "230": 0.27,
+     "260": 0.1398,
+     "290": 0.0633,
+     "240": 0.2207
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
      "darius-garland-20000126",
-     "miles-bridges-19980321",
+     "toumani-camara-20000508",
      "bam-adebayo-19970718",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
+     "Andrew Nembhard",
      "Darius Garland",
-     "Miles Bridges",
+     "Toumani Camara",
      "Bam Adebayo",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 209.2,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.3,
     "p": {
-     "150": 0.815,
-     "180": 0.6155,
-     "210": 0.4072,
-     "230": 0.283,
-     "260": 0.1515,
-     "290": 0.0697,
-     "240": 0.2228
+     "150": 0.7968,
+     "180": 0.5973,
+     "210": 0.3862,
+     "230": 0.2698,
+     "260": 0.1413,
+     "290": 0.0612,
+     "240": 0.219
     }
    },
    {
     "slugs": [
-     "ryan-rollins-20020703",
      "jalen-suggs-20010603",
+     "darius-garland-20000126",
+     "pascal-siakam-19940402",
+     "ayo-dosunmu-20000117",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Suggs",
+     "Darius Garland",
+     "Pascal Siakam",
+     "Ayo Dosunmu",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 205.2,
+    "p": {
+     "150": 0.8043,
+     "180": 0.5992,
+     "210": 0.3907,
+     "230": 0.2695,
+     "260": 0.1353,
+     "290": 0.0582,
+     "240": 0.2063
+    }
+   },
+   {
+    "slugs": [
+     "jalen-suggs-20010603",
+     "ja-morant-19990810",
+     "darius-garland-20000126",
+     "lamelo-ball-20010822",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Suggs",
+     "Ja Morant",
+     "Darius Garland",
+     "LaMelo Ball",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 203.5,
+    "p": {
+     "150": 0.795,
+     "180": 0.602,
+     "210": 0.3937,
+     "230": 0.269,
+     "260": 0.1367,
+     "290": 0.0533,
+     "240": 0.2077
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "miles-bridges-19980321",
+     "toumani-camara-20000508",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Miles Bridges",
+     "Toumani Camara",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.8,
+    "p": {
+     "150": 0.7818,
+     "180": 0.5873,
+     "210": 0.3825,
+     "230": 0.2685,
+     "260": 0.1443,
+     "290": 0.0658,
+     "240": 0.2173
+    }
+   },
+   {
+    "slugs": [
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
      "darius-garland-20000126",
      "jaden-mcdaniels-20000929",
      "victor-wembanyama-20040104"
     ],
     "names": [
-     "Ryan Rollins",
      "Jalen Suggs",
+     "Miles Bridges",
      "Darius Garland",
      "Jaden McDaniels",
      "Victor Wembanyama"
     ],
     "stars": 16.0,
-    "lock": "2026-12-21T01:00Z",
-    "mu": 208.5,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.2,
     "p": {
-     "150": 0.804,
-     "180": 0.6133,
-     "210": 0.402,
-     "230": 0.283,
-     "260": 0.1463,
-     "290": 0.0725,
-     "240": 0.2335
+     "150": 0.7845,
+     "180": 0.5818,
+     "210": 0.3853,
+     "230": 0.2673,
+     "260": 0.1313,
+     "290": 0.0628,
+     "240": 0.2138
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "darius-garland-20000126",
+     "lamelo-ball-20010822",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Darius Garland",
+     "LaMelo Ball",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.5,
+    "p": {
+     "150": 0.8028,
+     "180": 0.603,
+     "210": 0.3882,
+     "230": 0.2672,
+     "260": 0.134,
+     "290": 0.0565,
+     "240": 0.2257
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
+     "devin-booker-19961030",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Devin Booker",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.2,
+    "p": {
+     "150": 0.7887,
+     "180": 0.5872,
+     "210": 0.3817,
+     "230": 0.2672,
+     "260": 0.133,
+     "290": 0.0607,
+     "240": 0.2318
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
+     "walker-kessler-20010726",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Walker Kessler",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.8,
+    "p": {
+     "150": 0.8043,
+     "180": 0.5912,
+     "210": 0.3795,
+     "230": 0.2665,
+     "260": 0.1318,
+     "290": 0.059,
+     "240": 0.2147
+    }
+   },
+   {
+    "slugs": [
+     "jalen-suggs-20010603",
+     "ja-morant-19990810",
+     "pascal-siakam-19940402",
+     "ayo-dosunmu-20000117",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Suggs",
+     "Ja Morant",
+     "Pascal Siakam",
+     "Ayo Dosunmu",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.1,
+    "p": {
+     "150": 0.7842,
+     "180": 0.5952,
+     "210": 0.3817,
+     "230": 0.266,
+     "260": 0.1363,
+     "290": 0.0628,
+     "240": 0.2143
+    }
+   },
+   {
+    "slugs": [
+     "jalen-suggs-20010603",
+     "darius-garland-20000126",
+     "toumani-camara-20000508",
+     "jaden-mcdaniels-20000929",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Jalen Suggs",
+     "Darius Garland",
+     "Toumani Camara",
+     "Jaden McDaniels",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 202.2,
+    "p": {
+     "150": 0.7782,
+     "180": 0.5775,
+     "210": 0.3757,
+     "230": 0.2655,
+     "260": 0.1377,
+     "290": 0.0623,
+     "240": 0.216
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "miles-bridges-19980321",
+     "darius-garland-20000126",
+     "jaden-mcdaniels-20000929",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Miles Bridges",
+     "Darius Garland",
+     "Jaden McDaniels",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.6,
+    "p": {
+     "150": 0.8093,
+     "180": 0.5967,
+     "210": 0.3875,
+     "230": 0.2653,
+     "260": 0.1337,
+     "290": 0.0592,
+     "240": 0.2153
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "pascal-siakam-19940402",
+     "bam-adebayo-19970718",
+     "quentin-grimes-20000508",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Pascal Siakam",
+     "Bam Adebayo",
+     "Quentin Grimes",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 206.1,
+    "p": {
+     "150": 0.7973,
+     "180": 0.5937,
+     "210": 0.382,
+     "230": 0.2652,
+     "260": 0.1353,
+     "290": 0.0613,
+     "240": 0.2147
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "brayden-burries-20050918",
+     "bam-adebayo-19970718",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Brayden Burries",
+     "Bam Adebayo",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 203.1,
+    "p": {
+     "150": 0.7665,
+     "180": 0.5687,
+     "210": 0.377,
+     "230": 0.2652,
+     "260": 0.1397,
+     "290": 0.0655,
+     "240": 0.2293
+    }
+   },
+   {
+    "slugs": [
+     "kobe-sanders-20020530",
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "victor-wembanyama-20040104",
+     "giannis-antetokounmpo-19941206"
+    ],
+    "names": [
+     "Kobe Sanders",
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Victor Wembanyama",
+     "Giannis Antetokounmpo"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 205.8,
+    "p": {
+     "150": 0.8033,
+     "180": 0.6033,
+     "210": 0.3913,
+     "230": 0.2648,
+     "260": 0.1388,
+     "290": 0.0568,
+     "240": 0.2062
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "jalen-suggs-20010603",
+     "miles-bridges-19980321",
+     "darius-acuff-20061116",
+     "victor-wembanyama-20040104"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Jalen Suggs",
+     "Miles Bridges",
+     "Darius Acuff Jr.",
+     "Victor Wembanyama"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-21T03:00Z",
+    "mu": 204.1,
+    "p": {
+     "150": 0.7873,
+     "180": 0.5863,
+     "210": 0.379,
+     "230": 0.2648,
+     "260": 0.1327,
+     "290": 0.06,
+     "240": 0.231
     }
    }
   ]
@@ -23177,15 +23087,15 @@
     "spread_home": 3.2,
     "total": 225.1,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-21T00:31Z"
+    "recorded": "2026-12-21T01:23Z"
    },
    "odds": {
     "spread_home": 4.5,
     "total": 225.0,
     "book": "Pinnacle",
-    "recorded": "2026-12-21T00:31Z",
-    "ml_home": 167,
-    "ml_away": -183
+    "recorded": "2026-12-21T01:23Z",
+    "ml_home": 173,
+    "ml_away": -190
    }
   }
  },
