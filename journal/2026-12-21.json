@@ -55,15 +55,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 10.14,
+   "exp": 10.23,
    "sd": 5.69,
-   "raw": 10.14,
-   "hist": 10.14,
+   "raw": 10.23,
+   "hist": 10.23,
    "usesProps": false,
    "estMin": 10.6,
    "sdMin": 4.3,
@@ -71,8 +71,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 1.017,
+   "pace": 1.058,
+   "blow": 1.018,
    "reasons": [
     "RotoWire Out"
    ],
@@ -88,12 +88,12 @@
     "tov": 0.29
    },
    "histComps": {
-    "pts": 3.05,
+    "pts": 3.08,
     "tpm": 0.0,
-    "reb": 1.07,
+    "reb": 1.08,
     "ast": 0.61,
-    "stl": 0.77,
-    "blk": 1.07,
+    "stl": 0.78,
+    "blk": 1.08,
     "tov": 0.31
    }
   },
@@ -103,15 +103,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 4.76,
+   "exp": 4.73,
    "sd": 3.02,
-   "raw": 4.76,
-   "hist": 4.76,
+   "raw": 4.73,
+   "hist": 4.73,
    "usesProps": false,
    "estMin": 6.4,
    "sdMin": 3.0,
@@ -119,7 +119,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 1.019,
    "reasons": [
     "banc, joue 47% des matchs"
@@ -136,7 +136,7 @@
     "tov": 0.4
    },
    "histComps": {
-    "pts": 1.73,
+    "pts": 1.72,
     "tpm": 0.0,
     "reb": 1.08,
     "ast": 0.43,
@@ -381,15 +381,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 4.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 37.0,
-   "sd": 13.11,
-   "raw": 37.0,
-   "hist": 43.32,
+   "exp": 37.1,
+   "sd": 13.05,
+   "raw": 37.1,
+   "hist": 43.61,
    "usesProps": true,
    "estMin": 37.4,
    "sdMin": 3.0,
@@ -397,8 +397,8 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 0.976,
+   "pace": 1.058,
+   "blow": 0.974,
    "reasons": [
     "props -15% vs historique"
    ],
@@ -408,19 +408,19 @@
     "pts": 23.76,
     "tpm": 2.65,
     "reb": 4.15,
-    "ast": 5.25,
+    "ast": 5.35,
     "stl": 0.98,
     "blk": 0.2,
     "tov": 2.95
    },
    "histComps": {
-    "pts": 27.52,
-    "tpm": 3.12,
-    "reb": 5.14,
-    "ast": 5.85,
-    "stl": 1.0,
-    "blk": 0.2,
-    "tov": 3.02
+    "pts": 27.7,
+    "tpm": 3.14,
+    "reb": 5.18,
+    "ast": 5.89,
+    "stl": 1.01,
+    "blk": 0.21,
+    "tov": 3.04
    },
    "lines": {
     "pts": [
@@ -498,15 +498,21 @@
     "ast": [
      [
       4.5,
-      0.592,
-      "-170",
-      "+130"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       5.5,
-      0.437,
-      "+115",
-      "-150"
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      6.5,
+      0.303,
+      "+210",
+      "-290"
      ]
     ]
    }
@@ -1074,15 +1080,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
-   "exp": 8.11,
+   "exp": 8.18,
    "sd": 4.99,
-   "raw": 8.11,
-   "hist": 8.11,
+   "raw": 8.18,
+   "hist": 8.18,
    "usesProps": false,
    "estMin": 8.2,
    "sdMin": 3.9,
@@ -1090,8 +1096,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 1.017,
+   "pace": 1.058,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 22% des matchs"
    ],
@@ -1107,13 +1113,13 @@
     "tov": 0.5
    },
    "histComps": {
-    "pts": 5.87,
-    "tpm": 1.07,
-    "reb": 0.8,
+    "pts": 5.92,
+    "tpm": 1.08,
+    "reb": 0.81,
     "ast": 0.27,
     "stl": 0.27,
     "blk": 0.0,
-    "tov": 0.53
+    "tov": 0.54
    }
   },
   "cameron-johnson-19960303": {
@@ -1122,15 +1128,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 26.04,
-   "sd": 10.34,
+   "sd": 10.41,
    "raw": 24.8,
-   "hist": 25.07,
+   "hist": 24.91,
    "usesProps": true,
    "estMin": 25.8,
    "sdMin": 5.0,
@@ -1138,10 +1144,10 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 0.972,
    "reasons": [
-    "props +4% vs historique"
+    "props +5% vs historique"
    ],
    "upside": 0.119,
    "sorare": 23.49,
@@ -1155,11 +1161,11 @@
     "tov": 0.95
    },
    "histComps": {
-    "pts": 11.08,
-    "tpm": 1.86,
-    "reb": 3.04,
-    "ast": 2.25,
-    "stl": 1.57,
+    "pts": 11.01,
+    "tpm": 1.85,
+    "reb": 3.02,
+    "ast": 2.24,
+    "stl": 1.56,
     "blk": 0.39,
     "tov": 0.98
    },
@@ -1282,15 +1288,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 23.94,
-   "sd": 9.09,
-   "raw": 22.8,
-   "hist": 24.42,
+   "exp": 24.04,
+   "sd": 9.19,
+   "raw": 22.9,
+   "hist": 24.26,
    "usesProps": true,
    "estMin": 32,
    "sdMin": 3.0,
@@ -1298,30 +1304,30 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 0.972,
    "reasons": [
-    "props -2% vs historique"
+    "props -1% vs historique"
    ],
    "upside": 0.176,
    "sorare": 26.49,
    "comps": {
     "pts": 11.46,
     "tpm": 1.3,
-    "reb": 4.6,
+    "reb": 4.7,
     "ast": 2.7,
     "stl": 0.8,
     "blk": 0.3,
     "tov": 1.39
    },
    "histComps": {
-    "pts": 11.61,
-    "tpm": 1.44,
-    "reb": 4.41,
-    "ast": 2.98,
-    "stl": 0.83,
+    "pts": 11.53,
+    "tpm": 1.43,
+    "reb": 4.39,
+    "ast": 2.96,
+    "stl": 0.82,
     "blk": 0.31,
-    "tov": 1.44
+    "tov": 1.43
    },
    "lines": {
     "pts": [
@@ -1379,21 +1385,21 @@
     "reb": [
      [
       3.5,
-      0.653,
-      "-230",
-      "+170"
+      0.66,
+      "-240",
+      "+175"
      ],
      [
       4.5,
-      0.49,
-      "-110",
-      "-120"
+      0.5,
+      "-115",
+      "-115"
      ],
      [
       5.5,
-      0.34,
-      "+175",
-      "-240"
+      0.354,
+      "+165",
+      "-220"
      ]
     ],
     "ast": [
@@ -1620,44 +1626,108 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 17.5,
-   "sd": 10.81,
-   "raw": 17.5,
-   "hist": 17.5,
-   "usesProps": false,
+   "exp": 15.6,
+   "sd": 6.62,
+   "raw": 15.6,
+   "hist": 17.66,
+   "usesProps": true,
    "estMin": 18.6,
    "sdMin": 4.2,
    "role": "remplaçant",
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 1.017,
-   "reasons": [],
-   "upside": 0.299,
+   "pace": 1.058,
+   "blow": 1.018,
+   "reasons": [
+    "props -12% vs historique"
+   ],
+   "upside": 0.229,
    "sorare": 19.0,
    "comps": {
-    "pts": 10.54,
-    "tpm": 0.83,
+    "pts": 9.16,
+    "tpm": 1.0,
     "reb": 2.61,
-    "ast": 1.9,
+    "ast": 2.05,
     "stl": 0.71,
     "blk": 0.36,
     "tov": 2.01
    },
    "histComps": {
-    "pts": 11.25,
+    "pts": 11.35,
     "tpm": 0.89,
-    "reb": 2.79,
-    "ast": 2.03,
+    "reb": 2.81,
+    "ast": 2.05,
     "stl": 0.76,
-    "blk": 0.38,
-    "tov": 2.15
+    "blk": 0.39,
+    "tov": 2.16
+   },
+   "lines": {
+    "pts": [
+     [
+      6.5,
+      0.702,
+      "-295",
+      "+215"
+     ],
+     [
+      7.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      8.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      9.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      10.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      11.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "tpm": [
+     [
+      0.5,
+      0.625,
+      "-200",
+      "+150"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
+      2.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ]
    }
   },
   "dailyn-swain-20050715": {
@@ -1852,15 +1922,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 19.13,
+   "exp": 19.01,
    "sd": 11.96,
-   "raw": 19.13,
-   "hist": 19.13,
+   "raw": 19.01,
+   "hist": 19.01,
    "usesProps": false,
    "estMin": 20.4,
    "sdMin": 5.0,
@@ -1868,7 +1938,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 0.994,
    "reasons": [],
    "upside": 0.326,
@@ -1883,11 +1953,11 @@
     "tov": 1.1
    },
    "histComps": {
-    "pts": 11.31,
+    "pts": 11.24,
     "tpm": 0.11,
-    "reb": 3.06,
-    "ast": 1.9,
-    "stl": 1.06,
+    "reb": 3.05,
+    "ast": 1.89,
+    "stl": 1.05,
     "blk": 0.11,
     "tov": 1.16
    }
@@ -2064,15 +2134,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 16.9,
-   "sd": 6.86,
-   "raw": 16.9,
-   "hist": 22.74,
+   "exp": 17.0,
+   "sd": 6.94,
+   "raw": 17.0,
+   "hist": 22.59,
    "usesProps": true,
    "estMin": 26.2,
    "sdMin": 4.2,
@@ -2080,16 +2150,16 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 0.972,
    "reasons": [
-    "props -26% vs historique"
+    "props -25% vs historique"
    ],
    "upside": 0.199,
    "sorare": 15.44,
    "comps": {
-    "pts": 7.59,
-    "tpm": 0.9,
+    "pts": 7.7,
+    "tpm": 0.85,
     "reb": 3.5,
     "ast": 0.77,
     "stl": 1.16,
@@ -2097,53 +2167,53 @@
     "tov": 0.96
    },
    "histComps": {
-    "pts": 12.05,
-    "tpm": 1.2,
-    "reb": 4.19,
-    "ast": 0.8,
-    "stl": 1.2,
-    "blk": 0.5,
+    "pts": 11.97,
+    "tpm": 1.19,
+    "reb": 4.16,
+    "ast": 0.79,
+    "stl": 1.19,
+    "blk": 0.49,
     "tov": 0.99
    },
    "lines": {
     "pts": [
      [
       5.5,
-      0.671,
-      "-250",
-      "+185"
+      0.677,
+      "-260",
+      "+190"
      ],
      [
       6.5,
-      0.583,
-      "-165",
-      "+125"
+      0.592,
+      "-170",
+      "+130"
      ],
      [
       7.5,
-      0.5,
-      "-115",
-      "-115"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       8.5,
-      0.425,
-      "+120",
-      "-160"
+      0.437,
+      "+115",
+      "-150"
      ],
      [
       9.5,
-      0.354,
-      "+165",
-      "-220"
+      0.36,
+      "+160",
+      "-215"
      ]
     ],
     "tpm": [
      [
       0.5,
-      0.583,
-      "-165",
-      "+125"
+      0.575,
+      "-160",
+      "+120"
      ]
     ],
     "reb": [
@@ -3161,15 +3231,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 20.79,
-   "sd": 7.34,
-   "raw": 19.8,
-   "hist": 26.1,
+   "exp": 21.0,
+   "sd": 7.36,
+   "raw": 20.0,
+   "hist": 26.3,
    "usesProps": true,
    "estMin": 31,
    "sdMin": 5.7,
@@ -3177,7 +3247,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
+   "pace": 1.058,
    "blow": 0.995,
    "reasons": [
     "props -20% vs historique"
@@ -3185,20 +3255,20 @@
    "upside": 0.183,
    "sorare": 16.69,
    "comps": {
-    "pts": 6.6,
+    "pts": 6.7,
     "tpm": 1.2,
     "reb": 4.2,
-    "ast": 1.65,
+    "ast": 1.7,
     "stl": 1.55,
     "blk": 0.22,
     "tov": 0.44
    },
    "histComps": {
-    "pts": 9.25,
-    "tpm": 1.39,
-    "reb": 4.86,
-    "ast": 2.42,
-    "stl": 1.62,
+    "pts": 9.32,
+    "tpm": 1.4,
+    "reb": 4.89,
+    "ast": 2.44,
+    "stl": 1.63,
     "blk": 0.23,
     "tov": 0.46
    },
@@ -3206,33 +3276,33 @@
     "pts": [
      [
       4.5,
-      0.688,
-      "-275",
-      "+200"
+      0.692,
+      "-280",
+      "+205"
      ],
      [
       5.5,
-      0.592,
-      "-170",
-      "+130"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       6.5,
-      0.5,
-      "-115",
-      "-115"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       7.5,
-      0.417,
-      "+125",
-      "-165"
+      0.425,
+      "+120",
+      "-160"
      ],
      [
       8.5,
-      0.347,
-      "+170",
-      "-230"
+      0.354,
+      "+165",
+      "-220"
      ]
     ],
     "tpm": [
@@ -3266,9 +3336,9 @@
     "ast": [
      [
       1.5,
-      0.49,
-      "-110",
-      "-120"
+      0.5,
+      "-115",
+      "-115"
      ]
     ]
    }
@@ -4542,15 +4612,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 18.19,
+   "exp": 18.08,
    "sd": 10.83,
-   "raw": 18.19,
-   "hist": 18.19,
+   "raw": 18.08,
+   "hist": 18.08,
    "usesProps": false,
    "estMin": 17.6,
    "sdMin": 4.8,
@@ -4558,7 +4628,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 1.019,
    "reasons": [],
    "upside": 0.273,
@@ -4573,13 +4643,13 @@
     "tov": 1.17
    },
    "histComps": {
-    "pts": 10.37,
-    "tpm": 1.59,
-    "reb": 3.08,
-    "ast": 2.22,
+    "pts": 10.31,
+    "tpm": 1.58,
+    "reb": 3.06,
+    "ast": 2.21,
     "stl": 0.53,
     "blk": 0.0,
-    "tov": 1.27
+    "tov": 1.26
    }
   },
   "justin-edwards-20031216": {
@@ -4790,15 +4860,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 12.5,
-   "sd": 5.28,
+   "sd": 5.32,
    "raw": 12.5,
-   "hist": 13.0,
+   "hist": 12.92,
    "usesProps": true,
    "estMin": 16.4,
    "sdMin": 4.3,
@@ -4806,10 +4876,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 0.994,
    "reasons": [
-    "props -4% vs historique"
+    "props -3% vs historique"
    ],
    "upside": 0.221,
    "sorare": 10.83,
@@ -4823,13 +4893,13 @@
     "tov": 1.07
    },
    "histComps": {
-    "pts": 3.81,
+    "pts": 3.79,
     "tpm": 0.26,
-    "reb": 3.12,
-    "ast": 2.43,
-    "stl": 1.04,
+    "reb": 3.1,
+    "ast": 2.42,
+    "stl": 1.03,
     "blk": 0.26,
-    "tov": 1.13
+    "tov": 1.12
    },
    "lines": {
     "pts": [
@@ -5388,15 +5458,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 14.84,
+   "exp": 14.74,
    "sd": 9.86,
-   "raw": 14.84,
-   "hist": 14.84,
+   "raw": 14.74,
+   "hist": 14.74,
    "usesProps": false,
    "estMin": 14.6,
    "sdMin": 5.1,
@@ -5404,7 +5474,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 1.019,
    "reasons": [],
    "upside": 0.237,
@@ -5419,9 +5489,9 @@
     "tov": 0.2
    },
    "histComps": {
-    "pts": 7.03,
+    "pts": 6.98,
     "tpm": 0.55,
-    "reb": 3.74,
+    "reb": 3.71,
     "ast": 0.66,
     "stl": 0.44,
     "blk": 0.32,
@@ -5564,15 +5634,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 0.5,
    "pctSrc": "RotoWire : titulaire probable (Ques), probabilité affichée 50%",
-   "exp": 19.53,
-   "sd": 7.8,
-   "raw": 18.6,
-   "hist": 19.96,
+   "exp": 19.21,
+   "sd": 7.61,
+   "raw": 18.3,
+   "hist": 20.11,
    "usesProps": true,
    "estMin": 22,
    "sdMin": 6.7,
@@ -5580,30 +5650,30 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
+   "pace": 1.058,
    "blow": 0.995,
    "reasons": [
-    "props -2% vs historique"
+    "props -4% vs historique"
    ],
    "upside": 0.224,
    "sorare": 18.68,
    "comps": {
     "pts": 5.39,
-    "tpm": 1.4,
-    "reb": 2.74,
+    "tpm": 1.45,
+    "reb": 2.4,
     "ast": 0.91,
     "stl": 2.33,
     "blk": 0.51,
     "tov": 0.71
    },
    "histComps": {
-    "pts": 5.83,
+    "pts": 5.87,
     "tpm": 0.85,
-    "reb": 2.86,
-    "ast": 0.95,
-    "stl": 2.43,
-    "blk": 0.53,
-    "tov": 0.74
+    "reb": 2.88,
+    "ast": 0.96,
+    "stl": 2.45,
+    "blk": 0.54,
+    "tov": 0.75
    },
    "lines": {
     "pts": [
@@ -5641,9 +5711,23 @@
     "tpm": [
      [
       1.5,
-      0.417,
-      "+125",
-      "-165"
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ],
+    "reb": [
+     [
+      1.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      2.5,
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -6958,15 +7042,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 20.48,
-   "sd": 8.13,
-   "raw": 19.5,
-   "hist": 29.35,
+   "exp": 20.68,
+   "sd": 8.16,
+   "raw": 19.7,
+   "hist": 29.55,
    "usesProps": true,
    "estMin": 36.6,
    "sdMin": 6.9,
@@ -6974,8 +7058,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 0.976,
+   "pace": 1.058,
+   "blow": 0.974,
    "reasons": [
     "props -30% vs historique"
    ],
@@ -6984,20 +7068,20 @@
    "comps": {
     "pts": 10.91,
     "tpm": 1.8,
-    "reb": 2.9,
-    "ast": 2.75,
+    "reb": 3.0,
+    "ast": 2.8,
     "stl": 0.71,
     "blk": 0.47,
     "tov": 2.13
    },
    "histComps": {
-    "pts": 17.1,
-    "tpm": 2.79,
-    "reb": 2.91,
-    "ast": 3.64,
+    "pts": 17.22,
+    "tpm": 2.8,
+    "reb": 2.93,
+    "ast": 3.66,
     "stl": 0.73,
     "blk": 0.48,
-    "tov": 2.18
+    "tov": 2.2
    },
    "lines": {
     "pts": [
@@ -7049,29 +7133,29 @@
     "reb": [
      [
       2.5,
-      0.541,
-      "-135",
-      "+105"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       3.5,
-      0.354,
-      "+165",
-      "-220"
+      0.367,
+      "+155",
+      "-210"
      ]
     ],
     "ast": [
      [
       2.5,
-      0.51,
-      "-120",
-      "-110"
+      0.52,
+      "-125",
+      "-105"
      ],
      [
       3.5,
-      0.308,
-      "+205",
-      "-280"
+      0.323,
+      "+190",
+      "-260"
      ]
     ]
    }
@@ -7358,15 +7442,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 27.94,
-   "sd": 9.45,
-   "raw": 25.4,
-   "hist": 28.42,
+   "exp": 27.61,
+   "sd": 9.4,
+   "raw": 25.1,
+   "hist": 28.24,
    "usesProps": true,
    "estMin": 28.2,
    "sdMin": 5.5,
@@ -7374,7 +7458,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 0.972,
    "reasons": [
     "props -2% vs historique"
@@ -7382,8 +7466,8 @@
    "upside": 0.167,
    "sorare": 17.63,
    "comps": {
-    "pts": 13.09,
-    "tpm": 2.15,
+    "pts": 12.9,
+    "tpm": 2.1,
     "reb": 5.15,
     "ast": 1.45,
     "stl": 0.63,
@@ -7391,10 +7475,10 @@
     "tov": 0.63
    },
    "histComps": {
-    "pts": 12.61,
-    "tpm": 2.06,
-    "reb": 5.97,
-    "ast": 1.5,
+    "pts": 12.53,
+    "tpm": 2.04,
+    "reb": 5.94,
+    "ast": 1.49,
     "stl": 0.65,
     "blk": 0.37,
     "tov": 0.65
@@ -7403,59 +7487,53 @@
     "pts": [
      [
       10.5,
-      0.66,
-      "-240",
-      "+175"
+      0.653,
+      "-230",
+      "+170"
      ],
      [
       11.5,
-      0.602,
-      "-180",
-      "+135"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       12.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.52,
+      "-125",
+      "-105"
      ],
      [
       13.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       14.5,
-      0.408,
-      "+130",
-      "-170"
+      0.398,
+      "+135",
+      "-180"
      ],
      [
       15.5,
-      0.354,
-      "+165",
-      "-220"
-     ],
-     [
-      16.5,
-      0.303,
-      "+210",
-      "-290"
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "tpm": [
      [
       1.5,
-      0.625,
-      "-200",
-      "+150"
+      0.616,
+      "-190",
+      "+145"
      ],
      [
       2.5,
-      0.375,
-      "+150",
-      "-200"
+      0.367,
+      "+155",
+      "-210"
      ]
     ],
     "reb": [
@@ -7526,15 +7604,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 16.48,
-   "sd": 6.36,
-   "raw": 15.7,
-   "hist": 16.36,
+   "exp": 17.43,
+   "sd": 6.66,
+   "raw": 16.6,
+   "hist": 16.51,
    "usesProps": true,
    "estMin": 17.6,
    "sdMin": 4.7,
@@ -7542,30 +7620,30 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 1.017,
+   "pace": 1.058,
+   "blow": 1.018,
    "reasons": [
-    "props +1% vs historique"
+    "props +6% vs historique"
    ],
    "upside": 0.212,
    "sorare": 16.64,
    "comps": {
     "pts": 7.32,
-    "tpm": 0.98,
-    "reb": 3.13,
+    "tpm": 1.0,
+    "reb": 3.9,
     "ast": 1.17,
     "stl": 0.39,
     "blk": 0.59,
     "tov": 0.59
    },
    "histComps": {
-    "pts": 6.57,
-    "tpm": 1.05,
-    "reb": 3.34,
-    "ast": 1.25,
+    "pts": 6.63,
+    "tpm": 1.06,
+    "reb": 3.37,
+    "ast": 1.26,
     "stl": 0.42,
-    "blk": 0.63,
-    "tov": 0.63
+    "blk": 0.64,
+    "tov": 0.64
    },
    "lines": {
     "pts": [
@@ -7598,6 +7676,28 @@
       0.335,
       "+180",
       "-245"
+     ]
+    ],
+    "tpm": [
+     [
+      0.5,
+      0.625,
+      "-200",
+      "+150"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
+      4.5,
+      0.367,
+      "+155",
+      "-210"
      ]
     ]
    }
@@ -7790,15 +7890,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.302,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 2 fois sur ses 10 derniers matchs, compté 30% (recalé sur nos bilans)",
-   "exp": 7.69,
+   "exp": 7.64,
    "sd": 5.77,
-   "raw": 7.69,
-   "hist": 7.69,
+   "raw": 7.64,
+   "hist": 7.64,
    "usesProps": false,
    "estMin": 18.2,
    "sdMin": 3.2,
@@ -7806,7 +7906,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 1.019,
    "reasons": [
     "banc, joue 30% des matchs"
@@ -7823,13 +7923,13 @@
     "tov": 0.84
    },
    "histComps": {
-    "pts": 2.73,
+    "pts": 2.71,
     "tpm": 0.45,
-    "reb": 2.43,
-    "ast": 0.76,
+    "reb": 2.41,
+    "ast": 0.75,
     "stl": 0.3,
     "blk": 0.45,
-    "tov": 0.91
+    "tov": 0.9
    }
   },
   "terrence-shannon-jr-20000730": {
@@ -8138,15 +8238,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 20.14,
+   "exp": 20.01,
    "sd": 12.32,
-   "raw": 20.14,
-   "hist": 20.14,
+   "raw": 20.01,
+   "hist": 20.01,
    "usesProps": false,
    "estMin": 22.8,
    "sdMin": 7.7,
@@ -8154,7 +8254,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 1.019,
    "reasons": [
     "RotoWire Out"
@@ -8171,9 +8271,9 @@
     "tov": 0.25
    },
    "histComps": {
-    "pts": 7.47,
+    "pts": 7.42,
     "tpm": 0.93,
-    "reb": 5.47,
+    "reb": 5.43,
     "ast": 0.27,
     "stl": 0.67,
     "blk": 1.07,
@@ -8536,15 +8636,15 @@
    "opp": "LAC",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 3.03,
+   "exp": 3.01,
    "sd": 3.26,
-   "raw": 3.03,
-   "hist": 3.03,
+   "raw": 3.01,
+   "hist": 3.01,
    "usesProps": false,
    "estMin": 8,
    "sdMin": 3.5,
@@ -8552,7 +8652,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.063,
+   "pace": 1.056,
    "blow": 1.019,
    "reasons": [
     "banc, joue 39% des matchs"
@@ -8569,10 +8669,10 @@
     "tov": 0.75
    },
    "histComps": {
-    "pts": 1.04,
+    "pts": 1.03,
     "tpm": 0.12,
     "reb": 0.69,
-    "ast": 1.27,
+    "ast": 1.26,
     "stl": 0.12,
     "blk": 0.12,
     "tov": 0.81
@@ -8720,15 +8820,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 37.29,
-   "sd": 10.7,
-   "raw": 33.9,
-   "hist": 38.98,
+   "exp": 37.51,
+   "sd": 10.69,
+   "raw": 34.1,
+   "hist": 39.24,
    "usesProps": true,
    "estMin": 34,
    "sdMin": 3.0,
@@ -8736,108 +8836,114 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
-   "blow": 0.976,
+   "pace": 1.058,
+   "blow": 0.974,
    "reasons": [
     "props -4% vs historique"
    ],
    "upside": 0.126,
    "sorare": 34.98,
    "comps": {
-    "pts": 11.13,
+    "pts": 11.3,
     "tpm": 0.0,
-    "reb": 10.9,
-    "ast": 2.1,
+    "reb": 11.0,
+    "ast": 2.05,
     "stl": 0.9,
     "blk": 2.41,
     "tov": 1.71
    },
    "histComps": {
-    "pts": 10.37,
+    "pts": 10.44,
     "tpm": 0.0,
-    "reb": 12.01,
-    "ast": 2.67,
-    "stl": 0.92,
-    "blk": 2.47,
-    "tov": 1.75
+    "reb": 12.09,
+    "ast": 2.69,
+    "stl": 0.93,
+    "blk": 2.48,
+    "tov": 1.76
    },
    "lines": {
     "pts": [
      [
       8.5,
-      0.677,
-      "-260",
-      "+190"
+      0.688,
+      "-275",
+      "+200"
      ],
      [
       9.5,
-      0.609,
-      "-185",
-      "+140"
+      0.616,
+      "-190",
+      "+145"
      ],
      [
       10.5,
-      0.541,
-      "-135",
-      "+105"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       11.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.48,
+      "-105",
+      "-125"
      ],
      [
       12.5,
-      0.408,
-      "+130",
-      "-170"
-     ],
-     [
-      13.5,
-      0.347,
-      "+170",
-      "-230"
-     ]
-    ],
-    "reb": [
-     [
-      9.5,
-      0.625,
-      "-200",
-      "+150"
-     ],
-     [
-      10.5,
-      0.52,
-      "-125",
-      "-105"
-     ],
-     [
-      11.5,
       0.417,
       "+125",
       "-165"
      ],
      [
+      13.5,
+      0.354,
+      "+165",
+      "-220"
+     ],
+     [
+      14.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ],
+    "reb": [
+     [
+      9.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      10.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
+      11.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
       12.5,
-      0.323,
-      "+190",
-      "-260"
+      0.335,
+      "+180",
+      "-245"
      ]
     ],
     "ast": [
      [
       1.5,
-      0.609,
-      "-185",
-      "+140"
+      0.592,
+      "-170",
+      "+130"
      ],
      [
       2.5,
-      0.367,
-      "+155",
-      "-210"
+      0.347,
+      "+170",
+      "-230"
      ]
     ]
    }
@@ -9066,15 +9172,15 @@
    "opp": "IND",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 15.3,
-   "sd": 7.72,
+   "sd": 7.66,
    "raw": 15.3,
-   "hist": 16.92,
+   "hist": 17.05,
    "usesProps": true,
    "estMin": 20.8,
    "sdMin": 5.2,
@@ -9082,7 +9188,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.05,
+   "pace": 1.058,
    "blow": 0.995,
    "reasons": [
     "props -10% vs historique"
@@ -9099,13 +9205,13 @@
     "tov": 0.98
    },
    "histComps": {
-    "pts": 7.99,
-    "tpm": 1.85,
-    "reb": 3.38,
-    "ast": 1.23,
-    "stl": 0.72,
-    "blk": 0.3,
-    "tov": 1.02
+    "pts": 8.05,
+    "tpm": 1.86,
+    "reb": 3.41,
+    "ast": 1.24,
+    "stl": 0.73,
+    "blk": 0.31,
+    "tov": 1.03
    },
    "lines": {
     "pts": [
@@ -18902,15 +19008,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 30.05,
-   "sd": 11.73,
-   "raw": 30.05,
-   "hist": 19.62,
+   "exp": 29.82,
+   "sd": 11.72,
+   "raw": 29.82,
+   "hist": 19.49,
    "usesProps": true,
    "estMin": 25.2,
    "sdMin": 4.6,
@@ -18918,7 +19024,7 @@
    "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 0.972,
    "reasons": [
     "props +38% vs historique",
@@ -18928,8 +19034,8 @@
    "upside": 0.159,
    "sorare": 25.1,
    "comps": {
-    "pts": 12.27,
-    "tpm": 1.3,
+    "pts": 12.07,
+    "tpm": 1.25,
     "reb": 5.45,
     "ast": 2.75,
     "stl": 0.64,
@@ -18937,65 +19043,65 @@
     "tov": 0.36
    },
    "histComps": {
-    "pts": 7.43,
+    "pts": 7.38,
     "tpm": 0.53,
-    "reb": 4.29,
-    "ast": 2.63,
-    "stl": 0.62,
+    "reb": 4.26,
+    "ast": 2.61,
+    "stl": 0.61,
     "blk": 0.53,
-    "tov": 0.35
+    "tov": 0.34
    },
    "lines": {
     "pts": [
      [
       9.5,
-      0.677,
-      "-260",
-      "+190"
+      0.671,
+      "-250",
+      "+185"
      ],
      [
       10.5,
-      0.616,
-      "-190",
-      "+145"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       11.5,
-      0.541,
-      "-135",
-      "+105"
+      0.531,
+      "-130",
+      "EVEN"
      ],
      [
       12.5,
-      0.48,
-      "-105",
-      "-125"
+      0.469,
+      "EVEN",
+      "-130"
      ],
      [
       13.5,
-      0.417,
-      "+125",
-      "-165"
+      0.408,
+      "+130",
+      "-170"
      ],
      [
       14.5,
-      0.36,
-      "+160",
-      "-215"
-     ],
-     [
-      15.5,
-      0.308,
-      "+205",
-      "-280"
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "tpm": [
      [
+      0.5,
+      0.702,
+      "-295",
+      "+215"
+     ],
+     [
       1.5,
-      0.367,
-      "+155",
-      "-210"
+      0.36,
+      "+160",
+      "-215"
      ]
     ],
     "reb": [
@@ -19040,15 +19146,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 25.38,
-   "sd": 10.27,
-   "raw": 25.38,
-   "hist": 25.39,
+   "exp": 25.17,
+   "sd": 10.15,
+   "raw": 25.17,
+   "hist": 25.49,
    "usesProps": true,
    "estMin": 31.4,
    "sdMin": 4.2,
@@ -19056,11 +19162,11 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 0.976,
+   "pace": 0.991,
+   "blow": 0.974,
    "reasons": [
     "back-to-back",
-    "props -4% vs historique",
+    "props -5% vs historique",
     "outsider +4%"
    ],
    "upside": 0.183,
@@ -19068,20 +19174,20 @@
    "comps": {
     "pts": 14.23,
     "tpm": 2.3,
-    "reb": 3.85,
-    "ast": 2.35,
+    "reb": 3.75,
+    "ast": 2.3,
     "stl": 0.8,
     "blk": 0.2,
     "tov": 1.59
    },
    "histComps": {
-    "pts": 15.05,
+    "pts": 15.11,
     "tpm": 2.4,
-    "reb": 3.84,
-    "ast": 2.3,
+    "reb": 3.85,
+    "ast": 2.31,
     "stl": 0.77,
     "blk": 0.19,
-    "tov": 1.53
+    "tov": 1.54
    },
    "lines": {
     "pts": [
@@ -19144,30 +19250,36 @@
     ],
     "reb": [
      [
+      2.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
       3.5,
-      0.52,
-      "-125",
-      "-105"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       4.5,
-      0.354,
-      "+165",
-      "-220"
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "ast": [
      [
       1.5,
-      0.665,
-      "-245",
-      "+180"
+      0.66,
+      "-240",
+      "+175"
      ],
      [
       2.5,
-      0.425,
-      "+120",
-      "-160"
+      0.417,
+      "+125",
+      "-165"
      ]
     ]
    }
@@ -19178,15 +19290,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 37.46,
-   "sd": 13.87,
-   "raw": 34.05,
-   "hist": 27.3,
+   "exp": 37.21,
+   "sd": 13.72,
+   "raw": 33.83,
+   "hist": 27.4,
    "usesProps": true,
    "estMin": 33.4,
    "sdMin": 4.3,
@@ -19194,30 +19306,30 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 0.976,
+   "pace": 0.991,
+   "blow": 0.974,
    "reasons": [
     "back-to-back",
-    "props +23% vs historique",
+    "props +22% vs historique",
     "outsider +4%",
     "élan props +7%"
    ],
    "upside": 0.193,
    "sorare": 25.99,
    "comps": {
-    "pts": 14.08,
+    "pts": 14.23,
     "tpm": 1.8,
     "reb": 2.45,
-    "ast": 8.55,
+    "ast": 8.35,
     "stl": 1.14,
     "blk": 0.21,
     "tov": 2.49
    },
    "histComps": {
-    "pts": 9.68,
-    "tpm": 1.39,
-    "reb": 2.99,
-    "ast": 7.39,
+    "pts": 9.71,
+    "tpm": 1.4,
+    "reb": 3.0,
+    "ast": 7.42,
     "stl": 1.1,
     "blk": 0.2,
     "tov": 2.4
@@ -19226,45 +19338,45 @@
     "pts": [
      [
       11.5,
-      0.66,
-      "-240",
-      "+175"
+      0.665,
+      "-245",
+      "+180"
      ],
      [
       12.5,
-      0.592,
-      "-170",
-      "+130"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       13.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       14.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.48,
+      "-105",
+      "-125"
      ],
      [
       15.5,
-      0.408,
-      "+130",
-      "-170"
+      0.425,
+      "+120",
+      "-160"
      ],
      [
       16.5,
-      0.36,
-      "+160",
-      "-215"
+      0.367,
+      "+155",
+      "-210"
      ],
      [
       17.5,
-      0.308,
-      "+205",
-      "-280"
+      0.312,
+      "+200",
+      "-275"
      ]
     ],
     "tpm": [
@@ -19292,21 +19404,21 @@
     "ast": [
      [
       7.5,
-      0.609,
-      "-185",
-      "+140"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       8.5,
-      0.48,
-      "-105",
-      "-125"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       9.5,
-      0.36,
-      "+160",
-      "-215"
+      0.34,
+      "+175",
+      "-240"
      ]
     ]
    }
@@ -19317,15 +19429,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 17.4,
+   "exp": 17.28,
    "sd": 13.04,
-   "raw": 17.4,
-   "hist": 16.73,
+   "raw": 17.28,
+   "hist": 16.61,
    "usesProps": false,
    "estMin": 17.8,
    "sdMin": 10.0,
@@ -19333,7 +19445,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "banc, joue 73% des matchs",
@@ -19352,13 +19464,13 @@
     "tov": 1.09
    },
    "histComps": {
-    "pts": 7.67,
+    "pts": 7.62,
     "tpm": 0.27,
-    "reb": 3.7,
-    "ast": 1.64,
+    "reb": 3.67,
+    "ast": 1.63,
     "stl": 0.41,
-    "blk": 0.96,
-    "tov": 1.1
+    "blk": 0.95,
+    "tov": 1.09
    }
   },
   "braden-smith-20030725": {
@@ -19367,15 +19479,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 12.26,
+   "exp": 12.33,
    "sd": 10.07,
-   "raw": 11.68,
-   "hist": 11.79,
+   "raw": 11.75,
+   "hist": 11.86,
    "usesProps": false,
    "estMin": 14,
    "sdMin": 7.5,
@@ -19383,8 +19495,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "RotoWire Out",
     "outsider +4%"
@@ -19401,13 +19513,13 @@
     "tov": 0.88
    },
    "histComps": {
-    "pts": 3.63,
+    "pts": 3.65,
     "tpm": 0.59,
-    "reb": 1.96,
-    "ast": 3.14,
+    "reb": 1.98,
+    "ast": 3.16,
     "stl": 0.49,
     "blk": 0.1,
-    "tov": 0.88
+    "tov": 0.89
    }
   },
   "brandon-ingram-19970902": {
@@ -19416,15 +19528,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 36.17,
-   "sd": 15.42,
+   "sd": 15.52,
    "raw": 36.17,
-   "hist": 26.74,
+   "hist": 26.56,
    "usesProps": true,
    "estMin": 28.4,
    "sdMin": 8.3,
@@ -19432,7 +19544,7 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 0.972,
    "reasons": [
     "back-to-back",
@@ -19445,20 +19557,20 @@
    "comps": {
     "pts": 19.17,
     "tpm": 1.65,
-    "reb": 5.55,
+    "reb": 5.6,
     "ast": 4.2,
     "stl": 0.94,
     "blk": 0.66,
     "tov": 3.09
    },
    "histComps": {
-    "pts": 15.6,
-    "tpm": 1.36,
-    "reb": 4.33,
-    "ast": 3.96,
+    "pts": 15.49,
+    "tpm": 1.35,
+    "reb": 4.3,
+    "ast": 3.94,
     "stl": 0.9,
     "blk": 0.63,
-    "tov": 2.97
+    "tov": 2.95
    },
    "lines": {
     "pts": [
@@ -19522,21 +19634,21 @@
     "reb": [
      [
       4.5,
-      0.625,
-      "-200",
-      "+150"
+      0.64,
+      "-215",
+      "+160"
      ],
      [
       5.5,
-      0.48,
-      "-105",
-      "-125"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       6.5,
-      0.347,
-      "+170",
-      "-230"
+      0.354,
+      "+165",
+      "-220"
      ]
     ],
     "ast": [
@@ -19561,15 +19673,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 26.54,
-   "sd": 11.78,
+   "sd": 11.86,
    "raw": 25.27,
-   "hist": 23.65,
+   "hist": 23.49,
    "usesProps": true,
    "estMin": 24,
    "sdMin": 4.8,
@@ -19577,40 +19689,46 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 0.994,
    "reasons": [
     "back-to-back",
-    "props +8% vs historique",
+    "props +9% vs historique",
     "outsider +4%"
    ],
    "upside": 0.214,
    "sorare": 24.68,
    "comps": {
-    "pts": 11.57,
+    "pts": 11.43,
     "tpm": 1.7,
-    "reb": 4.9,
+    "reb": 5.05,
     "ast": 1.45,
     "stl": 0.58,
     "blk": 0.96,
     "tov": 0.87
    },
    "histComps": {
-    "pts": 10.24,
-    "tpm": 1.51,
-    "reb": 4.84,
-    "ast": 1.43,
+    "pts": 10.17,
+    "tpm": 1.5,
+    "reb": 4.81,
+    "ast": 1.42,
     "stl": 0.57,
     "blk": 0.94,
-    "tov": 0.86
+    "tov": 0.85
    },
    "lines": {
     "pts": [
      [
+      8.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
       9.5,
-      0.64,
-      "-215",
-      "+160"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       10.5,
@@ -19620,27 +19738,21 @@
      ],
      [
       11.5,
-      0.5,
-      "-115",
-      "-115"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       12.5,
-      0.437,
-      "+115",
-      "-150"
+      0.425,
+      "+120",
+      "-160"
      ],
      [
       13.5,
-      0.375,
-      "+150",
-      "-200"
-     ],
-     [
-      14.5,
-      0.323,
-      "+190",
-      "-260"
+      0.367,
+      "+155",
+      "-210"
      ]
     ],
     "tpm": [
@@ -19653,22 +19765,16 @@
     ],
     "reb": [
      [
-      3.5,
-      0.702,
-      "-295",
-      "+215"
-     ],
-     [
       4.5,
-      0.541,
-      "-135",
-      "+105"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       5.5,
-      0.391,
-      "+140",
-      "-185"
+      0.408,
+      "+130",
+      "-170"
      ]
     ]
    }
@@ -19679,15 +19785,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
-   "exp": 5.66,
+   "exp": 5.62,
    "sd": 4.95,
-   "raw": 5.66,
-   "hist": 5.44,
+   "raw": 5.62,
+   "hist": 5.4,
    "usesProps": false,
    "estMin": 6.2,
    "sdMin": 5.1,
@@ -19695,7 +19801,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "banc, joue 22% des matchs",
@@ -19713,7 +19819,7 @@
     "tov": 0.2
    },
    "histComps": {
-    "pts": 2.62,
+    "pts": 2.6,
     "tpm": 0.6,
     "reb": 0.4,
     "ast": 0.6,
@@ -19778,15 +19884,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.15,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 34.62,
+   "exp": 34.39,
    "sd": 18.79,
-   "raw": 30.11,
-   "hist": 33.29,
+   "raw": 29.9,
+   "hist": 33.07,
    "usesProps": false,
    "estMin": 32.6,
    "sdMin": 5.4,
@@ -19794,7 +19900,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 0.972,
    "reasons": [
     "RotoWire Out",
@@ -19813,13 +19919,13 @@
     "tov": 3.69
    },
    "histComps": {
-    "pts": 17.25,
-    "tpm": 1.97,
-    "reb": 2.07,
-    "ast": 7.79,
+    "pts": 17.14,
+    "tpm": 1.96,
+    "reb": 2.05,
+    "ast": 7.74,
     "stl": 0.88,
     "blk": 0.0,
-    "tov": 3.55
+    "tov": 3.52
    }
   },
   "gradey-dick-20031120": {
@@ -19828,15 +19934,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 8.28,
+   "exp": 8.22,
    "sd": 7.13,
-   "raw": 8.28,
-   "hist": 7.96,
+   "raw": 8.22,
+   "hist": 7.91,
    "usesProps": false,
    "estMin": 12.8,
    "sdMin": 4.4,
@@ -19844,7 +19950,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "banc, joue 47% des matchs",
@@ -19863,10 +19969,10 @@
     "tov": 0.47
    },
    "histComps": {
-    "pts": 3.64,
+    "pts": 3.61,
     "tpm": 0.35,
-    "reb": 2.23,
-    "ast": 0.82,
+    "reb": 2.21,
+    "ast": 0.81,
     "stl": 0.35,
     "blk": 0.0,
     "tov": 0.47
@@ -19878,15 +19984,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 16.56,
+   "exp": 16.45,
    "sd": 12.28,
-   "raw": 16.56,
-   "hist": 15.92,
+   "raw": 16.45,
+   "hist": 15.81,
    "usesProps": false,
    "estMin": 13.4,
    "sdMin": 6.4,
@@ -19894,7 +20000,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "RotoWire Out",
@@ -19913,11 +20019,11 @@
     "tov": 0.53
    },
    "histComps": {
-    "pts": 6.26,
+    "pts": 6.22,
     "tpm": 0.09,
-    "reb": 3.85,
-    "ast": 0.99,
-    "stl": 0.99,
+    "reb": 3.82,
+    "ast": 0.98,
+    "stl": 0.98,
     "blk": 0.53,
     "tov": 0.53
    }
@@ -19928,15 +20034,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 31.46,
-   "sd": 12.77,
-   "raw": 28.6,
-   "hist": 32.16,
+   "exp": 31.8,
+   "sd": 12.86,
+   "raw": 28.91,
+   "hist": 32.29,
    "usesProps": true,
    "estMin": 30.2,
    "sdMin": 5.1,
@@ -19944,90 +20050,90 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 0.976,
+   "pace": 0.991,
+   "blow": 0.974,
    "reasons": [
     "back-to-back",
-    "props -6% vs historique",
+    "props -5% vs historique",
     "outsider +4%"
    ],
    "upside": 0.218,
    "sorare": 29.52,
    "comps": {
-    "pts": 13.43,
+    "pts": 13.75,
     "tpm": 0.0,
-    "reb": 10.85,
+    "reb": 10.8,
     "ast": 2.35,
     "stl": 0.43,
     "blk": 0.11,
     "tov": 2.02
    },
    "histComps": {
-    "pts": 13.6,
+    "pts": 13.65,
     "tpm": 0.0,
-    "reb": 12.17,
-    "ast": 2.25,
-    "stl": 0.41,
+    "reb": 12.21,
+    "ast": 2.26,
+    "stl": 0.42,
     "blk": 0.11,
-    "tov": 1.94
+    "tov": 1.95
    },
    "lines": {
     "pts": [
      [
       10.5,
-      0.688,
-      "-275",
-      "+200"
+      0.702,
+      "-295",
+      "+215"
      ],
      [
       11.5,
-      0.616,
-      "-190",
-      "+145"
+      0.64,
+      "-215",
+      "+160"
      ],
      [
       12.5,
-      0.554,
-      "-145",
-      "+110"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       13.5,
-      0.49,
-      "-110",
-      "-120"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       14.5,
-      0.425,
-      "+120",
-      "-160"
+      0.446,
+      "+110",
+      "-145"
      ],
      [
       15.5,
-      0.375,
-      "+150",
-      "-200"
+      0.391,
+      "+140",
+      "-185"
      ],
      [
       16.5,
-      0.323,
-      "+190",
-      "-260"
+      0.34,
+      "+175",
+      "-240"
      ]
     ],
     "reb": [
      [
       9.5,
-      0.616,
-      "-190",
-      "+145"
+      0.609,
+      "-185",
+      "+140"
      ],
      [
       10.5,
-      0.51,
-      "-120",
-      "-110"
+      0.5,
+      "-115",
+      "-115"
      ],
      [
       11.5,
@@ -20037,9 +20143,9 @@
      ],
      [
       12.5,
-      0.323,
-      "+190",
-      "-260"
+      0.312,
+      "+200",
+      "-275"
      ]
     ],
     "ast": [
@@ -20064,15 +20170,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 25.44,
+   "exp": 25.59,
    "sd": 17.85,
-   "raw": 25.44,
-   "hist": 24.46,
+   "raw": 25.59,
+   "hist": 24.6,
    "usesProps": false,
    "estMin": 23.7,
    "sdMin": 6.3,
@@ -20080,8 +20186,8 @@
    "starter": true,
    "promoted": true,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "PROMU titulaire",
     "back-to-back",
@@ -20099,13 +20205,13 @@
     "tov": 1.03
    },
    "histComps": {
-    "pts": 7.37,
-    "tpm": 1.03,
-    "reb": 6.04,
-    "ast": 2.95,
-    "stl": 1.18,
-    "blk": 1.03,
-    "tov": 1.03
+    "pts": 7.41,
+    "tpm": 1.04,
+    "reb": 6.08,
+    "ast": 2.96,
+    "stl": 1.19,
+    "blk": 1.04,
+    "tov": 1.04
    }
   },
   "jarace-walker-20030904": {
@@ -20114,15 +20220,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 8.76,
+   "exp": 8.81,
    "sd": 6.64,
-   "raw": 8.34,
-   "hist": 8.42,
+   "raw": 8.39,
+   "hist": 8.47,
    "usesProps": false,
    "estMin": 9.2,
    "sdMin": 5.0,
@@ -20130,8 +20236,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 56% des matchs",
     "outsider +4%"
@@ -20148,10 +20254,10 @@
     "tov": 0.52
    },
    "histComps": {
-    "pts": 2.7,
+    "pts": 2.71,
     "tpm": 0.17,
-    "reb": 2.35,
-    "ast": 1.3,
+    "reb": 2.36,
+    "ast": 1.31,
     "stl": 0.26,
     "blk": 0.17,
     "tov": 0.52
@@ -20163,15 +20269,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 7.61,
+   "exp": 7.66,
    "sd": 7.15,
-   "raw": 7.61,
-   "hist": 7.32,
+   "raw": 7.66,
+   "hist": 7.36,
    "usesProps": false,
    "estMin": 8.6,
    "sdMin": 7.3,
@@ -20179,8 +20285,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 73% des matchs",
     "outsider +4%"
@@ -20197,9 +20303,9 @@
     "tov": 0.33
    },
    "histComps": {
-    "pts": 4.51,
+    "pts": 4.54,
     "tpm": 0.49,
-    "reb": 1.56,
+    "reb": 1.57,
     "ast": 0.25,
     "stl": 0.0,
     "blk": 0.25,
@@ -20212,15 +20318,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 33.52,
-   "sd": 12.01,
-   "raw": 30.47,
-   "hist": 31.53,
+   "exp": 33.63,
+   "sd": 12.0,
+   "raw": 30.58,
+   "hist": 31.65,
    "usesProps": true,
    "estMin": 29.4,
    "sdMin": 5.4,
@@ -20228,8 +20334,8 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 0.976,
+   "pace": 0.991,
+   "blow": 0.974,
    "reasons": [
     "back-to-back",
     "props +2% vs historique",
@@ -20238,102 +20344,102 @@
    "upside": 0.163,
    "sorare": 26.99,
    "comps": {
-    "pts": 13.43,
+    "pts": 13.75,
     "tpm": 1.8,
-    "reb": 4.55,
-    "ast": 1.5,
+    "reb": 4.5,
+    "ast": 1.45,
     "stl": 1.53,
     "blk": 0.92,
     "tov": 0.51
    },
    "histComps": {
-    "pts": 14.68,
-    "tpm": 2.25,
-    "reb": 3.52,
+    "pts": 14.73,
+    "tpm": 2.26,
+    "reb": 3.53,
     "ast": 0.98,
-    "stl": 1.47,
-    "blk": 0.88,
+    "stl": 1.48,
+    "blk": 0.89,
     "tov": 0.49
    },
    "lines": {
     "pts": [
      [
       10.5,
-      0.688,
-      "-275",
-      "+200"
+      0.702,
+      "-295",
+      "+215"
      ],
      [
       11.5,
-      0.616,
-      "-190",
-      "+145"
+      0.64,
+      "-215",
+      "+160"
      ],
      [
       12.5,
-      0.554,
-      "-145",
-      "+110"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       13.5,
-      0.49,
-      "-110",
-      "-120"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       14.5,
-      0.425,
-      "+120",
-      "-160"
+      0.446,
+      "+110",
+      "-145"
      ],
      [
       15.5,
-      0.375,
-      "+150",
-      "-200"
+      0.391,
+      "+140",
+      "-185"
      ],
      [
       16.5,
-      0.323,
-      "+190",
-      "-260"
+      0.34,
+      "+175",
+      "-240"
      ]
     ],
     "tpm": [
      [
       1.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.541,
+      "-135",
+      "+105"
      ]
     ],
     "reb": [
      [
       3.5,
-      0.646,
-      "-220",
-      "+165"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       4.5,
-      0.48,
-      "-105",
-      "-125"
+      0.469,
+      "EVEN",
+      "-130"
      ],
      [
       5.5,
-      0.335,
-      "+180",
-      "-245"
+      0.323,
+      "+190",
+      "-260"
      ]
     ],
     "ast": [
      [
       1.5,
-      0.437,
-      "+115",
-      "-150"
+      0.425,
+      "+120",
+      "-160"
      ]
     ]
    }
@@ -20344,15 +20450,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 22.81,
-   "sd": 10.38,
-   "raw": 22.81,
-   "hist": 17.03,
+   "exp": 22.59,
+   "sd": 10.35,
+   "raw": 22.59,
+   "hist": 16.91,
    "usesProps": true,
    "estMin": 29.3,
    "sdMin": 10.2,
@@ -20360,7 +20466,7 @@
    "starter": true,
    "promoted": true,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "PROMU titulaire",
@@ -20372,8 +20478,8 @@
    "upside": 0.234,
    "sorare": 14.43,
    "comps": {
-    "pts": 9.28,
-    "tpm": 1.8,
+    "pts": 9.16,
+    "tpm": 1.7,
     "reb": 3.3,
     "ast": 2.4,
     "stl": 0.88,
@@ -20381,53 +20487,59 @@
     "tov": 0.71
    },
    "histComps": {
-    "pts": 8.01,
-    "tpm": 1.6,
-    "reb": 3.02,
-    "ast": 1.25,
-    "stl": 0.89,
+    "pts": 7.96,
+    "tpm": 1.59,
+    "reb": 3.0,
+    "ast": 1.24,
+    "stl": 0.88,
     "blk": 0.18,
-    "tov": 0.72
+    "tov": 0.71
    },
    "lines": {
     "pts": [
      [
+      6.5,
+      0.702,
+      "-295",
+      "+215"
+     ],
+     [
       7.5,
-      0.633,
-      "-210",
-      "+155"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       8.5,
-      0.554,
-      "-145",
-      "+110"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       9.5,
-      0.48,
-      "-105",
-      "-125"
+      0.469,
+      "EVEN",
+      "-130"
      ],
      [
       10.5,
-      0.408,
-      "+130",
-      "-170"
+      0.398,
+      "+135",
+      "-180"
      ],
      [
       11.5,
-      0.347,
-      "+170",
-      "-230"
+      0.335,
+      "+180",
+      "-245"
      ]
     ],
     "tpm": [
      [
       1.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.51,
+      "-120",
+      "-110"
      ]
     ],
     "reb": [
@@ -20466,15 +20578,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.818,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 12.7,
+   "exp": 12.77,
    "sd": 8.38,
-   "raw": 12.09,
-   "hist": 12.21,
+   "raw": 12.17,
+   "hist": 12.28,
    "usesProps": false,
    "estMin": 13.2,
    "sdMin": 4.4,
@@ -20482,8 +20594,8 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 82% des matchs",
     "back-to-back",
@@ -20501,10 +20613,10 @@
     "tov": 0.57
    },
    "histComps": {
-    "pts": 5.02,
+    "pts": 5.05,
     "tpm": 0.57,
-    "reb": 3.08,
-    "ast": 0.91,
+    "reb": 3.1,
+    "ast": 0.92,
     "stl": 0.57,
     "blk": 0.11,
     "tov": 0.57
@@ -20516,15 +20628,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 24.82,
-   "sd": 10.46,
-   "raw": 24.82,
-   "hist": 17.8,
+   "exp": 24.48,
+   "sd": 10.39,
+   "raw": 24.48,
+   "hist": 17.68,
    "usesProps": true,
    "estMin": 25.8,
    "sdMin": 4.3,
@@ -20532,71 +20644,71 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 0.994,
    "reasons": [
     "back-to-back",
-    "props +25% vs historique",
+    "props +24% vs historique",
     "outsider +4%",
     "élan props +7%"
    ],
    "upside": 0.228,
    "sorare": 23.88,
    "comps": {
-    "pts": 10.59,
+    "pts": 10.43,
     "tpm": 2.5,
-    "reb": 5.05,
-    "ast": 2.95,
+    "reb": 5.1,
+    "ast": 2.9,
     "stl": 0.3,
     "blk": 0.0,
     "tov": 1.09
    },
    "histComps": {
-    "pts": 7.88,
-    "tpm": 2.13,
-    "reb": 4.47,
-    "ast": 2.43,
-    "stl": 0.3,
+    "pts": 7.82,
+    "tpm": 2.12,
+    "reb": 4.44,
+    "ast": 2.41,
+    "stl": 0.29,
     "blk": 0.0,
-    "tov": 1.07
+    "tov": 1.06
    },
    "lines": {
     "pts": [
      [
       8.5,
-      0.646,
-      "-220",
-      "+165"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       9.5,
-      0.575,
-      "-160",
-      "+120"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       10.5,
-      0.5,
-      "-115",
-      "-115"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       11.5,
-      0.437,
-      "+115",
-      "-150"
+      0.425,
+      "+120",
+      "-160"
      ],
      [
       12.5,
-      0.367,
-      "+155",
-      "-210"
+      0.36,
+      "+160",
+      "-215"
      ],
      [
       13.5,
-      0.312,
-      "+200",
-      "-275"
+      0.303,
+      "+210",
+      "-290"
      ]
     ],
     "tpm": [
@@ -20610,29 +20722,29 @@
     "reb": [
      [
       4.5,
-      0.554,
-      "-145",
-      "+110"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       5.5,
-      0.408,
-      "+130",
-      "-170"
+      0.417,
+      "+125",
+      "-165"
      ]
     ],
     "ast": [
      [
       2.5,
-      0.554,
-      "-145",
-      "+110"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       3.5,
-      0.354,
-      "+165",
-      "-220"
+      0.34,
+      "+175",
+      "-240"
      ]
     ]
    }
@@ -20643,15 +20755,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.302,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 2 fois sur ses 10 derniers matchs, compté 30% (recalé sur nos bilans)",
-   "exp": 5.39,
+   "exp": 5.36,
    "sd": 3.79,
-   "raw": 5.14,
-   "hist": 5.18,
+   "raw": 5.1,
+   "hist": 5.15,
    "usesProps": false,
    "estMin": 6.7,
    "sdMin": 3.9,
@@ -20659,7 +20771,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "banc, joue 30% des matchs",
@@ -20677,10 +20789,10 @@
     "tov": 0.33
    },
    "histComps": {
-    "pts": 1.34,
+    "pts": 1.33,
     "tpm": 0.0,
-    "reb": 2.35,
-    "ast": 1.01,
+    "reb": 2.33,
+    "ast": 1.0,
     "stl": 0.0,
     "blk": 0.0,
     "tov": 0.33
@@ -20692,15 +20804,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 21.84,
-   "sd": 9.27,
+   "sd": 9.21,
    "raw": 21.84,
-   "hist": 20.15,
+   "hist": 20.27,
    "usesProps": true,
    "estMin": 20.2,
    "sdMin": 3.0,
@@ -20708,8 +20820,8 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "back-to-back",
     "props +4% vs historique",
@@ -20718,22 +20830,22 @@
    "upside": 0.179,
    "sorare": 19.8,
    "comps": {
-    "pts": 11.13,
-    "tpm": 1.94,
-    "reb": 3.77,
+    "pts": 11.02,
+    "tpm": 1.55,
+    "reb": 4.05,
     "ast": 1.65,
     "stl": 0.71,
     "blk": 0.31,
     "tov": 1.02
    },
    "histComps": {
-    "pts": 10.64,
-    "tpm": 1.94,
-    "reb": 3.78,
-    "ast": 1.43,
-    "stl": 0.71,
+    "pts": 10.7,
+    "tpm": 1.96,
+    "reb": 3.8,
+    "ast": 1.44,
+    "stl": 0.72,
     "blk": 0.31,
-    "tov": 1.02
+    "tov": 1.03
    },
    "lines": {
     "pts": [
@@ -20745,33 +20857,55 @@
      ],
      [
       9.5,
-      0.609,
-      "-185",
-      "+140"
+      0.602,
+      "-180",
+      "+135"
      ],
      [
       10.5,
-      0.541,
-      "-135",
-      "+105"
+      0.531,
+      "-130",
+      "EVEN"
      ],
      [
       11.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       12.5,
-      0.408,
-      "+130",
-      "-170"
+      0.398,
+      "+135",
+      "-180"
      ],
      [
       13.5,
-      0.347,
-      "+170",
-      "-230"
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.459,
+      "+105",
+      "-135"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      4.5,
+      0.398,
+      "+135",
+      "-180"
      ]
     ],
     "ast": [
@@ -20790,15 +20924,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 37.44,
-   "sd": 13.32,
-   "raw": 37.44,
-   "hist": 31.93,
+   "exp": 38.06,
+   "sd": 13.49,
+   "raw": 38.06,
+   "hist": 32.06,
    "usesProps": true,
    "estMin": 31.4,
    "sdMin": 4.4,
@@ -20806,29 +20940,29 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 0.976,
+   "pace": 0.991,
+   "blow": 0.974,
    "reasons": [
     "back-to-back",
-    "props +13% vs historique",
+    "props +14% vs historique",
     "outsider +4%"
    ],
    "upside": 0.17,
    "sorare": 36.9,
    "comps": {
-    "pts": 21.36,
+    "pts": 21.76,
     "tpm": 1.9,
-    "reb": 5.15,
-    "ast": 3.7,
+    "reb": 5.3,
+    "ast": 3.65,
     "stl": 0.51,
     "blk": 0.62,
     "tov": 1.13
    },
    "histComps": {
-    "pts": 20.13,
-    "tpm": 1.97,
-    "reb": 3.66,
-    "ast": 2.96,
+    "pts": 20.21,
+    "tpm": 1.98,
+    "reb": 3.67,
+    "ast": 2.97,
     "stl": 0.49,
     "blk": 0.6,
     "tov": 1.09
@@ -20836,58 +20970,52 @@
    "lines": {
     "pts": [
      [
-      17.5,
-      0.692,
-      "-280",
-      "+205"
-     ],
-     [
       18.5,
-      0.64,
-      "-215",
-      "+160"
+      0.66,
+      "-240",
+      "+175"
      ],
      [
       19.5,
-      0.592,
-      "-170",
-      "+130"
+      0.609,
+      "-185",
+      "+140"
      ],
      [
       20.5,
-      0.541,
-      "-135",
-      "+105"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       21.5,
-      0.49,
-      "-110",
-      "-120"
+      0.51,
+      "-120",
+      "-110"
      ],
      [
       22.5,
-      0.437,
-      "+115",
-      "-150"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       23.5,
-      0.391,
-      "+140",
-      "-185"
+      0.417,
+      "+125",
+      "-165"
      ],
      [
       24.5,
-      0.347,
-      "+170",
-      "-230"
+      0.367,
+      "+155",
+      "-210"
      ],
      [
       25.5,
-      0.308,
-      "+205",
-      "-280"
+      0.323,
+      "+190",
+      "-260"
      ]
     ],
     "tpm": [
@@ -20907,35 +21035,41 @@
     "reb": [
      [
       4.5,
-      0.575,
-      "-160",
-      "+120"
+      0.583,
+      "-165",
+      "+125"
      ],
      [
       5.5,
-      0.425,
-      "+120",
-      "-160"
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      6.5,
+      0.308,
+      "+205",
+      "-280"
      ]
     ],
     "ast": [
      [
       2.5,
-      0.697,
-      "-290",
-      "+210"
+      0.688,
+      "-275",
+      "+200"
      ],
      [
       3.5,
-      0.5,
-      "-115",
-      "-115"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       4.5,
-      0.323,
-      "+190",
-      "-260"
+      0.312,
+      "+200",
+      "-275"
      ]
     ]
    }
@@ -20946,15 +21080,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 19.18,
+   "exp": 19.3,
    "sd": 12.24,
-   "raw": 19.18,
-   "hist": 18.44,
+   "raw": 19.3,
+   "hist": 18.55,
    "usesProps": false,
    "estMin": 19,
    "sdMin": 4.7,
@@ -20962,8 +21096,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "RotoWire Out",
     "outsider +4%"
@@ -20980,13 +21114,13 @@
     "tov": 1.13
    },
    "histComps": {
-    "pts": 8.39,
-    "tpm": 0.79,
-    "reb": 2.27,
-    "ast": 2.27,
-    "stl": 1.7,
+    "pts": 8.44,
+    "tpm": 0.8,
+    "reb": 2.28,
+    "ast": 2.28,
+    "stl": 1.71,
     "blk": 0.11,
-    "tov": 1.13
+    "tov": 1.14
    }
   },
   "t-j-mcconnell-19920325": {
@@ -20995,47 +21129,116 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.5,
    "pctSrc": "RotoWire : incertain (Ques), probabilité affichée 50%",
-   "exp": 20.75,
-   "sd": 11.58,
-   "raw": 20.75,
-   "hist": 19.95,
-   "usesProps": false,
+   "exp": 21.01,
+   "sd": 8.08,
+   "raw": 21.01,
+   "hist": 20.07,
+   "usesProps": true,
    "estMin": 16.6,
    "sdMin": 3.0,
    "role": "remplaçant",
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.986,
-   "blow": 1.017,
+   "pace": 0.991,
+   "blow": 1.018,
    "reasons": [
     "back-to-back",
+    "props +1% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.27,
+   "upside": 0.207,
    "sorare": 23.7,
    "comps": {
-    "pts": 8.4,
+    "pts": 8.07,
     "tpm": 0.1,
-    "reb": 1.84,
-    "ast": 4.41,
+    "reb": 2.25,
+    "ast": 4.5,
     "stl": 1.33,
     "blk": 0.2,
     "tov": 1.02
    },
    "histComps": {
-    "pts": 8.42,
+    "pts": 8.47,
     "tpm": 0.1,
-    "reb": 1.84,
-    "ast": 4.42,
-    "stl": 1.33,
+    "reb": 1.86,
+    "ast": 4.45,
+    "stl": 1.34,
     "blk": 0.2,
-    "tov": 1.02
+    "tov": 1.03
+   },
+   "lines": {
+    "pts": [
+     [
+      6.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      7.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      8.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      9.5,
+      0.391,
+      "+140",
+      "-185"
+     ],
+     [
+      10.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "reb": [
+     [
+      1.5,
+      0.64,
+      "-215",
+      "+160"
+     ],
+     [
+      2.5,
+      0.408,
+      "+130",
+      "-170"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      4.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      5.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ]
    }
   },
   "terance-mann-19961018": {
@@ -21093,15 +21296,15 @@
    "opp": "LAL",
    "game": "IND@LAL:2026-12-21",
    "tip": "2026-12-22T03:00Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 36.59,
+   "exp": 36.76,
    "sd": 20.03,
-   "raw": 33.26,
-   "hist": 35.18,
+   "raw": 33.42,
+   "hist": 35.34,
    "usesProps": false,
    "estMin": 20.8,
    "sdMin": 3.7,
@@ -21109,7 +21312,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.986,
+   "pace": 0.991,
    "blow": 0.995,
    "reasons": [
     "RotoWire Out",
@@ -21127,10 +21330,10 @@
     "tov": 1.75
    },
    "histComps": {
-    "pts": 17.66,
-    "tpm": 2.94,
-    "reb": 2.21,
-    "ast": 6.13,
+    "pts": 17.74,
+    "tpm": 2.96,
+    "reb": 2.22,
+    "ast": 6.16,
     "stl": 0.25,
     "blk": 0.74,
     "tov": 1.72
@@ -21142,15 +21345,15 @@
    "opp": "DEN",
    "game": "DEN@LAC:2026-12-21",
    "tip": "2026-12-22T03:30Z",
-   "recorded": "2026-12-21T23:14Z",
+   "recorded": "2026-12-22T01:29Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "Sorare : blessure OUT",
-   "exp": 10.69,
+   "exp": 10.62,
    "sd": 8.06,
-   "raw": 10.69,
-   "hist": 10.28,
+   "raw": 10.62,
+   "hist": 10.21,
    "usesProps": false,
    "estMin": 14.6,
    "sdMin": 4.5,
@@ -21158,7 +21361,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.989,
+   "pace": 0.982,
    "blow": 1.019,
    "reasons": [
     "Sorare OUT",
@@ -21176,1137 +21379,1137 @@
     "tov": 1.56
    },
    "histComps": {
-    "pts": 4.38,
+    "pts": 4.35,
     "tpm": 0.0,
-    "reb": 3.68,
+    "reb": 3.65,
     "ast": 0.35,
     "stl": 0.35,
-    "blk": 1.05,
-    "tov": 1.57
+    "blk": 1.04,
+    "tov": 1.56
    }
   }
  },
  "teams": {
-  "recorded": "2026-12-21T23:14Z",
+  "recorded": "2026-12-22T01:29Z",
   "list": [
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "pascal-siakam-19940402",
+     "jalen-slawson-19991022",
      "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Pascal Siakam",
+     "Jalen Slawson",
      "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Stephen Curry"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 217.6,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.8,
     "p": {
-     "150": 0.9002,
-     "180": 0.7108,
-     "210": 0.485,
-     "230": 0.3325,
-     "260": 0.157,
-     "290": 0.064,
-     "240": 0.2643
+     "150": 0.7723,
+     "180": 0.5635,
+     "210": 0.3518,
+     "230": 0.2382,
+     "260": 0.106,
+     "290": 0.042,
+     "240": 0.1653
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
+     "aaron-gordon-19950916",
+     "andrew-nembhard-20000116",
      "brandon-ingram-19970902",
      "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
+     "Aaron Gordon",
+     "Andrew Nembhard",
      "Brandon Ingram",
      "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Stephen Curry"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 216.5,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 203.1,
     "p": {
-     "150": 0.8923,
-     "180": 0.7042,
-     "210": 0.4723,
-     "230": 0.3283,
-     "260": 0.1635,
-     "290": 0.069,
-     "240": 0.2565
+     "150": 0.8153,
+     "180": 0.6025,
+     "210": 0.3645,
+     "230": 0.2347,
+     "260": 0.0985,
+     "290": 0.0348,
+     "240": 0.183
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "ryan-rollins-20020703",
+     "brandon-ingram-19970902",
+     "pascal-siakam-19940402",
+     "jalen-slawson-19991022",
      "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Ryan Rollins",
+     "Brandon Ingram",
+     "Pascal Siakam",
+     "Jalen Slawson",
      "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Stephen Curry"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 216.1,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 200.7,
     "p": {
-     "150": 0.8938,
-     "180": 0.709,
-     "210": 0.4728,
-     "230": 0.3265,
-     "260": 0.16,
-     "290": 0.065,
-     "240": 0.2465
+     "150": 0.7913,
+     "180": 0.582,
+     "210": 0.3603,
+     "230": 0.2345,
+     "260": 0.1083,
+     "290": 0.0403,
+     "240": 0.1892
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "ryan-rollins-20020703",
+     "andrew-nembhard-20000116",
+     "pascal-siakam-19940402",
+     "jalen-slawson-19991022",
      "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Ryan Rollins",
+     "Andrew Nembhard",
+     "Pascal Siakam",
+     "Jalen Slawson",
      "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Stephen Curry"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 217.4,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 201.6,
     "p": {
-     "150": 0.8968,
-     "180": 0.7105,
-     "210": 0.4648,
-     "230": 0.3242,
-     "260": 0.1627,
-     "290": 0.0748,
-     "240": 0.2635
+     "150": 0.8068,
+     "180": 0.5923,
+     "210": 0.3608,
+     "230": 0.2337,
+     "260": 0.1037,
+     "290": 0.039,
+     "240": 0.188
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Brayden Burries",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 218.5,
-    "p": {
-     "150": 0.8983,
-     "180": 0.7117,
-     "210": 0.4702,
-     "230": 0.323,
-     "260": 0.159,
-     "290": 0.0683,
-     "240": 0.2572
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "Devin Booker",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 215.2,
-    "p": {
-     "150": 0.8882,
-     "180": 0.7078,
-     "210": 0.4702,
-     "230": 0.321,
-     "260": 0.1465,
-     "290": 0.0568,
-     "240": 0.2533
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
-     "cooper-flagg-20061221",
-     "anthony-davis-19930311"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Brayden Burries",
-     "Cooper Flagg",
-     "Anthony Davis"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 213.6,
-    "p": {
-     "150": 0.8638,
-     "180": 0.6872,
-     "210": 0.4653,
-     "230": 0.3183,
-     "260": 0.1593,
-     "290": 0.0692,
-     "240": 0.2475
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 215.1,
-    "p": {
-     "150": 0.8868,
-     "180": 0.6963,
-     "210": 0.466,
-     "230": 0.3147,
-     "260": 0.1458,
-     "290": 0.0598,
-     "240": 0.2497
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "og-anunoby-19970717",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "OG Anunoby",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 214.5,
-    "p": {
-     "150": 0.884,
-     "180": 0.7012,
-     "210": 0.4585,
-     "230": 0.3128,
-     "260": 0.1482,
-     "290": 0.0555,
-     "240": 0.2463
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
+     "caleb-martin-19950928",
+     "andrew-nembhard-20000116",
      "brandon-ingram-19970902",
      "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
+     "Caleb Martin",
+     "Andrew Nembhard",
      "Brandon Ingram",
      "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Stephen Curry"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 215.1,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 198.9,
     "p": {
-     "150": 0.8895,
-     "180": 0.6963,
-     "210": 0.4545,
-     "230": 0.312,
-     "260": 0.154,
-     "290": 0.0622,
-     "240": 0.2412
+     "150": 0.786,
+     "180": 0.5767,
+     "210": 0.3518,
+     "230": 0.2308,
+     "260": 0.1025,
+     "290": 0.0388,
+     "240": 0.1692
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
      "andrew-nembhard-20000116",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Andrew Nembhard",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 215.1,
-    "p": {
-     "150": 0.8825,
-     "180": 0.6928,
-     "210": 0.4503,
-     "230": 0.3102,
-     "260": 0.1427,
-     "290": 0.0533,
-     "240": 0.2397
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "anthony-davis-19930311"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "Anthony Davis"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.5,
-    "p": {
-     "150": 0.8578,
-     "180": 0.676,
-     "210": 0.4497,
-     "230": 0.3095,
-     "260": 0.1508,
-     "290": 0.0638,
-     "240": 0.2497
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "andrew-nembhard-20000116",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Andrew Nembhard",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 216.2,
-    "p": {
-     "150": 0.9002,
-     "180": 0.7192,
-     "210": 0.4613,
-     "230": 0.309,
-     "260": 0.1437,
-     "290": 0.0603,
-     "240": 0.2532
-    }
-   },
-   {
-    "slugs": [
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030"
-    ],
-    "names": [
-     "Dylan Harper",
-     "Brayden Burries",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "Devin Booker"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T01:00Z",
-    "mu": 213.2,
-    "p": {
-     "150": 0.8845,
-     "180": 0.6878,
-     "210": 0.4497,
-     "230": 0.3075,
-     "260": 0.14,
-     "290": 0.0563,
-     "240": 0.2432
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "jalen-suggs-20010603",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Jalen Suggs",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 215.2,
-    "p": {
-     "150": 0.889,
-     "180": 0.6895,
-     "210": 0.4582,
-     "230": 0.3058,
-     "260": 0.1465,
-     "290": 0.057,
-     "240": 0.238
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "ryan-rollins-20020703",
      "brandon-ingram-19970902",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "pascal-siakam-19940402",
+     "aday-mara-20050407",
+     "cooper-flagg-20061221"
     ],
     "names": [
-     "Nikola Vučević",
-     "Ryan Rollins",
+     "Andrew Nembhard",
      "Brandon Ingram",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Pascal Siakam",
+     "Aday Mara",
+     "Cooper Flagg"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 214.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 201.9,
     "p": {
-     "150": 0.8885,
-     "180": 0.6903,
-     "210": 0.4442,
-     "230": 0.3058,
-     "260": 0.151,
-     "290": 0.0592,
-     "240": 0.2402
+     "150": 0.8292,
+     "180": 0.6058,
+     "210": 0.3585,
+     "230": 0.2292,
+     "260": 0.09,
+     "290": 0.0297,
+     "240": 0.1698
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
+     "aaron-gordon-19950916",
+     "brandon-ingram-19970902",
+     "collin-murray-boyles-20050610",
      "cooper-flagg-20061221",
-     "karl-anthony-towns-19951115"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Brayden Burries",
+     "Aaron Gordon",
+     "Brandon Ingram",
+     "Collin Murray-Boyles",
      "Cooper Flagg",
-     "Karl-Anthony Towns"
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:30Z",
+    "mu": 198.3,
+    "p": {
+     "150": 0.7785,
+     "180": 0.562,
+     "210": 0.3445,
+     "230": 0.2277,
+     "260": 0.1047,
+     "290": 0.0423,
+     "240": 0.177
+    }
+   },
+   {
+    "slugs": [
+     "aaron-gordon-19950916",
+     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Aaron Gordon",
+     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 199.2,
+    "p": {
+     "150": 0.787,
+     "180": 0.5757,
+     "210": 0.3455,
+     "230": 0.2272,
+     "260": 0.0995,
+     "290": 0.0377,
+     "240": 0.1712
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "pascal-siakam-19940402",
+     "max-strus-19960328",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Pascal Siakam",
+     "Max Strus",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 200.7,
+    "p": {
+     "150": 0.8108,
+     "180": 0.5868,
+     "210": 0.3523,
+     "230": 0.226,
+     "260": 0.0953,
+     "290": 0.035,
+     "240": 0.1718
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "collin-murray-boyles-20050610",
+     "pascal-siakam-19940402",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Collin Murray-Boyles",
+     "Pascal Siakam",
+     "Cooper Flagg"
     ],
     "stars": 15.5,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 213.1,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 200.3,
     "p": {
-     "150": 0.874,
-     "180": 0.6818,
-     "210": 0.4485,
-     "230": 0.3058,
-     "260": 0.1502,
-     "290": 0.0613,
-     "240": 0.2397
+     "150": 0.8118,
+     "180": 0.5778,
+     "210": 0.3445,
+     "230": 0.225,
+     "260": 0.0947,
+     "290": 0.029,
+     "240": 0.164
     }
    },
    {
     "slugs": [
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718"
-    ],
-    "names": [
-     "Dylan Harper",
-     "Brayden Burries",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "Bam Adebayo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:30Z",
-    "mu": 213.1,
-    "p": {
-     "150": 0.873,
-     "180": 0.687,
-     "210": 0.4477,
-     "230": 0.3048,
-     "260": 0.1482,
-     "290": 0.0552,
-     "240": 0.2435
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "stephen-curry-19880314"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Stephen Curry"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 211.9,
-    "p": {
-     "150": 0.845,
-     "180": 0.6563,
-     "210": 0.4377,
-     "230": 0.3047,
-     "260": 0.1503,
-     "290": 0.0632,
-     "240": 0.2322
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "jalen-suggs-20010603",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Jalen Suggs",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 213.9,
-    "p": {
-     "150": 0.8817,
-     "180": 0.6913,
-     "210": 0.4513,
-     "230": 0.3045,
-     "260": 0.1462,
-     "290": 0.0608,
-     "240": 0.2208
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Cooper Flagg",
-     "Devin Booker",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 213.9,
-    "p": {
-     "150": 0.8895,
-     "180": 0.6952,
-     "210": 0.447,
-     "230": 0.3042,
-     "260": 0.1403,
-     "290": 0.0573,
-     "240": 0.2342
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "cooper-flagg-20061221",
-     "og-anunoby-19970717",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Cooper Flagg",
-     "OG Anunoby",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 213.1,
-    "p": {
-     "150": 0.8852,
-     "180": 0.6887,
-     "210": 0.4465,
-     "230": 0.3027,
-     "260": 0.136,
-     "290": 0.0503,
-     "240": 0.2347
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "og-anunoby-19970717",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "OG Anunoby",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.0,
-    "p": {
-     "150": 0.874,
-     "180": 0.678,
-     "210": 0.438,
-     "230": 0.3015,
-     "260": 0.1402,
-     "290": 0.0567,
-     "240": 0.227
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "og-anunoby-19970717",
-     "stephen-curry-19880314"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "OG Anunoby",
-     "Stephen Curry"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 211.3,
-    "p": {
-     "150": 0.8527,
-     "180": 0.6647,
-     "210": 0.4328,
-     "230": 0.3012,
-     "260": 0.1523,
-     "290": 0.0592,
-     "240": 0.233
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
      "andrew-nembhard-20000116",
-     "cooper-flagg-20061221",
-     "anthony-davis-19930311"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Andrew Nembhard",
-     "Cooper Flagg",
-     "Anthony Davis"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.6,
-    "p": {
-     "150": 0.866,
-     "180": 0.6737,
-     "210": 0.4392,
-     "230": 0.301,
-     "260": 0.1438,
-     "290": 0.0603,
-     "240": 0.2498
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "stephen-curry-19880314"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Stephen Curry"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 210.5,
-    "p": {
-     "150": 0.8395,
-     "180": 0.6522,
-     "210": 0.4337,
-     "230": 0.301,
-     "260": 0.1458,
-     "290": 0.0625,
-     "240": 0.2467
-    }
-   },
-   {
-    "slugs": [
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
      "brandon-ingram-19970902",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030"
-    ],
-    "names": [
-     "Dylan Harper",
-     "Brayden Burries",
-     "Brandon Ingram",
-     "Cooper Flagg",
-     "Devin Booker"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T01:00Z",
-    "mu": 212.2,
-    "p": {
-     "150": 0.8685,
-     "180": 0.6822,
-     "210": 0.4437,
-     "230": 0.3,
-     "260": 0.1358,
-     "290": 0.0518,
-     "240": 0.2287
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030",
-     "stephen-curry-19880314"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "Devin Booker",
-     "Stephen Curry"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.0,
-    "p": {
-     "150": 0.8448,
-     "180": 0.6613,
-     "210": 0.4338,
-     "230": 0.2997,
-     "260": 0.1525,
-     "290": 0.0603,
-     "240": 0.2307
-    }
-   },
-   {
-    "slugs": [
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
-     "andrew-nembhard-20000116",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030"
-    ],
-    "names": [
-     "Dylan Harper",
-     "Brayden Burries",
-     "Andrew Nembhard",
-     "Cooper Flagg",
-     "Devin Booker"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T01:00Z",
-    "mu": 213.4,
-    "p": {
-     "150": 0.8908,
-     "180": 0.701,
-     "210": 0.4488,
-     "230": 0.2995,
-     "260": 0.1337,
-     "290": 0.0508,
-     "240": 0.2398
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "cooper-flagg-20061221",
-     "bam-adebayo-19970718",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Cooper Flagg",
-     "Bam Adebayo",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 213.7,
-    "p": {
-     "150": 0.8827,
-     "180": 0.6792,
-     "210": 0.4417,
-     "230": 0.2988,
-     "260": 0.1412,
-     "290": 0.0562,
-     "240": 0.2382
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "anthony-davis-19930311"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "Anthony Davis"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 211.1,
-    "p": {
-     "150": 0.8578,
-     "180": 0.6658,
-     "210": 0.4397,
-     "230": 0.2985,
-     "260": 0.137,
-     "290": 0.0507,
-     "240": 0.241
-    }
-   },
-   {
-    "slugs": [
-     "julian-champagnie-20010629",
-     "dylan-harper-20060302",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Julian Champagnie",
-     "Dylan Harper",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T01:00Z",
-    "mu": 211.7,
-    "p": {
-     "150": 0.8673,
-     "180": 0.6818,
-     "210": 0.4443,
-     "230": 0.2983,
-     "260": 0.1325,
-     "290": 0.0455,
-     "240": 0.228
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "cooper-flagg-20061221",
-     "lamelo-ball-20010822",
-     "stephen-curry-19880314"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Cooper Flagg",
-     "LaMelo Ball",
-     "Stephen Curry"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 209.9,
-    "p": {
-     "150": 0.8438,
-     "180": 0.66,
-     "210": 0.4402,
-     "230": 0.2983,
-     "260": 0.1397,
-     "290": 0.0582,
-     "240": 0.2298
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
      "pascal-siakam-19940402",
-     "cooper-flagg-20061221",
-     "karl-anthony-towns-19951115"
+     "immanuel-quickley-19990617",
+     "cooper-flagg-20061221"
     ],
     "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Pascal Siakam",
-     "Cooper Flagg",
-     "Karl-Anthony Towns"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.7,
-    "p": {
-     "150": 0.8762,
-     "180": 0.679,
-     "210": 0.437,
-     "230": 0.2978,
-     "260": 0.1428,
-     "290": 0.0572,
-     "240": 0.2292
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "dylan-harper-20060302",
-     "collin-murray-boyles-20050610",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Dylan Harper",
-     "Collin Murray-Boyles",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.7,
-    "p": {
-     "150": 0.8712,
-     "180": 0.671,
-     "210": 0.439,
-     "230": 0.2973,
-     "260": 0.1463,
-     "290": 0.0627,
-     "240": 0.2453
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "andrew-nembhard-20000116",
-     "cooper-flagg-20061221",
-     "devin-booker-19961030",
-     "stephon-castle-20041101"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Andrew Nembhard",
-     "Cooper Flagg",
-     "Devin Booker",
-     "Stephon Castle"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.9,
-    "p": {
-     "150": 0.8822,
-     "180": 0.6923,
-     "210": 0.454,
-     "230": 0.2963,
-     "260": 0.1242,
-     "290": 0.0472,
-     "240": 0.2303
-    }
-   },
-   {
-    "slugs": [
-     "dylan-harper-20060302",
-     "brayden-burries-20050918",
-     "ryan-rollins-20020703",
-     "cooper-flagg-20061221",
-     "og-anunoby-19970717"
-    ],
-    "names": [
-     "Dylan Harper",
-     "Brayden Burries",
-     "Ryan Rollins",
-     "Cooper Flagg",
-     "OG Anunoby"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 212.5,
-    "p": {
-     "150": 0.8735,
-     "180": 0.6743,
-     "210": 0.4295,
-     "230": 0.296,
-     "260": 0.1415,
-     "290": 0.0523,
-     "240": 0.2365
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "andrew-nembhard-20000116",
-     "brandon-ingram-19970902",
-     "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
-    ],
-    "names": [
-     "Nikola Vučević",
      "Andrew Nembhard",
      "Brandon Ingram",
-     "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Pascal Siakam",
+     "Immanuel Quickley",
+     "Cooper Flagg"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 214.1,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 201.8,
     "p": {
-     "150": 0.8887,
-     "180": 0.6945,
-     "210": 0.449,
-     "230": 0.2958,
-     "260": 0.1435,
-     "290": 0.0505,
-     "240": 0.2403
+     "150": 0.8295,
+     "180": 0.5993,
+     "210": 0.3587,
+     "230": 0.2242,
+     "260": 0.0947,
+     "290": 0.0352,
+     "240": 0.1732
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
      "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "jalen-slawson-19991022",
      "cooper-flagg-20061221",
-     "devin-booker-19961030",
      "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
      "Andrew Nembhard",
+     "Brandon Ingram",
+     "Jalen Slawson",
      "Cooper Flagg",
-     "Devin Booker",
      "Stephen Curry"
     ],
-    "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 209.7,
+    "stars": 15.5,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 199.0,
     "p": {
-     "150": 0.8565,
-     "180": 0.6605,
-     "210": 0.429,
-     "230": 0.2957,
-     "260": 0.1402,
-     "290": 0.056,
-     "240": 0.2172
+     "150": 0.7817,
+     "180": 0.5688,
+     "210": 0.3462,
+     "230": 0.2242,
+     "260": 0.1012,
+     "290": 0.0372,
+     "240": 0.1765
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "brayden-burries-20050918",
-     "collin-murray-boyles-20050610",
+     "brandon-ingram-19970902",
+     "aday-mara-20050407",
+     "jalen-slawson-19991022",
      "cooper-flagg-20061221",
-     "giannis-antetokounmpo-19941206"
+     "stephen-curry-19880314"
     ],
     "names": [
-     "Nikola Vučević",
-     "Brayden Burries",
-     "Collin Murray-Boyles",
+     "Brandon Ingram",
+     "Aday Mara",
+     "Jalen Slawson",
      "Cooper Flagg",
-     "Giannis Antetokounmpo"
+     "Stephen Curry"
     ],
     "stars": 16.0,
-    "lock": "2026-12-22T00:00Z",
-    "mu": 211.3,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 195.7,
     "p": {
-     "150": 0.849,
-     "180": 0.6613,
-     "210": 0.4242,
-     "230": 0.2952,
-     "260": 0.141,
-     "290": 0.0545,
-     "240": 0.2403
+     "150": 0.7618,
+     "180": 0.5625,
+     "210": 0.3463,
+     "230": 0.2242,
+     "260": 0.1002,
+     "290": 0.0385,
+     "240": 0.1573
+    }
+   },
+   {
+    "slugs": [
+     "brandon-ingram-19970902",
+     "brandin-podziemski-20030225",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Brandon Ingram",
+     "Brandin Podziemski",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 195.5,
+    "p": {
+     "150": 0.7572,
+     "180": 0.555,
+     "210": 0.3432,
+     "230": 0.2222,
+     "260": 0.097,
+     "290": 0.0392,
+     "240": 0.1662
+    }
+   },
+   {
+    "slugs": [
+     "aaron-gordon-19950916",
+     "andrew-nembhard-20000116",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "anthony-davis-19930311"
+    ],
+    "names": [
+     "Aaron Gordon",
+     "Andrew Nembhard",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Anthony Davis"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 198.7,
+    "p": {
+     "150": 0.7892,
+     "180": 0.5692,
+     "210": 0.3452,
+     "230": 0.2218,
+     "260": 0.0937,
+     "290": 0.0332,
+     "240": 0.1575
+    }
+   },
+   {
+    "slugs": [
+     "jared-mccain-20040220",
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Jared McCain",
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 198.8,
+    "p": {
+     "150": 0.7857,
+     "180": 0.5738,
+     "210": 0.3443,
+     "230": 0.2218,
+     "260": 0.0905,
+     "290": 0.0288,
+     "240": 0.1712
+    }
+   },
+   {
+    "slugs": [
+     "ivica-zubac-19970318",
+     "pascal-siakam-19940402",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Ivica Zubac",
+     "Pascal Siakam",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.9,
+    "p": {
+     "150": 0.7683,
+     "180": 0.5545,
+     "210": 0.3373,
+     "230": 0.2188,
+     "260": 0.0942,
+     "290": 0.0328,
+     "240": 0.154
+    }
+   },
+   {
+    "slugs": [
+     "brandon-ingram-19970902",
+     "collin-murray-boyles-20050610",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Brandon Ingram",
+     "Collin Murray-Boyles",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 15.5,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 194.1,
+    "p": {
+     "150": 0.7405,
+     "180": 0.531,
+     "210": 0.331,
+     "230": 0.2188,
+     "260": 0.1013,
+     "290": 0.0427,
+     "240": 0.159
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "kobe-sanders-20020530",
+     "cooper-flagg-20061221",
+     "anthony-davis-19930311"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Kobe Sanders",
+     "Cooper Flagg",
+     "Anthony Davis"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 201.5,
+    "p": {
+     "150": 0.8108,
+     "180": 0.5818,
+     "210": 0.3567,
+     "230": 0.2182,
+     "260": 0.0915,
+     "290": 0.0278,
+     "240": 0.1867
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "pascal-siakam-19940402",
+     "aday-mara-20050407",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Pascal Siakam",
+     "Aday Mara",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 198.0,
+    "p": {
+     "150": 0.7907,
+     "180": 0.5678,
+     "210": 0.339,
+     "230": 0.2178,
+     "260": 0.092,
+     "290": 0.0302,
+     "240": 0.1663
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandin-podziemski-20030225",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandin Podziemski",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.4,
+    "p": {
+     "150": 0.7632,
+     "180": 0.5518,
+     "210": 0.3345,
+     "230": 0.2178,
+     "260": 0.1037,
+     "290": 0.0368,
+     "240": 0.172
+    }
+   },
+   {
+    "slugs": [
+     "brook-lopez-19880401",
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Brook Lopez",
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 200.3,
+    "p": {
+     "150": 0.7887,
+     "180": 0.568,
+     "210": 0.3445,
+     "230": 0.2175,
+     "260": 0.091,
+     "290": 0.0312,
+     "240": 0.1613
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "max-strus-19960328",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Max Strus",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 15.5,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 198.1,
+    "p": {
+     "150": 0.8025,
+     "180": 0.5863,
+     "210": 0.3402,
+     "230": 0.2175,
+     "260": 0.0902,
+     "290": 0.032,
+     "240": 0.1628
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "collin-murray-boyles-20050610",
+     "cooper-flagg-20061221",
+     "walker-kessler-20010726"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Collin Murray-Boyles",
+     "Cooper Flagg",
+     "Walker Kessler"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 199.8,
+    "p": {
+     "150": 0.8128,
+     "180": 0.5812,
+     "210": 0.3418,
+     "230": 0.217,
+     "260": 0.0967,
+     "290": 0.0343,
+     "240": 0.1583
+    }
+   },
+   {
+    "slugs": [
+     "jakobe-walter-20040904",
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Ja'Kobe Walter",
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 197.8,
+    "p": {
+     "150": 0.7845,
+     "180": 0.5545,
+     "210": 0.3312,
+     "230": 0.2165,
+     "260": 0.0937,
+     "290": 0.0348,
+     "240": 0.1702
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "kobe-sanders-20020530",
+     "cooper-flagg-20061221",
+     "anthony-davis-19930311"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Kobe Sanders",
+     "Cooper Flagg",
+     "Anthony Davis"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 197.5,
+    "p": {
+     "150": 0.7847,
+     "180": 0.5648,
+     "210": 0.336,
+     "230": 0.2158,
+     "260": 0.0938,
+     "290": 0.0342,
+     "240": 0.1617
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "pascal-siakam-19940402",
+     "kelly-oubre-jr-19951209",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Pascal Siakam",
+     "Kelly Oubre Jr.",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 202.5,
+    "p": {
+     "150": 0.8345,
+     "180": 0.6045,
+     "210": 0.3505,
+     "230": 0.2153,
+     "260": 0.0845,
+     "290": 0.026,
+     "240": 0.1618
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "aday-mara-20050407",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Aday Mara",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.6,
+    "p": {
+     "150": 0.7665,
+     "180": 0.5633,
+     "210": 0.338,
+     "230": 0.2147,
+     "260": 0.0953,
+     "290": 0.0345,
+     "240": 0.1683
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "kelly-oubre-jr-19951209",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Kelly Oubre Jr.",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 197.2,
+    "p": {
+     "150": 0.768,
+     "180": 0.5502,
+     "210": 0.3312,
+     "230": 0.2147,
+     "260": 0.0965,
+     "290": 0.0343,
+     "240": 0.1613
+    }
+   },
+   {
+    "slugs": [
+     "brandon-ingram-19970902",
+     "pascal-siakam-19940402",
+     "max-strus-19960328",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Brandon Ingram",
+     "Pascal Siakam",
+     "Max Strus",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 199.8,
+    "p": {
+     "150": 0.7953,
+     "180": 0.5738,
+     "210": 0.3395,
+     "230": 0.2145,
+     "260": 0.0888,
+     "290": 0.0317,
+     "240": 0.1762
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "pascal-siakam-19940402",
+     "brandin-podziemski-20030225",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Pascal Siakam",
+     "Brandin Podziemski",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 201.7,
+    "p": {
+     "150": 0.8167,
+     "180": 0.5942,
+     "210": 0.3467,
+     "230": 0.2142,
+     "260": 0.0892,
+     "290": 0.0313,
+     "240": 0.1707
+    }
+   },
+   {
+    "slugs": [
+     "brandon-ingram-19970902",
+     "immanuel-quickley-19990617",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Brandon Ingram",
+     "Immanuel Quickley",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 195.6,
+    "p": {
+     "150": 0.7515,
+     "180": 0.5385,
+     "210": 0.3265,
+     "230": 0.214,
+     "260": 0.0922,
+     "290": 0.0372,
+     "240": 0.1667
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "aday-mara-20050407",
+     "brandin-podziemski-20030225",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Aday Mara",
+     "Brandin Podziemski",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.7,
+    "p": {
+     "150": 0.7807,
+     "180": 0.5508,
+     "210": 0.33,
+     "230": 0.2122,
+     "260": 0.0897,
+     "290": 0.03,
+     "240": 0.1447
+    }
+   },
+   {
+    "slugs": [
+     "brook-lopez-19880401",
+     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Brook Lopez",
+     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.3,
+    "p": {
+     "150": 0.775,
+     "180": 0.5465,
+     "210": 0.3227,
+     "230": 0.2115,
+     "260": 0.0907,
+     "290": 0.036,
+     "240": 0.16
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 15.5,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 195.0,
+    "p": {
+     "150": 0.7497,
+     "180": 0.5398,
+     "210": 0.3225,
+     "230": 0.2113,
+     "260": 0.0968,
+     "290": 0.035,
+     "240": 0.1727
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "immanuel-quickley-19990617",
+     "jalen-slawson-19991022",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Immanuel Quickley",
+     "Jalen Slawson",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.5,
+    "p": {
+     "150": 0.7728,
+     "180": 0.556,
+     "210": 0.3348,
+     "230": 0.2112,
+     "260": 0.0975,
+     "290": 0.0342,
+     "240": 0.169
+    }
+   },
+   {
+    "slugs": [
+     "caleb-martin-19950928",
+     "andrew-nembhard-20000116",
+     "collin-murray-boyles-20050610",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Caleb Martin",
+     "Andrew Nembhard",
+     "Collin Murray-Boyles",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 194.9,
+    "p": {
+     "150": 0.7507,
+     "180": 0.5325,
+     "210": 0.3203,
+     "230": 0.2112,
+     "260": 0.0987,
+     "290": 0.0407,
+     "240": 0.1668
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "pascal-siakam-19940402",
+     "santi-aldama-20010110",
+     "cooper-flagg-20061221",
+     "stephen-curry-19880314"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Pascal Siakam",
+     "Santi Aldama",
+     "Cooper Flagg",
+     "Stephen Curry"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 197.1,
+    "p": {
+     "150": 0.7818,
+     "180": 0.5592,
+     "210": 0.3353,
+     "230": 0.211,
+     "260": 0.088,
+     "290": 0.0323,
+     "240": 0.1592
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "immanuel-quickley-19990617",
+     "brandin-podziemski-20030225",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Immanuel Quickley",
+     "Brandin Podziemski",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 196.6,
+    "p": {
+     "150": 0.783,
+     "180": 0.553,
+     "210": 0.329,
+     "230": 0.2107,
+     "260": 0.0838,
+     "290": 0.0312,
+     "240": 0.1545
+    }
+   },
+   {
+    "slugs": [
+     "andrew-nembhard-20000116",
+     "brandon-ingram-19970902",
+     "collin-murray-boyles-20050610",
+     "aday-mara-20050407",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Andrew Nembhard",
+     "Brandon Ingram",
+     "Collin Murray-Boyles",
+     "Aday Mara",
+     "Cooper Flagg"
+    ],
+    "stars": 15.5,
+    "lock": "2026-12-22T03:00Z",
+    "mu": 195.3,
+    "p": {
+     "150": 0.7675,
+     "180": 0.5493,
+     "210": 0.3335,
+     "230": 0.2107,
+     "260": 0.091,
+     "290": 0.0312,
+     "240": 0.1597
     }
    }
   ]
@@ -22454,15 +22657,15 @@
     "spread_home": -5.3,
     "total": 230.2,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-21T23:14Z"
+    "recorded": "2026-12-22T01:29Z"
    },
    "odds": {
-    "spread_home": -9.5,
-    "total": 229.5,
+    "spread_home": -10.0,
+    "total": 231.5,
     "book": "Pinnacle",
-    "recorded": "2026-12-21T23:14Z",
-    "ml_home": -370,
-    "ml_away": 322
+    "recorded": "2026-12-22T01:29Z",
+    "ml_home": -376,
+    "ml_away": 327
    }
   },
   "DEN@LAC": {
@@ -22471,13 +22674,13 @@
     "spread_home": 2.9,
     "total": 228.8,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-21T23:14Z"
+    "recorded": "2026-12-22T01:29Z"
    },
    "odds": {
     "spread_home": 11.0,
-    "total": 232.0,
+    "total": 230.0,
     "book": "Pinnacle",
-    "recorded": "2026-12-21T23:14Z",
+    "recorded": "2026-12-22T01:29Z",
     "ml_home": 353,
     "ml_away": -427
    }
