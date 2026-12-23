@@ -35,6 +35,7 @@ NOPROPS_FROM = "2026-12-14"  # verdict « sans_props » ajouté le 14/12 (passe 
 BENCH_RECAL = "2026-11-24"  # premier soir avec la règle des fins de banc du 24/11 (mi-chemin)
 LENTBANC_FROM = "2026-12-21"  # verdict « lent_banc » ajouté le 21/12 (passe du lundi) : jugé seulement sur les nuits suivantes
 CHOIX_FROM = "2026-12-21"  # verdict « choix_sans_props » ajouté le 21/12 (passe du lundi) : idem
+MIX_FROM = "2026-12-23"  # verdicts « melange_sorare » et « stars_45 » ajoutés le 23/12 (rejeu des soirs) : jugés seulement sur les nuits suivantes
 
 
 def _load():
@@ -352,6 +353,39 @@ def compute():
         out.append(_item("sorare", "Faisons-nous mieux que la projection officielle de Sorare ?",
                          "projection Sorare enregistrée depuis le 18/11 : premier bilan demain", None, 0, 1, ""))
 
+    # 10 bis. Mélange 75 % notre projection, 25 % projection Sorare (piste du 23/12). Une projection Sorare
+    # absente ou à 0 (vu pour des joueurs qui jouent) est ignorée.
+    mx = []
+    for n, r, p in played:
+        if n >= MIX_FROM and p.get("sorare") and p.get("exp"):
+            mix = 0.75 * p["exp"] + 0.25 * p["sorare"] * (1 + p["bonus"])
+            mx.append(abs(r["actual"] - p["exp"]) - abs(r["actual"] - mix))
+    act_mx = ("mélanger 25 % de projection Sorare aux projections des joueurs sans props (là où le gain se voit), après test "
+              "hors échantillon, à la passe du lundi")
+    if len(mx) > 5 and st.stdev(mx) > 0:
+        out.append(_item("melange_sorare", "Mélanger 25 % de projection Sorare à la nôtre la rend-elle plus juste ?",
+                         f"erreur réduite de {st.mean(mx):+.2f} pt par joueur ({len(mx)} joueurs) depuis le {MIX_FROM[8:]}/{MIX_FROM[5:7]}",
+                         st.mean(mx) / (st.stdev(mx) / math.sqrt(len(mx))), len(mx),
+                         len(mx) / max(1, len({b["night"] for b, _ in nights if b["night"] >= MIX_FROM})), act_mx))
+    else:
+        out.append(_item("melange_sorare", "Mélanger 25 % de projection Sorare à la nôtre la rend-elle plus juste ?",
+                         f"piste du 23/12, jugée à partir du {MIX_FROM[8:]}/{MIX_FROM[5:7]} : pas encore assez de cas ({len(mx)})",
+                         None, 0, 1, act_mx))
+
+    # 10 ter. Joueurs à 4,5 ou 5 étoiles projetés 20 pts ou plus : au-dessus de leur projection ? (piste du 23/12)
+    s45 = [(r["actual"] - p["exp"]) / (1 + p["bonus"]) for n, r, p in played
+           if n >= MIX_FROM and p.get("stars", 0) >= 4.5 and p.get("exp", 0) >= 20]
+    act_45 = ("relever leur projection de la moitié de l'écart mesuré, après test hors échantillon, à la passe du lundi")
+    if len(s45) > 5 and st.stdev(s45) > 0:
+        out.append(_item("stars_45", "Les joueurs à 4,5 et 5 étoiles font-ils mieux que leur projection ?",
+                         f"{st.mean(s45):+.1f} pts par joueur ({len(s45)} cas) depuis le {MIX_FROM[8:]}/{MIX_FROM[5:7]}",
+                         st.mean(s45) / (st.stdev(s45) / math.sqrt(len(s45))), len(s45),
+                         len(s45) / max(1, len({b["night"] for b, _ in nights if b["night"] >= MIX_FROM})), act_45))
+    else:
+        out.append(_item("stars_45", "Les joueurs à 4,5 et 5 étoiles font-ils mieux que leur projection ?",
+                         f"piste du 23/12, jugée à partir du {MIX_FROM[8:]}/{MIX_FROM[5:7]} : pas encore assez de cas ({len(s45)})",
+                         None, 0, 1, act_45))
+
     # 11 et 12. Pistes de l'analyse du 24/11 (« qu'est-ce qui annonce une explosion ? ») : matchs à petit
     # total et équipes très outsiders. Écart au projeté, en écarts-types, contre tous les autres joueurs.
     jg = {b["night"]: (j.get("games") or {}) for b, j in nights}
@@ -594,6 +628,15 @@ ECHEANCES = [
                  "après la piste du 14/12, -8,1 pts (9 cas). Recoupe hist25 et le trou des équipes",
      "analyse": "si tranché : mesurer sur les nuits avant le 21/12 le rabais qui annule l'écart des sans props choisis, le "
                 "vérifier depuis (erreur des équipes proposées), l'appliquer à la passe du lundi ; le 04/01 sans conclusion, clore"},
+    {"date": "2027-01-11", "verdict": "melange_sorare", "sujet": "Mélange de 25 % de projection Sorare",
+     "contexte": "rejeu du 23/12 : sur les nuits du 24/11 au 22/12, erreur réduite de 0,09 pt par joueur (3 241 joueurs, z 4,6) ; "
+                 "sur toutes les nuits, 0,19 sans props (z 5,1), 0,03 avec (z 1,5). Pas de gain net visible sur les équipes",
+     "analyse": "si tranché : régler le poids sur les nuits avant le 23/12, le vérifier depuis, l'appliquer aux joueurs sans props à la "
+                "passe du lundi ; le 11/01 sans conclusion, clore"},
+    {"date": "2027-02-01", "verdict": "stars_45", "sujet": "Joueurs à 4,5 et 5 étoiles",
+     "contexte": "rejeu du 23/12 : +3,5 pts au-dessus de leur projection (97 cas, z 2,7), même sens dans les deux moitiés du set. "
+                 "Trouvé en fouillant une vingtaine de familles : rien d'établi",
+     "analyse": "si tranché : relever leur projection de la moitié de l'écart après test hors échantillon ; le 01/02 sans conclusion, clore"},
     {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
      "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
      "analyse": "coder le report de minutes"},

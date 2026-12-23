@@ -40,7 +40,18 @@ Registre tenu par la routine du matin et la passe du lundi (voir METHODE.md). Ch
   - Props : quand notre historique s'écarte de 15 % ou plus de la ligne, son côté gagne 52,7 % des fois, la cote en promettait 52,1 % (1 399 lignes, z 0,46). -72,9 unités, soit -5,2 % par pari. Même résultat avant et depuis le 12/12 (-5,3 % et -5,1 %). Rien à en tirer pour corriger les props dans l'outil.
 - **Fourchette des joueurs avec props** (échéance du 14/12) : 65,5 % dans ±1 écart-type depuis le 30/11 (742 joueurs, z -1,62), 68,2 % depuis le 07/12 (333). Sous le seuil : SD_WIDEN_PROPS 0,97 gardé, clos.
 
+- **Corriger selon l'adversaire** (23/12) : l'écart moyen passé contre chaque équipe, appliqué nuit après nuit, dégrade l'erreur (-0,02 à -0,07 pt selon le lissage, 3 241 joueurs).
+- **Corrélation entre joueurs d'un même match, relue le 23/12** : coéquipiers 0,00 (18 367 paires), adversaires -0,01 (20 190). Reste écartée.
+
 ## En cours (tendance ou trop tôt)
+
+Rejeu des soirs du 23/12 (31 soirs, projections telles qu'elles étaient en soirée, équipes du soir même) :
+
+- **260 demande une soirée presque parfaite** : la meilleure équipe possible, choisie après coup, fait 274 pts en moyenne et passe 260 23 soirs sur 31. La meilleure équipe prévue fait 201 pts (prévu 200), écart-type de l'erreur 32, soit environ 4 % de chances par soir à 260.
+- **Mélange de 25 % de projection Sorare** (verdict « melange_sorare ») : erreur réduite de 0,09 pt par joueur (z 4,6), surtout sans props (0,19, z 5,1).
+- **Joueurs à 4,5 et 5 étoiles** (verdict « stars_45 ») : +3,5 pts au-dessus de leur projection (97 cas, z 2,7).
+- **Équipes du soir seul contre équipes avec le lendemain** : +5,6 pts pour le soir seul (31 soirs, z 1,0), non prouvé. Les joueurs du lendemain projetés 35 ou plus font -2,7 pts (345 cas, z -3,3).
+- **Chercher la plus forte moyenne plutôt que la plus forte chance à 260** : +5,0 pts (31 soirs, z 1,4), non prouvé.
 
 - **Biais des joueurs sans props : le sens s'est inversé** (passe du lundi 21/12, verdict « sans_props ») : depuis le 14/12, +1,0 pt et +0,8 min par joueur (345 joueurs non promus, z +1,85), après -1,6 pt du 03 au 13/12 (325, z -3,1) et +0,3 du 24/11 au 02/12 (436). Les remplaçants portent l'écart (+1,3 pt, +1,3 min, 284). Le biais oscille d'une période à l'autre : l'action écrite (retirer l'écart de minutes appris avant le 14/12) aurait le mauvais signe.
 - **Remplaçants sans props des matchs lents** (verdict « lent_banc », jugé à partir du 21/12) : du 14 au 19/12, +0,96 écart-type et +2,4 min (76 joueurs) contre +0,16 pour les autres remplaçants sans props (219) ; du 24/11 au 13/12, +0,09 (161) contre +0,00 (476). Trouvé en fouillant, rien d'établi.
