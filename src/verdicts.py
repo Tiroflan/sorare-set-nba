@@ -597,9 +597,6 @@ ECHEANCES = [
     {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
      "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
      "analyse": "coder le report de minutes"},
-    {"date": "2026-12-23", "verdict": None, "sujet": "Banc d'essai face aux paris",
-     "contexte": "règles figées le 23/11, ne pas les retoucher",
-     "analyse": "python src/verdicts.py --paris : faire le point sur paris_vainqueur et paris_props"},
 ]
 
 
@@ -626,6 +623,8 @@ def _label(e):
 
 A_FAIRE = [_label(e) for e in ECHEANCES]  # lu par build_page.py
 # Chantiers fermés, pour ne pas les rouvrir sans nouvelles données :
+# - 23/12, banc d'essai paris : aucun avantage visible. Vainqueur z 0,15 (176 matchs), props z 0,46 (1 399 lignes, -72,9 unités).
+#   Échéance close ; compute_paris continue et n'apparaît dans les verdicts que s'il devient concluant.
 # - 14/12, rythme : depuis le 05/12 (sans la baisse petit total), joueurs sans props des matchs rapides -0,12 écart-type
 #   (79) contre -0,27 pour les lents (80), z +0,85 ; tous joueurs z +0,39. L'écart du 24/11 au 04/12 (z -3,86) a disparu
 #   avec le retrait d'ADJ_LOW_TOTAL. pace_slope gardé, échéance close.
