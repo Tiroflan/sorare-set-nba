@@ -96,13 +96,16 @@ def main() -> None:
     print(f"{len(cards)} cartes, {len(slugs)} joueurs distincts")
     # Fiches joueurs (étoiles, blessures Sorare, projection Sorare) : relues en entier toutes les
     # 6 h ; entre-temps, seuls les nouveaux joueurs (packs ouverts) sont lus. Gagne ~3 min par passage.
+    # L'âge est noté dans chaque fiche (readAt) : la date du fichier ne vaut rien, il est réécrit à
+    # chaque passage (étoiles figées du 21 au 23/12 à cause de ça).
     pf = DATA / "players.json"
     known = {}
-    if pf.exists() and time.time() - pf.stat().st_mtime < PLAYERS_MAX_AGE_H * 3600:
-        known = {p["slug"]: p for p in json.loads(pf.read_text(encoding="utf-8"))}
+    if pf.exists():
+        limit = time.time() - PLAYERS_MAX_AGE_H * 3600
+        known = {p["slug"]: p for p in json.loads(pf.read_text(encoding="utf-8")) if p.get("readAt", 0) > limit}
     todo = [s_ for s_ in slugs if s_ not in known or "l10" not in known[s_]]  # l10 ajouté le 20/11
     print(f"{len(todo)} fiches joueurs à lire ({len(slugs) - len(todo)} déjà à jour)")
-    fresh = {p["slug"]: p for p in fetch_players(todo)} if todo else {}
+    fresh = {p["slug"]: {**p, "readAt": time.time()} for p in fetch_players(todo)} if todo else {}
     players = [fresh.get(s_) or known[s_] for s_ in slugs if s_ in fresh or s_ in known]  # les fiches neuves d'abord
     (DATA / "players.json").write_text(json.dumps(players, indent=1, ensure_ascii=False), encoding="utf-8")
     print("OK : data/gallery.json et data/players.json")
