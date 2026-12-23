@@ -1,0 +1,126 @@
+{
+ "night": "2026-12-25",
+ "players": {},
+ "teams": null,
+ "games": {
+  "SAS@NYK": {
+   "tip": "2026-12-25T17:00Z",
+   "odds": {
+    "spread_home": 3.5,
+    "total": 214.5,
+    "book": "Bovada",
+    "recorded": "2026-12-23T12:46Z"
+   },
+   "est": {
+    "spread_home": 3.7,
+    "total": 215.4,
+    "book": "estimation (matchs joués)",
+    "recorded": "2026-12-23T12:46Z"
+   }
+  },
+  "MIA@BOS": {
+   "tip": "2026-12-25T19:30Z",
+   "odds": {
+    "spread_home": -6.5,
+    "total": 226.5,
+    "book": "Bovada",
+    "recorded": "2026-12-23T12:46Z"
+   },
+   "est": {
+    "spread_home": -6.1,
+    "total": 225.8,
+    "book": "estimation (matchs joués)",
+    "recorded": "2026-12-23T12:46Z"
+   }
+  },
+  "PHI@LAL": {
+   "tip": "2026-12-25T22:00Z",
+   "odds": {
+    "spread_home": -7.5,
+    "total": 226.5,
+    "book": "Bovada",
+    "recorded": "2026-12-23T12:46Z"
+   },
+   "est": {
+    "spread_home": -6.1,
+    "total": 226.2,
+    "book": "estimation (matchs joués)",
+    "recorded": "2026-12-23T12:46Z"
+   }
+  },
+  "OKC@MIN": {
+   "tip": "2026-12-26T01:00Z",
+   "odds": {
+    "spread_home": -3.5,
+    "total": 226.5,
+    "book": "Bovada",
+    "recorded": "2026-12-23T12:46Z"
+   },
+   "est": {
+    "spread_home": -4.8,
+    "total": 224.5,
+    "book": "estimation (matchs joués)",
+    "recorded": "2026-12-23T12:46Z"
+   }
+  },
+  "DEN@GSW": {
+   "tip": "2026-12-26T03:30Z",
+   "odds": {
+    "spread_home": 1.5,
+    "total": 234.5,
+    "book": "Bovada",
+    "recorded": "2026-12-23T12:46Z"
+   },
+   "est": {
+    "spread_home": -0.7,
+    "total": 230.3,
+    "book": "estimation (matchs joués)",
+    "recorded": "2026-12-23T12:46Z"
+   }
+  }
+ },
+ "absences": {
+  "SAS": [
+   "Jayden Quaintance",
+   "De'Aaron Fox",
+   "Keldon Johnson"
+  ],
+  "NYK": [
+   "Miles McBride",
+   "Landry Shamet",
+   "Mohamed Diawara",
+   "Jordan Clarkson"
+  ],
+  "PHI": [
+   "LeBron James",
+   "Joel Embiid",
+   "Ariel Hukporti"
+  ],
+  "OKC": [
+   "Jaylin Williams",
+   "Alex Caruso",
+   "Ajay Mitchell",
+   "Jalen Williams",
+   "Thomas Sorber",
+   "Cason Wallace",
+   "Chet Holmgren"
+  ],
+  "MIN": [
+   "Anthony Edwards",
+   "Donte DiVincenzo",
+   "Joan Beringer"
+  ],
+  "DEN": [
+   "Trevon Brazile"
+  ],
+  "GSW": [
+   "De'Anthony Melton",
+   "Al Horford",
+   "Draymond Green",
+   "Stephen Curry",
+   "Moses Moody",
+   "Jimmy Butler III",
+   "Kristaps Porzingis"
+  ]
+ }
+}
