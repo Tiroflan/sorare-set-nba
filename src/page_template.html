@@ -287,7 +287,7 @@ const TAGS = [
   ["joue", "joue 60 %",
    "Probabilité qu'il joue. On prend la première source disponible : 1. le % de RotoWire le soir même (titulaires et incertains) ; 2. le statut RotoWire sans % (Prob 85 %, Ques 50 %, Doubt 20 %, Out 0 %) ; 3. ESPN : Out 0 %, Day-To-Day 60 % ; 4. Sorare : OUT 0 % ; 5. fin de banc : part de ses 10 derniers matchs où il est entré ; 6. sinon 97 % tant que RotoWire n'a pas publié la compo de son équipe (3 % de forfaits tardifs mesurés sur nos bilans), puis 100 %. Le tag « joue 97 % » disparaît donc quand la compo RotoWire de l'équipe tombe. Dans le reste des simulations, il marque 0 point. Sa fiche dit quelle source a servi."],
   ["carte", "carte +10 %",
-   "Bonus de ta carte (Shiny +5 %, Holo +10 %, variante +15 %), déjà appliqué au score affiché. Ne pas surpondérer : 40 pts à 0 % valent mieux que 30 pts à +15 %."],
+   "Bonus de ta carte (Shiny +5 %, Holo +10 %, Shiny spéciale +15 %, Holo spéciale +20 %), déjà appliqué au score affiché. Ne pas surpondérer : 40 pts à 0 % valent mieux que 30 pts à +15 %."],
   ["outsider", "outsider +4 %",
    "Son équipe est outsider de 8 pts ou plus : projection montée de 4 %. Sur nos nuits du 12 au 23/11, ces joueurs faisaient mieux que prévu (+1,8 pt), sans doute parce que les titulaires de l'équipe menée restent sur le terrain ; moitié de l'effet appliquée, vérifiée chaque matin."],
   ["élan props", "élan props +7 %",
@@ -1032,7 +1032,7 @@ function renderMethod() {
         <tr><td>Spread et total des matchs</td><td>Pinnacle, sinon Bovada, ESPN, RotoWire</td></tr>
         <tr><td>Props points, rebonds, passes, 3 pts</td><td>Bovada, sinon Pinnacle</td></tr>
         <tr><td>Interceptions, contres, balles perdues</td><td>historique du joueur (10 derniers matchs)</td></tr>
-        <tr><td>Bonus des cartes</td><td>ta galerie + barème confirmé (Shiny 5 %, Holo 10 %, variante 15 %)</td></tr>
+        <tr><td>Bonus des cartes</td><td>ta galerie + barème confirmé (Shiny 5 %, Holo 10 %, Shiny spéciale 15 %, Holo spéciale 20 %)</td></tr>
       </table></div>
     <div class="card"><b>Comment un score est estimé</b>
       <div class="small">1. Chaque stat est estimée : par les cotes des bookmakers (Bovada, sinon Pinnacle) quand elles existent, sinon par la production

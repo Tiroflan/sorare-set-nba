@@ -31,12 +31,14 @@ TOP_K = 300
 
 
 # L'API publique renvoie power = 1.000 pour les cartes Set : barème confirmé
-# dans l'appli (Shiny +5 %, Holo +10 %, variante Shiny +15 %).
+# dans l'appli (Shiny +5 %, Holo +10 %, variante Shiny +15 %, variantes Holo +20 %).
 EDITION_BONUS = {
     "standard_base": 0.0,
     "shiny_base": 0.05,
     "holo_base": 0.10,
     "shiny_variant_1": 0.15,
+    "holo_variant_1": 0.20,  # lu dans l'appli par Romain le 23/12 (McCain, Miller, Randle, Payton II)
+    "holo_variant_2": 0.20,  # idem (Scottie Barnes)
 }
 # Joueurs gardés par niveau d'étoiles avant l'énumération des équipes.
 KEEP_PER_STAR_LEVEL = 7
