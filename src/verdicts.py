@@ -453,7 +453,7 @@ def compute():
             "report", "Quand un titulaire vient de se blesser, ses coéquipiers sans props font-ils mieux que prévu ?",
             f"{st.mean(d):+.1f} pts au-dessus de leur projection ({len(d)} joueurs, absences suivies depuis le 18/11)",
             z, len(d), len(d) / max(1, len({b['night'] for b, j in nights if j.get('absences')})),
-            "coder le report : ajouter des minutes aux coéquipiers sans props (mesuré le 23/11 : +4,5 min en moyenne)"
+            "rien à coder : ajouter des minutes à ces joueurs a été testé le 24/12 et dégrade l'erreur moyenne hors échantillon (voir CONNAISSANCES.md)"
             if z > 0 else "rien à faire : l'historique récent suffit"))
     # Banc d'essai face aux paris : affiché seulement une fois concluant (python src/verdicts.py --paris pour tout voir).
     out += [it for it in compute_paris(nights) if it["verdict"] == "on peut conclure"]
@@ -637,9 +637,6 @@ ECHEANCES = [
      "contexte": "rejeu du 23/12 : +3,5 pts au-dessus de leur projection (97 cas, z 2,7), même sens dans les deux moitiés du set. "
                  "Trouvé en fouillant une vingtaine de familles : rien d'établi",
      "analyse": "si tranché : relever leur projection de la moitié de l'écart après test hors échantillon ; le 01/02 sans conclusion, clore"},
-    {"date": None, "verdict": "report", "sujet": "Report de minutes après une blessure",
-     "contexte": "mesuré le 23/11 : +4,5 min pour les coéquipiers sans props d'un titulaire qui vient de se blesser",
-     "analyse": "coder le report de minutes"},
 ]
 
 
@@ -666,6 +663,10 @@ def _label(e):
 
 A_FAIRE = [_label(e) for e in ECHEANCES]  # lu par build_page.py
 # Chantiers fermés, pour ne pas les rouvrir sans nouvelles données :
+# - 24/12, report de minutes après une blessure : effet conclu (z 2,61, +1,5 pt et +1,6 min, 338 joueurs), mais la correction
+#   écrite (ajouter des minutes) dégrade l'erreur moyenne hors échantillon : +1,8 min appris avant le 01/12, 7,42 -> 7,74 depuis
+#   (211 joueurs non promus, z -3,3) ; écart quadratique 9,99 -> 9,94 (z 0,5). La moyenne est tirée par quelques grosses
+#   soirées, la médiane est à -0,7 pt. Non codé, échéance close ; le verdict reste suivi. Détail dans CONNAISSANCES.md.
 # - 23/12, banc d'essai paris : aucun avantage visible. Vainqueur z 0,15 (176 matchs), props z 0,46 (1 399 lignes, -72,9 unités).
 #   Échéance close ; compute_paris continue et n'apparaît dans les verdicts que s'il devient concluant.
 # - 14/12, rythme : depuis le 05/12 (sans la baisse petit total), joueurs sans props des matchs rapides -0,12 écart-type
