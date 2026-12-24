@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-24",
+  "type": "echeance",
+  "titre": "Report de minutes après blessure : rien à coder",
+  "texte": "Quand un titulaire vient de se blesser, ses coéquipiers sans props font +1,5 pt et +1,6 min de plus que prévu (338 joueurs, z 2,61). Mais ajouter des minutes à tous dégrade l'erreur moyenne sur les nuits nouvelles (7,42 à 7,74 pts) : quelques-uns explosent, la plupart ne bougent pas. Échéance close, l'effet reste suivi.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "etabli",
+  "titre": "Fourchette un peu trop étroite",
+  "texte": "Depuis le 30/11, 66 % des joueurs tombent dans leur fourchette ±1 écart-type, pour 68 % attendus (2 902 joueurs, z -2,84). La passe du lundi 28/12 relancera calib_check.py et ne corrigera que si le test hors échantillon suit.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
   "date": "2026-12-23",
   "type": "echeance",
   "titre": "Banc d'essai paris : aucun avantage visible",
