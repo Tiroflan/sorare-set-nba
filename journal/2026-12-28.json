@@ -7,15 +7,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 11.81,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 11.78,
    "sd": 7.64,
-   "raw": 11.81,
-   "hist": 11.81,
+   "raw": 11.78,
+   "hist": 11.78,
    "usesProps": false,
    "estMin": 17.6,
    "sdMin": 4.2,
@@ -23,11 +23,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
-   "blow": 1.019,
+   "pace": 1.015,
+   "blow": 1.018,
    "reasons": [],
    "upside": 0.326,
-   "sorare": 10.4,
+   "sorare": 10.39,
    "comps": {
     "pts": 5.8,
     "tpm": 0.86,
@@ -38,10 +38,10 @@
     "tov": 0.86
    },
    "histComps": {
-    "pts": 6.01,
+    "pts": 5.99,
     "tpm": 0.89,
-    "reb": 3.22,
-    "ast": 0.78,
+    "reb": 3.21,
+    "ast": 0.77,
     "stl": 0.56,
     "blk": 0.0,
     "tov": 0.89
@@ -53,15 +53,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 17.96,
-   "sd": 8.55,
-   "raw": 17.1,
-   "hist": 15.3,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 18.06,
+   "sd": 8.61,
+   "raw": 17.2,
+   "hist": 15.29,
    "usesProps": true,
    "estMin": 28.2,
    "sdMin": 6.8,
@@ -69,16 +69,16 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.989,
    "reasons": [
-    "props +17% vs historique"
+    "props +18% vs historique"
    ],
    "upside": 0.217,
-   "sorare": 19.82,
+   "sorare": 19.8,
    "comps": {
-    "pts": 8.06,
-    "tpm": 1.1,
+    "pts": 8.07,
+    "tpm": 1.15,
     "reb": 5.3,
     "ast": 0.47,
     "stl": 0.59,
@@ -86,7 +86,7 @@
     "tov": 0.71
    },
    "histComps": {
-    "pts": 5.08,
+    "pts": 5.07,
     "tpm": 0.35,
     "reb": 6.26,
     "ast": 0.47,
@@ -116,9 +116,9 @@
      ],
      [
       9.5,
-      0.384,
-      "+145",
-      "-190"
+      0.391,
+      "+140",
+      "-185"
      ],
      [
       10.5,
@@ -130,9 +130,9 @@
     "tpm": [
      [
       0.5,
-      0.66,
-      "-240",
-      "+175"
+      0.665,
+      "-245",
+      "+180"
      ],
      [
       1.5,
@@ -169,16 +169,16 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 22.8,
-   "sd": 17.41,
-   "raw": 22.8,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 16.0,
+   "sd": 8.46,
+   "raw": 16.0,
    "hist": 22.8,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 24,
    "sdMin": 5.8,
    "role": "milieu",
@@ -187,13 +187,15 @@
    "b2b": false,
    "pace": 1.034,
    "blow": 0.98,
-   "reasons": [],
-   "upside": 0.267,
+   "reasons": [
+    "props -30% vs historique"
+   ],
+   "upside": 0.242,
    "sorare": 13.65,
    "comps": {
-    "pts": 9.77,
-    "tpm": 2.08,
-    "reb": 6.55,
+    "pts": 6.82,
+    "tpm": 1.35,
+    "reb": 4.25,
     "ast": 2.08,
     "stl": 0.73,
     "blk": 0.1,
@@ -207,6 +209,56 @@
     "stl": 0.74,
     "blk": 0.1,
     "tov": 1.47
+   },
+   "lines": {
+    "pts": [
+     [
+      5.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      6.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      7.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      8.5,
+      0.367,
+      "+155",
+      "-210"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.391,
+      "+140",
+      "-185"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      4.5,
+      0.437,
+      "+115",
+      "-150"
+     ]
+    ]
    }
   },
   "bryce-mcgowens-20021108": {
@@ -215,15 +267,15 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 13.2,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 13.23,
    "sd": 10.58,
-   "raw": 12.57,
-   "hist": 13.2,
+   "raw": 12.6,
+   "hist": 13.23,
    "usesProps": false,
    "estMin": 17.8,
    "sdMin": 7.6,
@@ -231,7 +283,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.989,
    "reasons": [],
    "upside": 0.298,
@@ -246,9 +298,9 @@
     "tov": 1.1
    },
    "histComps": {
-    "pts": 7.32,
-    "tpm": 0.98,
-    "reb": 1.81,
+    "pts": 7.33,
+    "tpm": 0.99,
+    "reb": 1.82,
     "ast": 1.24,
     "stl": 0.65,
     "blk": 0.17,
@@ -261,11 +313,11 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.216,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
    "exp": 6.49,
    "sd": 3.45,
    "raw": 6.49,
@@ -309,15 +361,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 27.61,
-   "sd": 11.42,
-   "raw": 26.3,
-   "hist": 28.65,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 25.09,
+   "sd": 10.34,
+   "raw": 23.9,
+   "hist": 28.74,
    "usesProps": true,
    "estMin": 29.4,
    "sdMin": 4.3,
@@ -325,46 +377,110 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.972,
    "reasons": [
-    "props -4% vs historique"
+    "props -13% vs historique"
    ],
    "upside": 0.187,
    "sorare": 24.95,
    "comps": {
-    "pts": 10.73,
-    "tpm": 2.55,
-    "reb": 4.69,
-    "ast": 4.47,
+    "pts": 10.91,
+    "tpm": 2.45,
+    "reb": 3.3,
+    "ast": 3.9,
     "stl": 1.28,
     "blk": 0.21,
     "tov": 1.81
    },
    "histComps": {
-    "pts": 11.68,
-    "tpm": 2.63,
-    "reb": 4.64,
-    "ast": 4.42,
+    "pts": 11.72,
+    "tpm": 2.64,
+    "reb": 4.65,
+    "ast": 4.43,
     "stl": 1.27,
     "blk": 0.21,
-    "tov": 1.79
+    "tov": 1.8
    },
    "lines": {
     "pts": [
      [
+      8.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      9.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
       10.5,
-      0.523,
-      "-127",
-      "-104"
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      11.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      12.5,
+      0.391,
+      "+140",
+      "-185"
+     ],
+     [
+      13.5,
+      0.335,
+      "+180",
+      "-245"
      ]
     ],
     "tpm": [
      [
+      1.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
       2.5,
-      0.468,
-      "100",
-      "-132"
+      0.446,
+      "+110",
+      "-145"
+     ]
+    ],
+    "reb": [
+     [
+      2.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      3.5,
+      0.437,
+      "+115",
+      "-150"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      4.5,
+      0.367,
+      "+155",
+      "-210"
      ]
     ]
    }
@@ -375,23 +491,23 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 40.53,
-   "sd": 14.32,
-   "raw": 38.6,
-   "hist": 44.86,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 40.21,
+   "sd": 14.22,
+   "raw": 38.3,
+   "hist": 44.81,
    "usesProps": true,
    "estMin": 29.8,
    "sdMin": 5.1,
    "role": "milieu",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.989,
    "reasons": [
     "props -10% vs historique"
@@ -399,20 +515,20 @@
    "upside": 0.172,
    "sorare": 32.89,
    "comps": {
-    "pts": 14.45,
-    "tpm": 0.75,
-    "reb": 6.55,
+    "pts": 14.08,
+    "tpm": 0.78,
+    "reb": 6.6,
     "ast": 2.55,
     "stl": 3.22,
     "blk": 2.0,
     "tov": 2.0
    },
    "histComps": {
-    "pts": 16.66,
+    "pts": 16.64,
     "tpm": 0.78,
-    "reb": 7.49,
-    "ast": 3.02,
-    "stl": 3.24,
+    "reb": 7.48,
+    "ast": 3.01,
+    "stl": 3.23,
     "blk": 2.01,
     "tov": 2.01
    },
@@ -420,73 +536,65 @@
     "pts": [
      [
       11.5,
-      0.677,
-      "-260",
-      "+190"
+      0.66,
+      "-240",
+      "+175"
      ],
      [
       12.5,
-      0.616,
-      "-190",
-      "+145"
+      0.592,
+      "-170",
+      "+130"
      ],
      [
       13.5,
-      0.554,
-      "-145",
-      "+110"
-     ],
-     [
-      14.5,
-      0.49,
-      "-110",
-      "-120"
-     ],
-     [
-      15.5,
-      0.437,
-      "+115",
-      "-150"
-     ],
-     [
-      16.5,
-      0.375,
-      "+150",
-      "-200"
-     ],
-     [
-      17.5,
-      0.329,
-      "+185",
-      "-250"
-     ]
-    ],
-    "tpm": [
-     [
-      0.5,
       0.531,
       "-130",
       "EVEN"
+     ],
+     [
+      14.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      15.5,
+      0.408,
+      "+130",
+      "-170"
+     ],
+     [
+      16.5,
+      0.36,
+      "+160",
+      "-215"
+     ],
+     [
+      17.5,
+      0.308,
+      "+205",
+      "-280"
      ]
     ],
     "reb": [
      [
       5.5,
-      0.616,
-      "-190",
-      "+145"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       6.5,
-      0.48,
-      "-105",
-      "-125"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       7.5,
-      0.354,
-      "+165",
-      "-220"
+      0.367,
+      "+155",
+      "-210"
      ]
     ],
     "ast": [
@@ -505,44 +613,44 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.388,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 9.54,
-   "sd": 7.95,
-   "raw": 9.54,
-   "hist": 9.54,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 12.56,
+   "sd": 8.89,
+   "raw": 12.56,
+   "hist": 12.56,
    "usesProps": false,
-   "estMin": 13,
+   "estMin": 17,
    "sdMin": 9.9,
    "role": "remplaçant",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 0.985,
-   "blow": 1.019,
+   "pace": 0.987,
+   "blow": 1.018,
    "reasons": [
-    "banc, joue 39% des matchs"
+    "PROMU titulaire"
    ],
-   "upside": 0.335,
-   "sorare": 2.94,
+   "upside": 0.311,
+   "sorare": 2.95,
    "comps": {
-    "pts": 1.5,
+    "pts": 1.96,
     "tpm": 0.0,
-    "reb": 4.75,
-    "ast": 0.5,
-    "stl": 0.5,
+    "reb": 6.21,
+    "ast": 0.65,
+    "stl": 0.65,
     "blk": 0.0,
     "tov": 0.0
    },
    "histComps": {
-    "pts": 1.51,
+    "pts": 1.97,
     "tpm": 0.0,
-    "reb": 4.77,
-    "ast": 0.5,
-    "stl": 0.5,
+    "reb": 6.24,
+    "ast": 0.65,
+    "stl": 0.65,
     "blk": 0.0,
     "tov": 0.0
    }
@@ -553,62 +661,85 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 20.5,
-   "sd": 10.14,
-   "raw": 20.5,
-   "hist": 17.96,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 20.4,
+   "sd": 9.97,
+   "raw": 20.4,
+   "hist": 20.73,
    "usesProps": true,
-   "estMin": 26.4,
+   "estMin": 30.3,
    "sdMin": 5.3,
    "role": "milieu",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.982,
    "reasons": [
-    "props +14% vs historique"
+    "PROMU titulaire",
+    "props -2% vs historique"
    ],
-   "upside": 0.26,
-   "sorare": 27.32,
+   "upside": 0.266,
+   "sorare": 27.39,
    "comps": {
-    "pts": 13.64,
-    "tpm": 1.1,
-    "reb": 3.45,
-    "ast": 3.08,
-    "stl": 0.99,
+    "pts": 12.74,
+    "tpm": 0.99,
+    "reb": 3.97,
+    "ast": 3.54,
+    "stl": 1.13,
     "blk": 0.0,
-    "tov": 2.96
+    "tov": 3.4
    },
    "histComps": {
-    "pts": 11.33,
-    "tpm": 0.86,
-    "reb": 3.44,
-    "ast": 3.07,
-    "stl": 0.99,
+    "pts": 13.06,
+    "tpm": 0.99,
+    "reb": 3.98,
+    "ast": 3.54,
+    "stl": 1.13,
     "blk": 0.0,
-    "tov": 2.95
+    "tov": 3.4
    },
    "lines": {
     "pts": [
      [
-      13.5,
-      0.514,
-      "-122",
-      "-108"
-     ]
-    ],
-    "tpm": [
+      10.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
      [
-      0.5,
-      0.668,
-      "-250",
-      "182"
+      11.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      12.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      13.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      14.5,
+      0.391,
+      "+140",
+      "-185"
+     ],
+     [
+      15.5,
+      0.335,
+      "+180",
+      "-245"
      ]
     ]
    }
@@ -619,15 +750,15 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 21.5,
-   "sd": 8.41,
+   "sd": 8.38,
    "raw": 21.5,
-   "hist": 20.07,
+   "hist": 20.12,
    "usesProps": true,
    "estMin": 19.4,
    "sdMin": 4.9,
@@ -635,7 +766,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.989,
    "reasons": [
     "props +7% vs historique"
@@ -652,12 +783,12 @@
     "tov": 1.56
    },
    "histComps": {
-    "pts": 7.52,
+    "pts": 7.54,
     "tpm": 0.09,
-    "reb": 5.47,
+    "reb": 5.48,
     "ast": 2.06,
-    "stl": 0.98,
-    "blk": 0.98,
+    "stl": 0.99,
+    "blk": 0.99,
     "tov": 1.52
    },
    "lines": {
@@ -735,32 +866,34 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 35.78,
-   "sd": 17.04,
-   "raw": 35.78,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 33.3,
+   "sd": 10.99,
+   "raw": 33.3,
    "hist": 35.78,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 31.4,
    "sdMin": 4.5,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
    "pace": 1.034,
    "blow": 0.969,
-   "reasons": [],
-   "upside": 0.241,
+   "reasons": [
+    "props -7% vs historique"
+   ],
+   "upside": 0.17,
    "sorare": 29.34,
    "comps": {
-    "pts": 16.57,
-    "tpm": 2.6,
-    "reb": 4.14,
-    "ast": 5.01,
+    "pts": 14.62,
+    "tpm": 2.45,
+    "reb": 3.85,
+    "ast": 5.15,
     "stl": 1.25,
     "blk": 0.77,
     "tov": 1.06
@@ -773,6 +906,94 @@
     "stl": 1.25,
     "blk": 0.77,
     "tov": 1.06
+   },
+   "lines": {
+    "pts": [
+     [
+      11.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      12.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      13.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      14.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      15.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      16.5,
+      0.391,
+      "+140",
+      "-185"
+     ],
+     [
+      17.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      2.5,
+      0.446,
+      "+110",
+      "-145"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      4.5,
+      0.354,
+      "+165",
+      "-220"
+     ]
+    ],
+    "ast": [
+     [
+      4.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      5.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ]
    }
   },
   "devin-booker-19961030": {
@@ -781,70 +1002,90 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 4.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 42.5,
-   "sd": 14.79,
-   "raw": 42.5,
-   "hist": 41.81,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 41.3,
+   "sd": 14.32,
+   "raw": 41.3,
+   "hist": 41.95,
    "usesProps": true,
    "estMin": 36,
    "sdMin": 3.1,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.972,
    "reasons": [
-    "props +2% vs historique"
+    "props -2% vs historique"
    ],
    "upside": 0.186,
-   "sorare": 41.5,
+   "sorare": 41.6,
    "comps": {
-    "pts": 30.45,
-    "tpm": 2.4,
+    "pts": 30.04,
+    "tpm": 2.49,
     "reb": 3.49,
-    "ast": 4.95,
+    "ast": 4.39,
     "stl": 0.9,
     "blk": 0.1,
     "tov": 2.49
    },
    "histComps": {
-    "pts": 30.65,
-    "tpm": 2.46,
-    "reb": 3.45,
-    "ast": 4.34,
+    "pts": 30.76,
+    "tpm": 2.47,
+    "reb": 3.46,
+    "ast": 4.35,
     "stl": 0.89,
     "blk": 0.1,
-    "tov": 2.46
+    "tov": 2.47
    },
    "lines": {
     "pts": [
      [
+      26.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      27.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      28.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      29.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
       30.5,
-      0.498,
-      "-114",
-      "-116"
-     ]
-    ],
-    "tpm": [
+      0.48,
+      "-105",
+      "-125"
+     ],
      [
-      2.5,
+      31.5,
       0.437,
-      "114",
-      "-152"
-     ]
-    ],
-    "ast": [
+      "+115",
+      "-150"
+     ],
      [
-      4.5,
-      0.555,
-      "-146",
-      "110"
+      32.5,
+      0.398,
+      "+135",
+      "-180"
      ]
     ]
    }
@@ -855,15 +1096,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.0,
-   "pctSrc": "ESPN : Out. Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports.",
-   "exp": 26.88,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 26.97,
    "sd": 15.65,
-   "raw": 25.6,
-   "hist": 26.88,
+   "raw": 25.69,
+   "hist": 26.97,
    "usesProps": false,
    "estMin": 28.4,
    "sdMin": 7.4,
@@ -871,10 +1112,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.972,
    "reasons": [
-    "ESPN Out"
+    "RotoWire Out"
    ],
    "upside": 0.205,
    "sorare": 27.12,
@@ -888,13 +1129,13 @@
     "tov": 1.74
    },
    "histComps": {
-    "pts": 20.41,
+    "pts": 20.48,
     "tpm": 2.02,
-    "reb": 2.49,
-    "ast": 1.53,
-    "stl": 0.47,
+    "reb": 2.5,
+    "ast": 1.54,
+    "stl": 0.48,
     "blk": 0.0,
-    "tov": 1.72
+    "tov": 1.73
    }
   },
   "herbert-jones-19981006": {
@@ -903,15 +1144,15 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 7.73,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 7.74,
    "sd": 6.53,
-   "raw": 7.73,
-   "hist": 7.73,
+   "raw": 7.74,
+   "hist": 7.74,
    "usesProps": false,
    "estMin": 16.2,
    "sdMin": 6.3,
@@ -919,8 +1160,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
-   "blow": 1.019,
+   "pace": 0.987,
+   "blow": 1.018,
    "reasons": [],
    "upside": 0.29,
    "sorare": 13.9,
@@ -936,7 +1177,7 @@
    "histComps": {
     "pts": 3.02,
     "tpm": 0.57,
-    "reb": 1.3,
+    "reb": 1.31,
     "ast": 0.57,
     "stl": 0.9,
     "blk": 0.24,
@@ -949,11 +1190,11 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.904,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
    "exp": 10.61,
    "sd": 9.03,
    "raw": 10.1,
@@ -997,43 +1238,43 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 37.1,
-   "sd": 13.52,
-   "raw": 37.1,
-   "hist": 33.43,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 36.9,
+   "sd": 13.46,
+   "raw": 36.9,
+   "hist": 33.41,
    "usesProps": true,
    "estMin": 32.2,
    "sdMin": 4.4,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.985,
    "reasons": [
-    "props +11% vs historique"
+    "props +10% vs historique"
    ],
    "upside": 0.176,
-   "sorare": 36.05,
+   "sorare": 36.04,
    "comps": {
-    "pts": 20.52,
+    "pts": 20.32,
     "tpm": 2.9,
     "reb": 3.85,
-    "ast": 7.05,
+    "ast": 7.1,
     "stl": 0.89,
     "blk": 0.0,
     "tov": 2.09
    },
    "histComps": {
-    "pts": 17.81,
+    "pts": 17.79,
     "tpm": 1.99,
     "reb": 3.98,
-    "ast": 6.87,
+    "ast": 6.86,
     "stl": 0.89,
     "blk": 0.0,
     "tov": 2.09
@@ -1041,46 +1282,46 @@
    "lines": {
     "pts": [
      [
+      16.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
       17.5,
-      0.653,
-      "-230",
-      "+170"
+      0.646,
+      "-220",
+      "+165"
      ],
      [
       18.5,
-      0.602,
-      "-180",
-      "+135"
+      0.592,
+      "-170",
+      "+130"
      ],
      [
       19.5,
-      0.554,
-      "-145",
-      "+110"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       20.5,
-      0.5,
-      "-115",
-      "-115"
+      0.49,
+      "-110",
+      "-120"
      ],
      [
       21.5,
-      0.446,
-      "+110",
-      "-145"
+      0.437,
+      "+115",
+      "-150"
      ],
      [
       22.5,
-      0.398,
-      "+135",
-      "-180"
-     ],
-     [
-      23.5,
-      0.354,
-      "+165",
-      "-220"
+      0.391,
+      "+140",
+      "-185"
      ]
     ],
     "tpm": [
@@ -1114,21 +1355,21 @@
     "ast": [
      [
       5.5,
-      0.692,
-      "-280",
-      "+205"
+      0.702,
+      "-295",
+      "+215"
      ],
      [
       6.5,
-      0.554,
-      "-145",
-      "+110"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       7.5,
-      0.417,
-      "+125",
-      "-165"
+      0.425,
+      "+120",
+      "-160"
      ]
     ]
    }
@@ -1139,42 +1380,42 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.15,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 27.48,
-   "sd": 10.13,
-   "raw": 23.9,
-   "hist": 28.55,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 27.02,
+   "sd": 9.97,
+   "raw": 23.5,
+   "hist": 28.53,
    "usesProps": true,
    "estMin": 27,
    "sdMin": 5.4,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.985,
    "reasons": [
-    "props -4% vs historique"
+    "props -5% vs historique"
    ],
    "upside": 0.166,
-   "sorare": 26.52,
+   "sorare": 26.51,
    "comps": {
-    "pts": 10.91,
+    "pts": 10.74,
     "tpm": 0.0,
-    "reb": 7.35,
+    "reb": 7.2,
     "ast": 1.35,
     "stl": 0.87,
     "blk": 1.16,
     "tov": 1.93
    },
    "histComps": {
-    "pts": 11.77,
+    "pts": 11.76,
     "tpm": 0.0,
-    "reb": 7.34,
+    "reb": 7.33,
     "ast": 1.35,
     "stl": 0.87,
     "blk": 1.16,
@@ -1184,59 +1425,59 @@
     "pts": [
      [
       8.5,
-      0.665,
-      "-245",
-      "+180"
+      0.653,
+      "-230",
+      "+170"
      ],
      [
       9.5,
-      0.592,
-      "-170",
-      "+130"
-     ],
-     [
-      10.5,
-      0.52,
-      "-125",
-      "-105"
-     ],
-     [
-      11.5,
-      0.459,
-      "+105",
-      "-135"
-     ],
-     [
-      12.5,
-      0.391,
-      "+140",
-      "-185"
-     ],
-     [
-      13.5,
-      0.335,
-      "+180",
-      "-245"
-     ]
-    ],
-    "reb": [
-     [
-      6.5,
       0.583,
       "-165",
       "+125"
      ],
      [
-      7.5,
-      0.459,
-      "+105",
-      "-135"
+      10.5,
+      0.51,
+      "-120",
+      "-110"
      ],
      [
-      8.5,
-      0.34,
-      "+175",
-      "-240"
+      11.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      12.5,
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      13.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "reb": [
+     [
+      5.5,
+      0.702,
+      "-295",
+      "+215"
+     ],
+     [
+      6.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      7.5,
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -1247,40 +1488,40 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 23.31,
-   "sd": 10.01,
+   "sd": 10.02,
    "raw": 22.2,
-   "hist": 20.5,
+   "hist": 20.48,
    "usesProps": true,
    "estMin": 31.4,
    "sdMin": 4.3,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.985,
    "reasons": [
     "props +14% vs historique"
    ],
    "upside": 0.244,
-   "sorare": 25.54,
+   "sorare": 25.52,
    "comps": {
     "pts": 11.46,
     "tpm": 2.25,
     "reb": 3.5,
-    "ast": 1.95,
+    "ast": 1.9,
     "stl": 0.89,
     "blk": 0.1,
     "tov": 0.79
    },
    "histComps": {
-    "pts": 9.16,
+    "pts": 9.15,
     "tpm": 1.67,
     "reb": 3.45,
     "ast": 2.07,
@@ -1350,35 +1591,35 @@
     "reb": [
      [
       2.5,
-      0.653,
-      "-230",
-      "+170"
+      0.646,
+      "-220",
+      "+165"
      ],
      [
       3.5,
-      0.469,
-      "EVEN",
-      "-130"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       4.5,
-      0.308,
-      "+205",
-      "-280"
+      0.298,
+      "+215",
+      "-295"
      ]
     ],
     "ast": [
      [
       1.5,
-      0.563,
-      "-150",
-      "+115"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       2.5,
-      0.323,
-      "+190",
-      "-260"
+      0.308,
+      "+205",
+      "-280"
      ]
     ]
    }
@@ -1389,43 +1630,43 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.1,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 29.15,
-   "sd": 11.4,
-   "raw": 26.5,
-   "hist": 30.2,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 28.93,
+   "sd": 11.29,
+   "raw": 26.3,
+   "hist": 30.28,
    "usesProps": true,
    "estMin": 31.4,
    "sdMin": 4.4,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.985,
    "reasons": [
-    "props -3% vs historique"
+    "props -4% vs historique"
    ],
    "upside": 0.208,
-   "sorare": 13.9,
+   "sorare": 13.93,
    "comps": {
     "pts": 14.77,
     "tpm": 1.7,
     "reb": 3.25,
-    "ast": 3.4,
+    "ast": 3.25,
     "stl": 1.04,
     "blk": 0.41,
     "tov": 1.66
    },
    "histComps": {
-    "pts": 15.88,
-    "tpm": 1.81,
-    "reb": 3.22,
-    "ast": 3.22,
+    "pts": 15.92,
+    "tpm": 1.82,
+    "reb": 3.23,
+    "ast": 3.23,
     "stl": 1.01,
     "blk": 0.4,
     "tov": 1.61
@@ -1500,15 +1741,15 @@
     "ast": [
      [
       2.5,
-      0.646,
-      "-220",
-      "+165"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       3.5,
-      0.446,
-      "+110",
-      "-145"
+      0.417,
+      "+125",
+      "-165"
      ]
     ]
    }
@@ -1519,15 +1760,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 18.9,
-   "sd": 7.7,
-   "raw": 18.0,
-   "hist": 18.58,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 18.69,
+   "sd": 7.62,
+   "raw": 17.8,
+   "hist": 18.56,
    "usesProps": true,
    "estMin": 26.6,
    "sdMin": 5.3,
@@ -1535,27 +1776,27 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.989,
    "reasons": [
-    "props +2% vs historique"
+    "props +1% vs historique"
    ],
    "upside": 0.203,
    "sorare": 20.14,
    "comps": {
-    "pts": 7.32,
-    "tpm": 1.0,
+    "pts": 7.07,
+    "tpm": 0.95,
     "reb": 2.09,
-    "ast": 5.05,
+    "ast": 5.1,
     "stl": 0.88,
     "blk": 0.22,
     "tov": 1.87
    },
    "histComps": {
-    "pts": 7.18,
+    "pts": 7.17,
     "tpm": 0.55,
     "reb": 2.1,
-    "ast": 5.31,
+    "ast": 5.3,
     "stl": 0.88,
     "blk": 0.22,
     "tov": 1.88
@@ -1564,55 +1805,55 @@
     "pts": [
      [
       5.5,
-      0.653,
-      "-230",
-      "+170"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       6.5,
-      0.563,
-      "-150",
-      "+115"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       7.5,
-      0.48,
-      "-105",
-      "-125"
+      0.459,
+      "+105",
+      "-135"
      ],
      [
       8.5,
-      0.398,
-      "+135",
-      "-180"
+      0.384,
+      "+145",
+      "-190"
      ],
      [
       9.5,
-      0.335,
-      "+180",
-      "-245"
+      0.312,
+      "+200",
+      "-275"
      ]
     ],
     "tpm": [
      [
       0.5,
-      0.625,
-      "-200",
-      "+150"
+      0.609,
+      "-185",
+      "+140"
      ]
     ],
     "ast": [
      [
       4.5,
-      0.554,
-      "-145",
-      "+110"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       5.5,
-      0.398,
-      "+135",
-      "-180"
+      0.408,
+      "+130",
+      "-170"
      ]
     ]
    }
@@ -1623,15 +1864,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.904,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
-   "exp": 17.97,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
+   "exp": 18.03,
    "sd": 12.47,
-   "raw": 17.11,
-   "hist": 17.97,
+   "raw": 17.17,
+   "hist": 18.03,
    "usesProps": false,
    "estMin": 21.2,
    "sdMin": 9.4,
@@ -1639,13 +1880,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 1.026,
    "reasons": [
     "banc, joue 90% des matchs"
    ],
    "upside": 0.317,
-   "sorare": 9.96,
+   "sorare": 9.97,
    "comps": {
     "pts": 7.23,
     "tpm": 0.48,
@@ -1656,11 +1897,11 @@
     "tov": 1.12
    },
    "histComps": {
-    "pts": 7.54,
+    "pts": 7.57,
     "tpm": 0.5,
-    "reb": 2.18,
-    "ast": 3.18,
-    "stl": 0.83,
+    "reb": 2.19,
+    "ast": 3.19,
+    "stl": 0.84,
     "blk": 0.5,
     "tov": 1.17
    }
@@ -1671,15 +1912,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
-   "pct": 0.6,
-   "pctSrc": "ESPN : Day-To-Day, compté 60% (hypothèse). Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-   "exp": 20.69,
+   "pct": 0.5,
+   "pctSrc": "RotoWire : incertain (Ques), probabilité affichée 50%",
+   "exp": 20.66,
    "sd": 12.12,
-   "raw": 19.7,
-   "hist": 20.69,
+   "raw": 19.68,
+   "hist": 20.66,
    "usesProps": false,
    "estMin": 23.8,
    "sdMin": 3.9,
@@ -1687,11 +1928,9 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.989,
-   "reasons": [
-    "ESPN Day-To-Day"
-   ],
+   "reasons": [],
    "upside": 0.262,
    "sorare": 18.26,
    "comps": {
@@ -1704,7 +1943,7 @@
     "tov": 0.68
    },
    "histComps": {
-    "pts": 10.49,
+    "pts": 10.48,
     "tpm": 2.16,
     "reb": 4.8,
     "ast": 0.68,
@@ -1719,23 +1958,23 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 29.1,
-   "sd": 11.85,
+   "sd": 11.82,
    "raw": 29.1,
-   "hist": 29.3,
+   "hist": 29.38,
    "usesProps": true,
    "estMin": 36,
    "sdMin": 5.4,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.985,
    "reasons": [
     "props -1% vs historique"
@@ -1743,19 +1982,19 @@
    "upside": 0.198,
    "sorare": 27.42,
    "comps": {
-    "pts": 14.45,
+    "pts": 14.62,
     "tpm": 1.2,
     "reb": 3.7,
-    "ast": 5.25,
+    "ast": 5.15,
     "stl": 0.92,
     "blk": 0.69,
     "tov": 1.84
    },
    "histComps": {
-    "pts": 14.62,
-    "tpm": 1.23,
-    "reb": 4.46,
-    "ast": 4.58,
+    "pts": 14.66,
+    "tpm": 1.24,
+    "reb": 4.47,
+    "ast": 4.59,
     "stl": 0.89,
     "blk": 0.67,
     "tov": 1.79
@@ -1764,45 +2003,45 @@
     "pts": [
      [
       11.5,
-      0.677,
-      "-260",
-      "+190"
+      0.688,
+      "-275",
+      "+200"
      ],
      [
       12.5,
-      0.616,
-      "-190",
-      "+145"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       13.5,
-      0.554,
-      "-145",
-      "+110"
+      0.563,
+      "-150",
+      "+115"
      ],
      [
       14.5,
-      0.49,
-      "-110",
-      "-120"
+      0.5,
+      "-115",
+      "-115"
      ],
      [
       15.5,
-      0.437,
-      "+115",
-      "-150"
+      0.446,
+      "+110",
+      "-145"
      ],
      [
       16.5,
-      0.375,
-      "+150",
-      "-200"
+      0.391,
+      "+140",
+      "-185"
      ],
      [
       17.5,
-      0.329,
-      "+185",
-      "-250"
+      0.335,
+      "+180",
+      "-245"
      ]
     ],
     "tpm": [
@@ -1814,9 +2053,9 @@
      ],
      [
       1.5,
-      0.34,
-      "+175",
-      "-240"
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "reb": [
@@ -1842,15 +2081,15 @@
     "ast": [
      [
       4.5,
-      0.592,
-      "-170",
-      "+130"
+      0.575,
+      "-160",
+      "+120"
      ],
      [
       5.5,
-      0.437,
-      "+115",
-      "-150"
+      0.417,
+      "+125",
+      "-165"
      ]
     ]
    }
@@ -1861,15 +2100,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 22.89,
-   "sd": 9.75,
-   "raw": 21.8,
-   "hist": 23.05,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 22.57,
+   "sd": 9.58,
+   "raw": 21.5,
+   "hist": 23.13,
    "usesProps": true,
    "estMin": 24.2,
    "sdMin": 4.1,
@@ -1877,26 +2116,26 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.982,
    "reasons": [
-    "props -1% vs historique"
+    "props -2% vs historique"
    ],
    "upside": 0.193,
    "sorare": 19.42,
    "comps": {
-    "pts": 7.78,
-    "tpm": 1.8,
-    "reb": 4.5,
-    "ast": 2.28,
+    "pts": 7.7,
+    "tpm": 1.7,
+    "reb": 4.4,
+    "ast": 2.25,
     "stl": 0.93,
     "blk": 0.41,
     "tov": 0.31
    },
    "histComps": {
-    "pts": 8.15,
+    "pts": 8.18,
     "tpm": 1.76,
-    "reb": 4.33,
+    "reb": 4.35,
     "ast": 2.28,
     "stl": 0.93,
     "blk": 0.41,
@@ -1905,26 +2144,76 @@
    "lines": {
     "pts": [
      [
+      5.5,
+      0.677,
+      "-260",
+      "+190"
+     ],
+     [
+      6.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
       7.5,
-      0.528,
-      "-130",
-      "-102"
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      8.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      9.5,
+      0.36,
+      "+160",
+      "-215"
      ]
     ],
     "tpm": [
      [
       1.5,
-      0.538,
-      "-136",
-      "102"
+      0.51,
+      "-120",
+      "-110"
      ]
     ],
     "reb": [
      [
+      3.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
       4.5,
-      0.468,
-      "100",
-      "-132"
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      5.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.646,
+      "-220",
+      "+165"
+     ],
+     [
+      2.5,
+      0.398,
+      "+135",
+      "-180"
      ]
     ]
    }
@@ -1935,44 +2224,95 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 19.46,
-   "sd": 12.45,
-   "raw": 19.46,
-   "hist": 19.46,
-   "usesProps": false,
-   "estMin": 19.8,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 15.1,
+   "sd": 6.63,
+   "raw": 15.1,
+   "hist": 21.48,
+   "usesProps": true,
+   "estMin": 22,
    "sdMin": 4.3,
    "role": "remplaçant",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
    "pace": 1.034,
    "blow": 1.028,
-   "reasons": [],
-   "upside": 0.298,
+   "reasons": [
+    "PROMU titulaire",
+    "props -30% vs historique"
+   ],
+   "upside": 0.247,
    "sorare": 11.19,
    "comps": {
-    "pts": 8.71,
-    "tpm": 1.7,
-    "reb": 3.96,
-    "ast": 0.79,
-    "stl": 0.45,
-    "blk": 0.45,
-    "tov": 0.45
+    "pts": 5.69,
+    "tpm": 1.89,
+    "reb": 3.5,
+    "ast": 0.88,
+    "stl": 0.5,
+    "blk": 0.5,
+    "tov": 0.5
    },
    "histComps": {
-    "pts": 9.26,
-    "tpm": 1.81,
-    "reb": 4.21,
-    "ast": 0.84,
-    "stl": 0.48,
-    "blk": 0.48,
-    "tov": 0.48
+    "pts": 10.29,
+    "tpm": 2.01,
+    "reb": 4.68,
+    "ast": 0.94,
+    "stl": 0.53,
+    "blk": 0.53,
+    "tov": 0.53
+   },
+   "lines": {
+    "pts": [
+     [
+      4.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      5.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      6.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      7.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "reb": [
+     [
+      2.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      3.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      4.5,
+      0.308,
+      "+205",
+      "-280"
+     ]
+    ]
    }
   },
   "karlo-matkovic-20010330": {
@@ -1981,11 +2321,11 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.13,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 0 fois sur ses 10 derniers matchs, compté 13% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 0 fois sur ses 10 derniers matchs, compté 13% (recalé sur nos bilans)",
    "exp": 6.63,
    "sd": 4.7,
    "raw": 6.63,
@@ -1997,8 +2337,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
-   "blow": 1.019,
+   "pace": 0.987,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 13% des matchs"
    ],
@@ -2029,62 +2369,79 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 20.6,
-   "sd": 7.11,
-   "raw": 20.6,
-   "hist": 20.36,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 24.8,
+   "sd": 8.26,
+   "raw": 24.8,
+   "hist": 25.43,
    "usesProps": true,
-   "estMin": 23,
+   "estMin": 28.7,
    "sdMin": 4.2,
    "role": "milieu",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.982,
    "reasons": [
-    "props +1% vs historique"
+    "PROMU titulaire",
+    "props -2% vs historique"
    ],
-   "upside": 0.18,
-   "sorare": 21.72,
+   "upside": 0.169,
+   "sorare": 21.75,
    "comps": {
-    "pts": 7.74,
+    "pts": 8.58,
     "tpm": 0.0,
-    "reb": 7.05,
-    "ast": 0.89,
-    "stl": 0.49,
-    "blk": 1.18,
-    "tov": 0.99
+    "reb": 8.98,
+    "ast": 1.11,
+    "stl": 0.62,
+    "blk": 1.48,
+    "tov": 1.23
    },
    "histComps": {
-    "pts": 7.38,
+    "pts": 9.24,
     "tpm": 0.0,
-    "reb": 7.19,
-    "ast": 0.89,
-    "stl": 0.49,
-    "blk": 1.18,
-    "tov": 0.99
+    "reb": 8.99,
+    "ast": 1.11,
+    "stl": 0.62,
+    "blk": 1.48,
+    "tov": 1.23
    },
    "lines": {
     "pts": [
      [
-      7.5,
-      0.524,
-      "-128",
-      "-104"
-     ]
-    ],
-    "reb": [
-     [
       6.5,
-      0.555,
-      "-146",
-      "110"
+      0.66,
+      "-240",
+      "+175"
+     ],
+     [
+      7.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      8.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      9.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      10.5,
+      0.36,
+      "+160",
+      "-215"
      ]
     ]
    }
@@ -2095,15 +2452,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
-   "pctSrc": "ESPN : Out. Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports.",
-   "exp": 3.96,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 3.98,
    "sd": 3.81,
-   "raw": 3.96,
-   "hist": 3.96,
+   "raw": 3.98,
+   "hist": 3.98,
    "usesProps": false,
    "estMin": 5.5,
    "sdMin": 5.5,
@@ -2111,10 +2468,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 1.026,
    "reasons": [
-    "ESPN Out"
+    "RotoWire Out"
    ],
    "upside": 0.358,
    "sorare": 0.0,
@@ -2128,9 +2485,9 @@
     "tov": 0.0
    },
    "histComps": {
-    "pts": 2.61,
+    "pts": 2.62,
     "tpm": 0.0,
-    "reb": 0.78,
+    "reb": 0.79,
     "ast": 0.26,
     "stl": 0.0,
     "blk": 0.0,
@@ -2143,15 +2500,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 3.52,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
+   "exp": 3.51,
    "sd": 3.68,
-   "raw": 3.52,
-   "hist": 3.52,
+   "raw": 3.51,
+   "hist": 3.51,
    "usesProps": false,
    "estMin": 7,
    "sdMin": 3.8,
@@ -2159,8 +2516,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
-   "blow": 1.019,
+   "pace": 1.015,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 47% des matchs"
    ],
@@ -2191,11 +2548,11 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.646,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
    "exp": 17.98,
    "sd": 13.65,
    "raw": 17.12,
@@ -2239,15 +2596,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.56,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 9.31,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
+   "exp": 9.34,
    "sd": 7.43,
-   "raw": 8.87,
-   "hist": 9.31,
+   "raw": 8.9,
+   "hist": 9.34,
    "usesProps": false,
    "estMin": 15.4,
    "sdMin": 4.0,
@@ -2255,7 +2612,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 1.026,
    "reasons": [
     "banc, joue 56% des matchs"
@@ -2272,13 +2629,13 @@
     "tov": 0.54
    },
    "histComps": {
-    "pts": 4.13,
+    "pts": 4.15,
     "tpm": 0.66,
-    "reb": 1.69,
+    "reb": 1.7,
     "ast": 0.85,
     "stl": 0.66,
     "blk": 0.0,
-    "tov": 0.56
+    "tov": 0.57
    }
   },
   "malachi-smith-19991206": {
@@ -2287,15 +2644,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 8.7,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
+   "exp": 8.68,
    "sd": 5.85,
-   "raw": 8.7,
-   "hist": 8.7,
+   "raw": 8.68,
+   "hist": 8.68,
    "usesProps": false,
    "estMin": 9.4,
    "sdMin": 4.2,
@@ -2303,8 +2660,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
-   "blow": 1.019,
+   "pace": 1.015,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 73% des matchs"
    ],
@@ -2335,26 +2692,26 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.1,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
    "exp": 36.41,
-   "sd": 12.08,
+   "sd": 12.05,
    "raw": 33.1,
-   "hist": 33.51,
+   "hist": 33.6,
    "usesProps": true,
    "estMin": 30.8,
    "sdMin": 3.7,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.985,
    "reasons": [
-    "props +9% vs historique"
+    "props +8% vs historique"
    ],
    "upside": 0.158,
    "sorare": 35.31,
@@ -2362,16 +2719,16 @@
     "pts": 18.37,
     "tpm": 2.75,
     "reb": 6.45,
-    "ast": 2.1,
+    "ast": 2.15,
     "stl": 0.75,
     "blk": 0.37,
     "tov": 1.12
    },
    "histComps": {
-    "pts": 15.89,
-    "tpm": 2.27,
-    "reb": 7.08,
-    "ast": 1.81,
+    "pts": 15.93,
+    "tpm": 2.28,
+    "reb": 7.1,
+    "ast": 1.82,
     "stl": 0.73,
     "blk": 0.36,
     "tov": 1.09
@@ -2458,15 +2815,15 @@
     "ast": [
      [
       1.5,
-      0.609,
-      "-185",
-      "+140"
+      0.625,
+      "-200",
+      "+150"
      ],
      [
       2.5,
-      0.367,
-      "+155",
-      "-210"
+      0.375,
+      "+150",
+      "-200"
      ]
     ]
    }
@@ -2477,11 +2834,11 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.474,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
    "exp": 15.63,
    "sd": 10.59,
    "raw": 15.63,
@@ -2525,70 +2882,90 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.15,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 34.15,
-   "sd": 12.08,
-   "raw": 29.7,
-   "hist": 37.28,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 35.42,
+   "sd": 12.48,
+   "raw": 30.8,
+   "hist": 37.41,
    "usesProps": true,
    "estMin": 35.6,
    "sdMin": 5.0,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.972,
    "reasons": [
-    "props -8% vs historique"
+    "props -5% vs historique"
    ],
    "upside": 0.13,
-   "sorare": 32.07,
+   "sorare": 32.14,
    "comps": {
-    "pts": 16.15,
-    "tpm": 2.05,
-    "reb": 6.05,
+    "pts": 17.19,
+    "tpm": 2.34,
+    "reb": 6.01,
     "ast": 2.11,
     "stl": 1.11,
     "blk": 0.22,
     "tov": 1.56
    },
    "histComps": {
-    "pts": 19.03,
-    "tpm": 2.31,
-    "reb": 5.94,
+    "pts": 19.09,
+    "tpm": 2.32,
+    "reb": 5.96,
     "ast": 2.09,
     "stl": 1.1,
     "blk": 0.22,
-    "tov": 1.54
+    "tov": 1.55
    },
    "lines": {
     "pts": [
      [
+      14.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      15.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
       16.5,
-      0.472,
-      "-102",
-      "-130"
-     ]
-    ],
-    "tpm": [
+      0.531,
+      "-130",
+      "EVEN"
+     ],
      [
-      1.5,
-      0.608,
-      "-186",
-      "138"
-     ]
-    ],
-    "reb": [
+      17.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
      [
-      5.5,
-      0.563,
-      "-152",
-      "114"
+      18.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      19.5,
+      0.375,
+      "+150",
+      "-200"
+     ],
+     [
+      20.5,
+      0.329,
+      "+185",
+      "-250"
      ]
     ]
    }
@@ -2599,16 +2976,16 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 21.81,
-   "sd": 13.2,
-   "raw": 20.77,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 20.48,
+   "sd": 8.59,
+   "raw": 19.5,
    "hist": 21.81,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 21,
    "sdMin": 4.1,
    "role": "milieu",
@@ -2617,13 +2994,15 @@
    "b2b": false,
    "pace": 1.034,
    "blow": 0.98,
-   "reasons": [],
-   "upside": 0.247,
+   "reasons": [
+    "props -6% vs historique"
+   ],
+   "upside": 0.206,
    "sorare": 15.68,
    "comps": {
-    "pts": 5.2,
+    "pts": 4.79,
     "tpm": 0.0,
-    "reb": 7.38,
+    "reb": 6.9,
     "ast": 0.76,
     "stl": 0.85,
     "blk": 1.32,
@@ -2637,6 +3016,54 @@
     "stl": 0.86,
     "blk": 1.34,
     "tov": 0.67
+   },
+   "lines": {
+    "pts": [
+     [
+      3.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      4.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      5.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      6.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ],
+    "reb": [
+     [
+      5.5,
+      0.66,
+      "-240",
+      "+175"
+     ],
+     [
+      6.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
+      7.5,
+      0.408,
+      "+130",
+      "-170"
+     ]
+    ]
    }
   },
   "nate-bittle-20030603": {
@@ -2645,15 +3072,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
-   "exp": 12.33,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 7 fois sur ses 10 derniers matchs, compté 73% (recalé sur nos bilans)",
+   "exp": 12.3,
    "sd": 10.58,
-   "raw": 12.33,
-   "hist": 12.33,
+   "raw": 12.3,
+   "hist": 12.3,
    "usesProps": false,
    "estMin": 11.8,
    "sdMin": 6.1,
@@ -2661,8 +3088,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
-   "blow": 1.019,
+   "pace": 1.015,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 73% des matchs"
    ],
@@ -2678,7 +3105,7 @@
     "tov": 0.8
    },
    "histComps": {
-    "pts": 5.14,
+    "pts": 5.12,
     "tpm": 0.97,
     "reb": 2.08,
     "ast": 0.56,
@@ -2693,31 +3120,33 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 27.66,
-   "sd": 16.43,
-   "raw": 26.35,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 27.2,
+   "sd": 11.19,
+   "raw": 25.9,
    "hist": 27.66,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 24.8,
    "sdMin": 5.0,
    "role": "milieu",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
    "pace": 1.034,
    "blow": 0.98,
-   "reasons": [],
-   "upside": 0.264,
+   "reasons": [
+    "props -2% vs historique"
+   ],
+   "upside": 0.189,
    "sorare": 25.34,
    "comps": {
-    "pts": 12.19,
+    "pts": 11.46,
     "tpm": 0.83,
-    "reb": 7.65,
+    "reb": 8.15,
     "ast": 2.89,
     "stl": 0.41,
     "blk": 0.93,
@@ -2731,6 +3160,72 @@
     "stl": 0.42,
     "blk": 0.94,
     "tov": 2.3
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
+      9.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      10.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      11.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      12.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      13.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      14.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ],
+    "reb": [
+     [
+      6.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      7.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      8.5,
+      0.446,
+      "+110",
+      "-145"
+     ]
+    ]
    }
   },
   "oso-ighodaro-20020714": {
@@ -2739,15 +3234,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 19.21,
-   "sd": 9.02,
-   "raw": 18.3,
-   "hist": 18.13,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 19.64,
+   "sd": 9.18,
+   "raw": 18.7,
+   "hist": 18.19,
    "usesProps": true,
    "estMin": 25,
    "sdMin": 4.9,
@@ -2755,15 +3250,15 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.982,
    "reasons": [
-    "props +6% vs historique"
+    "props +8% vs historique"
    ],
    "upside": 0.253,
-   "sorare": 15.2,
+   "sorare": 15.21,
    "comps": {
-    "pts": 5.12,
+    "pts": 5.49,
     "tpm": 0.0,
     "reb": 4.91,
     "ast": 2.57,
@@ -2772,10 +3267,10 @@
     "tov": 1.45
    },
    "histComps": {
-    "pts": 4.12,
+    "pts": 4.14,
     "tpm": 0.0,
-    "reb": 4.9,
-    "ast": 2.56,
+    "reb": 4.92,
+    "ast": 2.57,
     "stl": 1.12,
     "blk": 1.0,
     "tov": 1.45
@@ -2783,10 +3278,34 @@
    "lines": {
     "pts": [
      [
+      3.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      4.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
       5.5,
-      0.462,
-      "102",
-      "-136"
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      6.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      7.5,
+      0.323,
+      "+190",
+      "-260"
      ]
     ]
    }
@@ -2797,15 +3316,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.474,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
-   "exp": 4.07,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 4 fois sur ses 10 derniers matchs, compté 47% (recalé sur nos bilans)",
+   "exp": 4.08,
    "sd": 3.13,
-   "raw": 4.07,
-   "hist": 4.07,
+   "raw": 4.08,
+   "hist": 4.08,
    "usesProps": false,
    "estMin": 4.2,
    "sdMin": 3.0,
@@ -2813,7 +3332,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 1.026,
    "reasons": [
     "banc, joue 47% des matchs"
@@ -2830,7 +3349,7 @@
     "tov": 0.2
    },
    "histComps": {
-    "pts": 1.46,
+    "pts": 1.47,
     "tpm": 0.0,
     "reb": 0.42,
     "ast": 0.42,
@@ -2845,32 +3364,34 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 28.73,
-   "sd": 18.5,
-   "raw": 27.36,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 33.81,
+   "sd": 15.08,
+   "raw": 32.2,
    "hist": 28.73,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 30,
    "sdMin": 6.0,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
    "pace": 1.034,
    "blow": 0.969,
-   "reasons": [],
-   "upside": 0.243,
+   "reasons": [
+    "props +18% vs historique"
+   ],
+   "upside": 0.199,
    "sorare": 34.46,
    "comps": {
-    "pts": 16.24,
-    "tpm": 2.58,
-    "reb": 3.73,
-    "ast": 3.06,
+    "pts": 18.94,
+    "tpm": 3.25,
+    "reb": 4.85,
+    "ast": 3.3,
     "stl": 1.34,
     "blk": 0.0,
     "tov": 2.29
@@ -2883,6 +3404,100 @@
     "stl": 1.34,
     "blk": 0.0,
     "tov": 2.29
+   },
+   "lines": {
+    "pts": [
+     [
+      15.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      16.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      17.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      18.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      19.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      20.5,
+      0.417,
+      "+125",
+      "-165"
+     ],
+     [
+      21.5,
+      0.367,
+      "+155",
+      "-210"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      3.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      4.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
+      5.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ],
+    "ast": [
+     [
+      2.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      3.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ]
    }
   },
   "payton-pritchard-19980128": {
@@ -2891,16 +3506,16 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.05,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 26.94,
-   "sd": 11.92,
-   "raw": 25.65,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 27.93,
+   "sd": 8.56,
+   "raw": 26.6,
    "hist": 26.94,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 29.6,
    "sdMin": 3.0,
    "role": "titulaire",
@@ -2909,14 +3524,16 @@
    "b2b": false,
    "pace": 1.034,
    "blow": 0.969,
-   "reasons": [],
-   "upside": 0.234,
+   "reasons": [
+    "props +4% vs historique"
+   ],
+   "upside": 0.124,
    "sorare": 25.77,
    "comps": {
-    "pts": 15.0,
-    "tpm": 2.1,
-    "reb": 2.0,
-    "ast": 4.6,
+    "pts": 14.23,
+    "tpm": 2.6,
+    "reb": 3.0,
+    "ast": 4.65,
     "stl": 0.7,
     "blk": 0.1,
     "tov": 1.6
@@ -2929,6 +3546,94 @@
     "stl": 0.7,
     "blk": 0.1,
     "tov": 1.6
+   },
+   "lines": {
+    "pts": [
+     [
+      11.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      12.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      13.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      14.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      15.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      16.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      17.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.48,
+      "-105",
+      "-125"
+     ]
+    ],
+    "reb": [
+     [
+      2.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      3.5,
+      0.367,
+      "+155",
+      "-210"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      4.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      5.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ]
    }
   },
   "rasheer-fleming-20040710": {
@@ -2937,15 +3642,15 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 9.18,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 9.21,
    "sd": 5.95,
-   "raw": 9.18,
-   "hist": 9.18,
+   "raw": 9.21,
+   "hist": 9.21,
    "usesProps": false,
    "estMin": 14.6,
    "sdMin": 7.5,
@@ -2953,11 +3658,11 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 1.026,
    "reasons": [],
    "upside": 0.296,
-   "sorare": 7.6,
+   "sorare": 7.61,
    "comps": {
     "pts": 4.07,
     "tpm": 0.51,
@@ -2968,9 +3673,9 @@
     "tov": 0.51
    },
    "histComps": {
-    "pts": 4.25,
+    "pts": 4.26,
     "tpm": 0.53,
-    "reb": 3.37,
+    "reb": 3.38,
     "ast": 0.18,
     "stl": 0.18,
     "blk": 0.18,
@@ -2983,42 +3688,42 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 33.2,
-   "sd": 11.67,
-   "raw": 33.2,
-   "hist": 29.33,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 33.6,
+   "sd": 11.82,
+   "raw": 33.6,
+   "hist": 29.31,
    "usesProps": true,
    "estMin": 35.2,
    "sdMin": 5.1,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.985,
    "reasons": [
-    "props +13% vs historique"
+    "props +15% vs historique"
    ],
    "upside": 0.195,
-   "sorare": 37.43,
+   "sorare": 37.42,
    "comps": {
     "pts": 22.14,
     "tpm": 1.9,
-    "reb": 5.7,
-    "ast": 4.25,
+    "reb": 6.05,
+    "ast": 4.2,
     "stl": 0.81,
     "blk": 0.0,
     "tov": 3.22
    },
    "histComps": {
-    "pts": 18.96,
+    "pts": 18.94,
     "tpm": 1.34,
-    "reb": 5.79,
+    "reb": 5.78,
     "ast": 4.16,
     "stl": 0.81,
     "blk": 0.0,
@@ -3086,21 +3791,21 @@
     "reb": [
      [
       4.5,
-      0.646,
-      "-220",
-      "+165"
+      0.702,
+      "-295",
+      "+215"
      ],
      [
       5.5,
-      0.5,
-      "-115",
-      "-115"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       6.5,
-      0.367,
-      "+155",
-      "-210"
+      0.425,
+      "+120",
+      "-160"
      ]
     ],
     "ast": [
@@ -3112,9 +3817,9 @@
      ],
      [
       4.5,
-      0.425,
-      "+120",
-      "-160"
+      0.417,
+      "+125",
+      "-165"
      ]
     ]
    }
@@ -3125,11 +3830,11 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 6 fois sur ses 10 derniers matchs, compté 65% (recalé sur nos bilans)",
    "exp": 9.15,
    "sd": 5.99,
    "raw": 9.15,
@@ -3173,44 +3878,75 @@
    "opp": "GSW",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 13.77,
-   "sd": 9.56,
-   "raw": 13.77,
-   "hist": 13.77,
-   "usesProps": false,
-   "estMin": 21.8,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 15.3,
+   "sd": 7.32,
+   "raw": 15.3,
+   "hist": 15.02,
+   "usesProps": true,
+   "estMin": 23.7,
    "sdMin": 3.0,
    "role": "milieu",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.02,
    "blow": 0.982,
-   "reasons": [],
-   "upside": 0.138,
-   "sorare": 15.21,
+   "reasons": [
+    "PROMU titulaire",
+    "props +2% vs historique"
+   ],
+   "upside": 0.122,
+   "sorare": 15.22,
    "comps": {
-    "pts": 3.88,
-    "tpm": 0.31,
-    "reb": 4.3,
-    "ast": 1.15,
-    "stl": 1.05,
-    "blk": 0.31,
-    "tov": 0.63
+    "pts": 4.48,
+    "tpm": 0.34,
+    "reb": 4.67,
+    "ast": 1.25,
+    "stl": 1.14,
+    "blk": 0.34,
+    "tov": 0.68
    },
    "histComps": {
-    "pts": 3.87,
-    "tpm": 0.31,
-    "reb": 4.29,
-    "ast": 1.15,
-    "stl": 1.05,
-    "blk": 0.31,
-    "tov": 0.63
+    "pts": 4.22,
+    "tpm": 0.34,
+    "reb": 4.68,
+    "ast": 1.25,
+    "stl": 1.14,
+    "blk": 0.34,
+    "tov": 0.68
+   },
+   "lines": {
+    "pts": [
+     [
+      3.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      4.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      5.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      6.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ]
    }
   },
   "saddiq-bey-19990409": {
@@ -3219,15 +3955,15 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 23.8,
-   "sd": 9.86,
-   "raw": 23.8,
-   "hist": 24.35,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 23.5,
+   "sd": 9.72,
+   "raw": 23.5,
+   "hist": 24.41,
    "usesProps": true,
    "estMin": 25,
    "sdMin": 5.1,
@@ -3235,26 +3971,26 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.989,
    "reasons": [
-    "props -2% vs historique"
+    "props -4% vs historique"
    ],
    "upside": 0.215,
    "sorare": 22.36,
    "comps": {
     "pts": 11.3,
-    "tpm": 1.7,
-    "reb": 3.5,
+    "tpm": 1.6,
+    "reb": 3.35,
     "ast": 1.7,
     "stl": 1.5,
     "blk": 0.3,
     "tov": 0.7
    },
    "histComps": {
-    "pts": 11.2,
-    "tpm": 1.85,
-    "reb": 4.09,
+    "pts": 11.23,
+    "tpm": 1.86,
+    "reb": 4.1,
     "ast": 1.66,
     "stl": 1.46,
     "blk": 0.29,
@@ -3308,29 +4044,23 @@
     "tpm": [
      [
       1.5,
-      0.5,
-      "-115",
-      "-115"
+      0.48,
+      "-105",
+      "-125"
      ]
     ],
     "reb": [
      [
       2.5,
-      0.646,
-      "-220",
-      "+165"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       3.5,
-      0.459,
-      "+105",
-      "-135"
-     ],
-     [
-      4.5,
-      0.298,
-      "+215",
-      "-295"
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -3341,11 +4071,11 @@
    "opp": "CLE",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
    "exp": 16.38,
    "sd": 11.06,
    "raw": 16.38,
@@ -3387,15 +4117,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 5.0,
    "bonus": 0.2,
    "pct": 0.0,
-   "pctSrc": "ESPN : Out. Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports.",
-   "exp": 64.02,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 63.98,
    "sd": 28.68,
-   "raw": 53.35,
-   "hist": 64.02,
+   "raw": 53.31,
+   "hist": 63.98,
    "usesProps": false,
    "estMin": 35.4,
    "sdMin": 3.4,
@@ -3403,10 +4133,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
+   "pace": 1.015,
    "blow": 0.985,
    "reasons": [
-    "ESPN Out"
+    "RotoWire Out"
    ],
    "upside": 0.204,
    "sorare": 46.18,
@@ -3420,10 +4150,10 @@
     "tov": 2.15
    },
    "histComps": {
-    "pts": 31.66,
+    "pts": 31.64,
     "tpm": 0.97,
-    "reb": 6.14,
-    "ast": 6.36,
+    "reb": 6.13,
+    "ast": 6.35,
     "stl": 1.18,
     "blk": 1.51,
     "tov": 2.15
@@ -3435,11 +4165,11 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
    "exp": 2.01,
    "sd": 1.26,
    "raw": 2.01,
@@ -3451,8 +4181,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
-   "blow": 1.019,
+   "pace": 0.987,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 39% des matchs"
    ],
@@ -3468,7 +4198,7 @@
     "tov": 0.0
    },
    "histComps": {
-    "pts": 1.2,
+    "pts": 1.21,
     "tpm": 0.0,
     "reb": 0.2,
     "ast": 0.0,
@@ -3483,15 +4213,15 @@
    "opp": "NOP",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
-   "pctSrc": "ESPN : Out. Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports.",
-   "exp": 9.43,
+   "pctSrc": "RotoWire : Out ce soir",
+   "exp": 9.4,
    "sd": 5.4,
-   "raw": 9.43,
-   "hist": 9.43,
+   "raw": 9.4,
+   "hist": 9.4,
    "usesProps": false,
    "estMin": 8.5,
    "sdMin": 3.0,
@@ -3499,10 +4229,10 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.017,
-   "blow": 1.019,
+   "pace": 1.015,
+   "blow": 1.018,
    "reasons": [
-    "ESPN Out"
+    "RotoWire Out"
    ],
    "upside": 0.249,
    "sorare": 1.04,
@@ -3516,9 +4246,9 @@
     "tov": 0.25
    },
    "histComps": {
-    "pts": 2.59,
+    "pts": 2.58,
     "tpm": 0.0,
-    "reb": 2.85,
+    "reb": 2.84,
     "ast": 0.52,
     "stl": 0.52,
     "blk": 0.52,
@@ -3531,15 +4261,15 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.904,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
-   "exp": 9.94,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 9 fois sur ses 10 derniers matchs, compté 90% (recalé sur nos bilans)",
+   "exp": 9.95,
    "sd": 7.17,
-   "raw": 9.94,
-   "hist": 9.94,
+   "raw": 9.95,
+   "hist": 9.95,
    "usesProps": false,
    "estMin": 16,
    "sdMin": 4.2,
@@ -3547,8 +4277,8 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
-   "blow": 1.019,
+   "pace": 0.987,
+   "blow": 1.018,
    "reasons": [
     "banc, joue 90% des matchs"
    ],
@@ -3579,15 +4309,15 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.15,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 17.94,
-   "sd": 6.53,
-   "raw": 15.6,
-   "hist": 20.55,
+   "pct": 1.0,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 18.05,
+   "sd": 6.56,
+   "raw": 15.7,
+   "hist": 20.57,
    "usesProps": true,
    "estMin": 19.6,
    "sdMin": 3.0,
@@ -3595,15 +4325,15 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
-   "blow": 1.019,
+   "pace": 0.987,
+   "blow": 1.018,
    "reasons": [
-    "props -13% vs historique"
+    "props -12% vs historique"
    ],
    "upside": 0.159,
    "sorare": 18.94,
    "comps": {
-    "pts": 4.66,
+    "pts": 4.79,
     "tpm": 0.0,
     "reb": 5.6,
     "ast": 1.13,
@@ -3612,39 +4342,39 @@
     "tov": 0.62
    },
    "histComps": {
-    "pts": 6.21,
+    "pts": 6.22,
     "tpm": 0.0,
-    "reb": 6.21,
-    "ast": 1.13,
+    "reb": 6.22,
+    "ast": 1.14,
     "stl": 0.21,
-    "blk": 1.03,
+    "blk": 1.04,
     "tov": 0.62
    },
    "lines": {
     "pts": [
      [
       3.5,
-      0.616,
-      "-190",
-      "+145"
+      0.633,
+      "-210",
+      "+155"
      ],
      [
       4.5,
-      0.51,
-      "-120",
-      "-110"
+      0.52,
+      "-125",
+      "-105"
      ],
      [
       5.5,
-      0.417,
-      "+125",
-      "-165"
+      0.425,
+      "+120",
+      "-160"
      ],
      [
       6.5,
-      0.329,
-      "+185",
-      "-250"
+      0.34,
+      "+175",
+      "-240"
      ]
     ],
     "reb": [
@@ -3675,90 +4405,90 @@
    "opp": "TOR",
    "game": "NOP@TOR:2026-12-28",
    "tip": "2026-12-29T00:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.0,
-   "pct": 0.97,
-   "pctSrc": "Aucune blessure signalée (RotoWire, ESPN, Sorare). Pas encore de compo du jour : 3% de risque de forfait tardif (mesuré)",
-   "exp": 36.4,
-   "sd": 13.58,
-   "raw": 36.4,
-   "hist": 36.87,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 37.3,
+   "sd": 13.88,
+   "raw": 37.3,
+   "hist": 36.97,
    "usesProps": true,
    "estMin": 36.4,
    "sdMin": 3.3,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 0.985,
+   "pace": 0.987,
    "blow": 0.985,
    "reasons": [
-    "props -1% vs historique"
+    "props +1% vs historique"
    ],
    "upside": 0.209,
    "sorare": 34.51,
    "comps": {
-    "pts": 21.57,
+    "pts": 22.37,
     "tpm": 0.71,
     "reb": 5.05,
-    "ast": 2.85,
+    "ast": 2.95,
     "stl": 1.31,
     "blk": 1.61,
     "tov": 2.52
    },
    "histComps": {
-    "pts": 22.21,
+    "pts": 22.27,
     "tpm": 0.69,
-    "reb": 4.79,
-    "ast": 3.13,
+    "reb": 4.81,
+    "ast": 3.14,
     "stl": 1.27,
-    "blk": 1.56,
-    "tov": 2.44
+    "blk": 1.57,
+    "tov": 2.45
    },
    "lines": {
     "pts": [
      [
       18.5,
-      0.653,
-      "-230",
-      "+170"
+      0.688,
+      "-275",
+      "+200"
      ],
      [
       19.5,
-      0.602,
-      "-180",
-      "+135"
+      0.64,
+      "-215",
+      "+160"
      ],
      [
       20.5,
-      0.554,
-      "-145",
-      "+110"
+      0.592,
+      "-170",
+      "+130"
      ],
      [
       21.5,
-      0.5,
-      "-115",
-      "-115"
+      0.541,
+      "-135",
+      "+105"
      ],
      [
       22.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      23.5,
       0.446,
       "+110",
       "-145"
      ],
      [
-      23.5,
-      0.408,
-      "+130",
-      "-170"
-     ],
-     [
       24.5,
-      0.36,
-      "+160",
-      "-215"
+      0.398,
+      "+135",
+      "-180"
      ]
     ],
     "reb": [
@@ -3778,15 +4508,15 @@
     "ast": [
      [
       2.5,
-      0.531,
-      "-130",
-      "EVEN"
+      0.554,
+      "-145",
+      "+110"
      ],
      [
       3.5,
-      0.329,
-      "+185",
-      "-250"
+      0.354,
+      "+165",
+      "-220"
      ]
     ]
    }
@@ -3797,15 +4527,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.1,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 17.85,
+   "exp": 17.92,
    "sd": 12.72,
-   "raw": 16.23,
-   "hist": 17.17,
+   "raw": 16.29,
+   "hist": 17.23,
    "usesProps": false,
    "estMin": 18.8,
    "sdMin": 6.0,
@@ -3813,7 +4543,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "RotoWire Out",
@@ -3832,9 +4562,9 @@
     "tov": 0.56
    },
    "histComps": {
-    "pts": 5.21,
+    "pts": 5.23,
     "tpm": 1.3,
-    "reb": 3.26,
+    "reb": 3.27,
     "ast": 1.63,
     "stl": 0.55,
     "blk": 0.76,
@@ -3847,15 +4577,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 4.15,
+   "exp": 4.17,
    "sd": 2.94,
-   "raw": 4.15,
-   "hist": 4.15,
+   "raw": 4.17,
+   "hist": 4.17,
    "usesProps": false,
    "estMin": 5,
    "sdMin": 3.0,
@@ -3863,7 +4593,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
     "banc, joue 56% des matchs",
@@ -3881,9 +4611,9 @@
     "tov": 0.2
    },
    "histComps": {
-    "pts": 1.52,
+    "pts": 1.53,
     "tpm": 0.21,
-    "reb": 0.87,
+    "reb": 0.88,
     "ast": 0.33,
     "stl": 0.11,
     "blk": 0.33,
@@ -3896,46 +4626,141 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 28.23,
-   "sd": 17.43,
-   "raw": 28.23,
-   "hist": 28.23,
-   "usesProps": false,
+   "exp": 33.4,
+   "sd": 14.22,
+   "raw": 33.4,
+   "hist": 28.37,
+   "usesProps": true,
    "estMin": 34,
    "sdMin": 4.4,
    "role": "titulaire",
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.983,
    "reasons": [
-    "back-to-back"
+    "back-to-back",
+    "props +18% vs historique"
    ],
-   "upside": 0.248,
-   "sorare": 32.97,
+   "upside": 0.195,
+   "sorare": 33.06,
    "comps": {
-    "pts": 15.61,
-    "tpm": 1.63,
-    "reb": 3.83,
-    "ast": 3.74,
+    "pts": 18.37,
+    "tpm": 2.1,
+    "reb": 4.45,
+    "ast": 4.25,
     "stl": 0.86,
     "blk": 0.86,
     "tov": 2.01
    },
    "histComps": {
-    "pts": 15.41,
-    "tpm": 1.61,
-    "reb": 3.78,
-    "ast": 3.69,
+    "pts": 15.49,
+    "tpm": 1.62,
+    "reb": 3.8,
+    "ast": 3.71,
     "stl": 0.85,
     "blk": 0.85,
-    "tov": 1.98
+    "tov": 1.99
+   },
+   "lines": {
+    "pts": [
+     [
+      15.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      16.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      17.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      18.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      19.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      20.5,
+      0.391,
+      "+140",
+      "-185"
+     ],
+     [
+      21.5,
+      0.34,
+      "+175",
+      "-240"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      2.5,
+      0.367,
+      "+155",
+      "-210"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      4.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      5.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      4.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ]
    }
   },
   "bones-hyland-20000914": {
@@ -3944,15 +4769,15 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 33.96,
+   "exp": 34.13,
    "sd": 17.16,
-   "raw": 32.34,
-   "hist": 33.96,
+   "raw": 32.51,
+   "hist": 34.13,
    "usesProps": false,
    "estMin": 24.6,
    "sdMin": 4.3,
@@ -3960,7 +4785,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.988,
    "reasons": [
     "RotoWire Out"
@@ -3977,13 +4802,13 @@
     "tov": 2.25
    },
    "histComps": {
-    "pts": 18.37,
-    "tpm": 4.18,
-    "reb": 3.79,
-    "ast": 4.18,
-    "stl": 1.07,
+    "pts": 18.47,
+    "tpm": 4.2,
+    "reb": 3.81,
+    "ast": 4.2,
+    "stl": 1.08,
     "blk": 0.1,
-    "tov": 2.23
+    "tov": 2.24
    }
   },
   "brandin-podziemski-20030225": {
@@ -3992,15 +4817,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 37.29,
-   "sd": 15.5,
-   "raw": 33.9,
-   "hist": 36.09,
+   "exp": 37.41,
+   "sd": 15.49,
+   "raw": 34.01,
+   "hist": 36.22,
    "usesProps": true,
    "estMin": 35,
    "sdMin": 3.0,
@@ -4008,7 +4833,7 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 0.972,
    "reasons": [
     "back-to-back",
@@ -4016,21 +4841,21 @@
     "outsider +4%"
    ],
    "upside": 0.141,
-   "sorare": 31.84,
+   "sorare": 31.91,
    "comps": {
-    "pts": 16.5,
+    "pts": 16.65,
     "tpm": 2.65,
     "reb": 5.25,
-    "ast": 4.9,
+    "ast": 4.8,
     "stl": 1.32,
     "blk": 0.0,
     "tov": 2.02
    },
    "histComps": {
-    "pts": 17.48,
-    "tpm": 2.99,
-    "reb": 4.77,
-    "ast": 4.49,
+    "pts": 17.55,
+    "tpm": 3.01,
+    "reb": 4.79,
+    "ast": 4.51,
     "stl": 1.22,
     "blk": 0.0,
     "tov": 1.87
@@ -4039,17 +4864,17 @@
     "pts": [
      [
       16.5,
-      0.5,
-      "-114",
-      "-114"
+      0.512,
+      "-121",
+      "-109"
      ]
     ],
     "tpm": [
      [
       2.5,
-      0.49,
-      "-110",
-      "-120"
+      0.492,
+      "-111",
+      "-119"
      ]
     ],
     "reb": [
@@ -4063,9 +4888,9 @@
     "ast": [
      [
       4.5,
-      0.544,
-      "-139",
-      "105"
+      0.525,
+      "-128",
+      "-103"
      ]
     ]
    }
@@ -4076,15 +4901,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 20.9,
-   "sd": 8.99,
-   "raw": 20.9,
-   "hist": 18.34,
+   "exp": 24.15,
+   "sd": 10.35,
+   "raw": 24.15,
+   "hist": 18.41,
    "usesProps": true,
    "estMin": 17.6,
    "sdMin": 3.0,
@@ -4092,48 +4917,93 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "back-to-back",
-    "props +10% vs historique",
-    "outsider +4%"
+    "props +18% vs historique",
+    "outsider +4%",
+    "élan props +7%"
    ],
    "upside": 0.183,
-   "sorare": 22.0,
+   "sorare": 22.05,
    "comps": {
-    "pts": 12.33,
-    "tpm": 0.8,
+    "pts": 12.07,
+    "tpm": 0.85,
     "reb": 1.97,
-    "ast": 1.86,
+    "ast": 3.0,
     "stl": 1.14,
     "blk": 0.31,
     "tov": 1.24
    },
    "histComps": {
-    "pts": 10.81,
+    "pts": 10.85,
     "tpm": 0.7,
-    "reb": 1.92,
-    "ast": 1.81,
-    "stl": 1.11,
+    "reb": 1.93,
+    "ast": 1.82,
+    "stl": 1.12,
     "blk": 0.3,
     "tov": 1.21
    },
    "lines": {
     "pts": [
      [
+      9.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      10.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      11.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
       12.5,
-      0.483,
-      "-107",
-      "-124"
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      13.5,
+      0.408,
+      "+130",
+      "-170"
+     ],
+     [
+      14.5,
+      0.347,
+      "+170",
+      "-230"
      ]
     ],
     "tpm": [
      [
       0.5,
-      0.559,
-      "-148",
-      "112"
+      0.563,
+      "-150",
+      "+115"
+     ]
+    ],
+    "ast": [
+     [
+      2.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      3.5,
+      0.36,
+      "+160",
+      "-215"
      ]
     ]
    }
@@ -4144,47 +5014,47 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
-   "pct": 0.216,
-   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 1 fois sur ses 10 derniers matchs, compté 22% (recalé sur nos bilans)",
-   "exp": 7.44,
-   "sd": 5.05,
-   "raw": 7.44,
-   "hist": 7.44,
+   "pct": 0.302,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 2 fois sur ses 10 derniers matchs, compté 30% (recalé sur nos bilans)",
+   "exp": 8.55,
+   "sd": 5.44,
+   "raw": 8.55,
+   "hist": 8.55,
    "usesProps": false,
-   "estMin": 11.7,
-   "sdMin": 3.8,
+   "estMin": 13.7,
+   "sdMin": 3.4,
    "role": "remplaçant",
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
-    "banc, joue 22% des matchs",
+    "banc, joue 30% des matchs",
     "back-to-back"
    ],
-   "upside": 0.376,
+   "upside": 0.389,
    "sorare": 0.7,
    "comps": {
-    "pts": 2.67,
+    "pts": 3.33,
     "tpm": 0.0,
-    "reb": 4.67,
+    "reb": 5.0,
     "ast": 0.0,
     "stl": 0.0,
     "blk": 0.0,
     "tov": 0.67
    },
    "histComps": {
-    "pts": 2.84,
+    "pts": 3.56,
     "tpm": 0.0,
-    "reb": 4.97,
+    "reb": 5.34,
     "ast": 0.0,
     "stl": 0.0,
     "blk": 0.0,
-    "tov": 0.71
+    "tov": 0.72
    }
   },
   "cameron-johnson-19960303": {
@@ -4193,15 +5063,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 26.49,
+   "exp": 26.63,
    "sd": 14.69,
-   "raw": 25.23,
-   "hist": 26.49,
+   "raw": 25.36,
+   "hist": 26.63,
    "usesProps": false,
    "estMin": 26.6,
    "sdMin": 4.5,
@@ -4209,7 +5079,7 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 0.988,
    "reasons": [
     "back-to-back"
@@ -4226,11 +5096,11 @@
     "tov": 0.85
    },
    "histComps": {
-    "pts": 11.35,
-    "tpm": 1.75,
-    "reb": 3.93,
-    "ast": 2.4,
-    "stl": 1.42,
+    "pts": 11.41,
+    "tpm": 1.76,
+    "reb": 3.95,
+    "ast": 2.41,
+    "stl": 1.43,
     "blk": 0.43,
     "tov": 0.88
    }
@@ -4241,65 +5111,69 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
-   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 28.38,
-   "sd": 14.32,
-   "raw": 28.38,
-   "hist": 16.23,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 28.18,
+   "sd": 12.38,
+   "raw": 28.18,
+   "hist": 25.56,
    "usesProps": true,
-   "estMin": 18,
+   "estMin": 28.3,
    "sdMin": 8.0,
    "role": "milieu",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 0.982,
    "reasons": [
+    "PROMU titulaire",
     "back-to-back",
-    "props +57% vs historique",
-    "outsider +4%",
-    "élan props +7%"
+    "props +6% vs historique",
+    "outsider +4%"
    ],
-   "upside": 0.215,
-   "sorare": 29.76,
+   "upside": 0.192,
+   "sorare": 29.82,
    "comps": {
-    "pts": 11.82,
+    "pts": 12.29,
     "tpm": 0.0,
-    "reb": 9.3,
-    "ast": 1.38,
-    "stl": 0.28,
-    "blk": 0.46,
-    "tov": 0.92
+    "reb": 9.1,
+    "ast": 2.17,
+    "stl": 0.43,
+    "blk": 0.72,
+    "tov": 1.45
    },
    "histComps": {
-    "pts": 7.29,
+    "pts": 11.51,
     "tpm": 0.0,
-    "reb": 5.49,
-    "ast": 1.29,
-    "stl": 0.26,
-    "blk": 0.43,
-    "tov": 0.86
+    "reb": 8.66,
+    "ast": 2.03,
+    "stl": 0.4,
+    "blk": 0.67,
+    "tov": 1.36
    },
    "lines": {
-    "pts": [
-     [
-      11.5,
-      0.532,
-      "-132",
-      "100"
-     ]
-    ],
     "reb": [
      [
+      7.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      8.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
       9.5,
-      0.454,
-      "106",
-      "-140"
+      0.446,
+      "+110",
+      "-145"
      ]
     ]
    }
@@ -4310,46 +5184,124 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 17.11,
-   "sd": 10.49,
-   "raw": 16.29,
-   "hist": 17.11,
-   "usesProps": false,
+   "exp": 23.03,
+   "sd": 9.74,
+   "raw": 21.94,
+   "hist": 17.19,
+   "usesProps": true,
    "estMin": 24.4,
    "sdMin": 6.0,
    "role": "titulaire",
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 0.983,
    "reasons": [
-    "back-to-back"
+    "back-to-back",
+    "props +25% vs historique",
+    "élan props +7%"
    ],
-   "upside": 0.248,
+   "upside": 0.212,
    "sorare": 23.51,
    "comps": {
-    "pts": 8.19,
-    "tpm": 0.95,
-    "reb": 3.1,
-    "ast": 1.81,
+    "pts": 10.43,
+    "tpm": 1.35,
+    "reb": 4.15,
+    "ast": 2.2,
     "stl": 0.95,
     "blk": 0.17,
     "tov": 1.47
    },
    "histComps": {
-    "pts": 8.39,
-    "tpm": 0.97,
-    "reb": 3.18,
-    "ast": 1.85,
-    "stl": 0.97,
-    "blk": 0.17,
+    "pts": 8.43,
+    "tpm": 0.98,
+    "reb": 3.19,
+    "ast": 1.86,
+    "stl": 0.98,
+    "blk": 0.18,
     "tov": 1.51
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      9.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      10.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      11.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      12.5,
+      0.36,
+      "+160",
+      "-215"
+     ],
+     [
+      13.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      4.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      2.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ]
    }
   },
   "cody-williams-20041120": {
@@ -4358,15 +5310,15 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 4.4,
+   "exp": 4.43,
    "sd": 4.22,
-   "raw": 4.4,
-   "hist": 4.4,
+   "raw": 4.43,
+   "hist": 4.43,
    "usesProps": false,
    "estMin": 8.4,
    "sdMin": 5.0,
@@ -4374,7 +5326,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 1.02,
    "reasons": [
     "banc, joue 39% des matchs",
@@ -4392,10 +5344,10 @@
     "tov": 0.8
    },
    "histComps": {
-    "pts": 2.66,
-    "tpm": 0.61,
-    "reb": 1.02,
-    "ast": 0.2,
+    "pts": 2.68,
+    "tpm": 0.62,
+    "reb": 1.03,
+    "ast": 0.21,
     "stl": 0.0,
     "blk": 0.41,
     "tov": 0.82
@@ -4407,7 +5359,7 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -4457,15 +5409,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 30.36,
+   "exp": 30.47,
    "sd": 15.44,
-   "raw": 28.91,
-   "hist": 29.19,
+   "raw": 29.02,
+   "hist": 29.3,
    "usesProps": false,
    "estMin": 25.4,
    "sdMin": 3.0,
@@ -4473,7 +5425,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 0.982,
    "reasons": [
     "RotoWire Out",
@@ -4491,13 +5443,13 @@
     "tov": 2.36
    },
    "histComps": {
-    "pts": 11.91,
-    "tpm": 2.85,
-    "reb": 3.5,
-    "ast": 3.88,
-    "stl": 1.68,
-    "blk": 0.77,
-    "tov": 2.2
+    "pts": 11.96,
+    "tpm": 2.86,
+    "reb": 3.51,
+    "ast": 3.9,
+    "stl": 1.69,
+    "blk": 0.78,
+    "tov": 2.21
    }
   },
   "demar-derozan-19890807": {
@@ -4506,15 +5458,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 15.55,
+   "exp": 15.63,
    "sd": 9.96,
-   "raw": 15.55,
-   "hist": 15.55,
+   "raw": 15.63,
+   "hist": 15.63,
    "usesProps": false,
    "estMin": 16.4,
    "sdMin": 6.3,
@@ -4522,7 +5474,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 0.988,
    "reasons": [
     "RotoWire Out"
@@ -4539,10 +5491,10 @@
     "tov": 0.69
    },
    "histComps": {
-    "pts": 8.67,
+    "pts": 8.71,
     "tpm": 0.09,
-    "reb": 2.41,
-    "ast": 1.79,
+    "reb": 2.42,
+    "ast": 1.8,
     "stl": 0.71,
     "blk": 0.18,
     "tov": 0.71
@@ -4554,29 +5506,29 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
    "pct": 1.0,
-   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 24.51,
+   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
+   "exp": 24.63,
    "sd": 15.08,
-   "raw": 24.51,
-   "hist": 24.51,
+   "raw": 24.63,
+   "hist": 24.63,
    "usesProps": false,
    "estMin": 25.2,
    "sdMin": 5.3,
    "role": "milieu",
-   "starter": true,
+   "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 0.988,
    "reasons": [
     "back-to-back"
    ],
    "upside": 0.22,
-   "sorare": 16.46,
+   "sorare": 16.54,
    "comps": {
     "pts": 10.87,
     "tpm": 1.31,
@@ -4587,12 +5539,12 @@
     "tov": 0.84
    },
    "histComps": {
-    "pts": 11.19,
-    "tpm": 1.35,
-    "reb": 5.21,
+    "pts": 11.25,
+    "tpm": 1.36,
+    "reb": 5.24,
     "ast": 0.58,
-    "stl": 1.45,
-    "blk": 0.77,
+    "stl": 1.46,
+    "blk": 0.78,
     "tov": 0.87
    }
   },
@@ -4602,16 +5554,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 4.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 44.64,
-   "sd": 20.85,
-   "raw": 40.58,
+   "exp": 42.9,
+   "sd": 13.88,
+   "raw": 39.0,
    "hist": 42.92,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 36.2,
    "sdMin": 3.0,
    "role": "titulaire",
@@ -4622,15 +5574,16 @@
    "blow": 0.969,
    "reasons": [
     "back-to-back",
+    "props -4% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.176,
+   "upside": 0.107,
    "sorare": 39.84,
    "comps": {
-    "pts": 26.13,
-    "tpm": 3.36,
-    "reb": 3.86,
-    "ast": 5.49,
+    "pts": 22.97,
+    "tpm": 2.65,
+    "reb": 4.25,
+    "ast": 4.8,
     "stl": 1.63,
     "blk": 0.0,
     "tov": 2.64
@@ -4643,6 +5596,94 @@
     "stl": 1.52,
     "blk": 0.0,
     "tov": 2.46
+   },
+   "lines": {
+    "pts": [
+     [
+      19.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      20.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      21.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      22.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      23.5,
+      0.469,
+      "EVEN",
+      "-130"
+     ],
+     [
+      24.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      25.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.5,
+      "-115",
+      "-115"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.602,
+      "-180",
+      "+135"
+     ],
+     [
+      4.5,
+      0.437,
+      "+115",
+      "-150"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      4.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      5.5,
+      0.36,
+      "+160",
+      "-215"
+     ]
+    ]
    }
   },
   "draymond-green-19900304": {
@@ -4651,23 +5692,23 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 17.32,
+   "exp": 17.38,
    "sd": 11.64,
-   "raw": 16.49,
-   "hist": 16.65,
+   "raw": 16.56,
+   "hist": 16.71,
    "usesProps": false,
    "estMin": 27.2,
    "sdMin": 3.2,
    "role": "milieu",
-   "starter": true,
+   "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 0.982,
    "reasons": [
     "RotoWire Out",
@@ -4686,13 +5727,13 @@
     "tov": 2.85
    },
    "histComps": {
-    "pts": 4.94,
+    "pts": 4.96,
     "tpm": 0.66,
-    "reb": 3.8,
-    "ast": 4.66,
+    "reb": 3.81,
+    "ast": 4.67,
     "stl": 0.86,
     "blk": 0.48,
-    "tov": 2.66
+    "tov": 2.67
    }
   },
   "evan-mobley-20010618": {
@@ -4701,16 +5742,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.0,
    "bonus": 0.15,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 35.98,
-   "sd": 21.1,
-   "raw": 31.28,
+   "exp": 38.15,
+   "sd": 15.5,
+   "raw": 33.18,
    "hist": 34.59,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 33.6,
    "sdMin": 3.7,
    "role": "titulaire",
@@ -4721,15 +5762,16 @@
    "blow": 0.969,
    "reasons": [
     "back-to-back",
+    "props +6% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.331,
-   "sorare": 32.59,
+   "upside": 0.217,
+   "sorare": 32.6,
    "comps": {
-    "pts": 15.74,
-    "tpm": 1.34,
-    "reb": 8.82,
-    "ast": 3.01,
+    "pts": 15.78,
+    "tpm": 1.55,
+    "reb": 8.05,
+    "ast": 3.05,
     "stl": 0.45,
     "blk": 0.67,
     "tov": 1.56
@@ -4742,6 +5784,94 @@
     "stl": 0.42,
     "blk": 0.62,
     "tov": 1.45
+   },
+   "lines": {
+    "pts": [
+     [
+      12.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      13.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      14.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      15.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      16.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      17.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      18.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.459,
+      "+105",
+      "-135"
+     ]
+    ],
+    "reb": [
+     [
+      6.5,
+      0.677,
+      "-260",
+      "+190"
+     ],
+     [
+      7.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      8.5,
+      0.437,
+      "+115",
+      "-150"
+     ]
+    ],
+    "ast": [
+     [
+      2.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      3.5,
+      0.375,
+      "+150",
+      "-200"
+     ]
+    ]
    }
   },
   "gary-payton-ii-19921201": {
@@ -4750,15 +5880,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.2,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 18.02,
+   "exp": 18.08,
    "sd": 11.75,
-   "raw": 15.01,
-   "hist": 17.32,
+   "raw": 15.07,
+   "hist": 17.39,
    "usesProps": false,
    "estMin": 16.4,
    "sdMin": 4.1,
@@ -4766,14 +5896,14 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "back-to-back",
     "outsider +4%"
    ],
    "upside": 0.282,
-   "sorare": 17.15,
+   "sorare": 17.17,
    "comps": {
     "pts": 5.33,
     "tpm": 0.3,
@@ -4784,13 +5914,13 @@
     "tov": 1.11
    },
    "histComps": {
-    "pts": 5.2,
+    "pts": 5.22,
     "tpm": 0.29,
-    "reb": 3.92,
+    "reb": 3.94,
     "ast": 2.16,
     "stl": 0.99,
     "blk": 0.1,
-    "tov": 1.08
+    "tov": 1.09
    }
   },
   "georges-niang-19930617": {
@@ -4799,15 +5929,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 8.95,
+   "exp": 8.98,
    "sd": 6.93,
-   "raw": 8.52,
-   "hist": 8.6,
+   "raw": 8.55,
+   "hist": 8.64,
    "usesProps": false,
    "estMin": 15,
    "sdMin": 3.5,
@@ -4815,14 +5945,14 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "back-to-back",
     "outsider +4%"
    ],
    "upside": 0.268,
-   "sorare": 19.18,
+   "sorare": 19.21,
    "comps": {
     "pts": 5.06,
     "tpm": 0.64,
@@ -4833,9 +5963,9 @@
     "tov": 1.38
    },
    "histComps": {
-    "pts": 4.94,
-    "tpm": 0.62,
-    "reb": 1.62,
+    "pts": 4.95,
+    "tpm": 0.63,
+    "reb": 1.63,
     "ast": 1.71,
     "stl": 0.18,
     "blk": 0.09,
@@ -4848,15 +5978,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 5.68,
+   "exp": 5.7,
    "sd": 5.25,
-   "raw": 5.68,
-   "hist": 5.46,
+   "raw": 5.7,
+   "hist": 5.48,
    "usesProps": false,
    "estMin": 7.8,
    "sdMin": 6.6,
@@ -4864,7 +5994,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "banc, joue 39% des matchs",
@@ -4885,7 +6015,7 @@
     "pts": 1.22,
     "tpm": 0.0,
     "reb": 0.98,
-    "ast": 1.46,
+    "ast": 1.47,
     "stl": 0.49,
     "blk": 0.0,
     "tov": 0.24
@@ -4897,15 +6027,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 25.66,
-   "sd": 11.28,
-   "raw": 24.44,
-   "hist": 22.24,
+   "exp": 24.24,
+   "sd": 10.62,
+   "raw": 23.09,
+   "hist": 22.32,
    "usesProps": true,
    "estMin": 27.2,
    "sdMin": 3.0,
@@ -4913,48 +6043,70 @@
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 0.982,
    "reasons": [
     "back-to-back",
-    "props +11% vs historique",
+    "props +4% vs historique",
     "outsider +4%"
    ],
    "upside": 0.23,
-   "sorare": 26.61,
+   "sorare": 26.65,
    "comps": {
-    "pts": 10.78,
+    "pts": 10.91,
     "tpm": 1.56,
-    "reb": 4.85,
+    "reb": 3.65,
     "ast": 3.13,
     "stl": 0.42,
     "blk": 0.52,
     "tov": 1.15
    },
    "histComps": {
-    "pts": 10.6,
+    "pts": 10.64,
     "tpm": 1.46,
-    "reb": 3.41,
-    "ast": 2.92,
+    "reb": 3.42,
+    "ast": 2.93,
     "stl": 0.39,
     "blk": 0.49,
-    "tov": 1.07
+    "tov": 1.08
    },
    "lines": {
     "pts": [
      [
-      10.5,
-      0.528,
-      "-130",
-      "-102"
-     ]
-    ],
-    "reb": [
+      8.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
      [
-      4.5,
-      0.53,
-      "-131",
-      "-101"
+      9.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
+      10.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      11.5,
+      0.459,
+      "+105",
+      "-135"
+     ],
+     [
+      12.5,
+      0.391,
+      "+140",
+      "-185"
+     ],
+     [
+      13.5,
+      0.335,
+      "+180",
+      "-245"
      ]
     ]
    }
@@ -4965,46 +6117,135 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 32.54,
-   "sd": 18.14,
-   "raw": 30.99,
-   "hist": 32.54,
-   "usesProps": false,
+   "exp": 35.7,
+   "sd": 13.72,
+   "raw": 34.0,
+   "hist": 32.71,
+   "usesProps": true,
    "estMin": 35.6,
    "sdMin": 3.3,
    "role": "titulaire",
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.983,
    "reasons": [
-    "back-to-back"
+    "back-to-back",
+    "props +9% vs historique"
    ],
-   "upside": 0.217,
-   "sorare": 36.18,
+   "upside": 0.161,
+   "sorare": 36.25,
    "comps": {
-    "pts": 15.16,
-    "tpm": 1.17,
-    "reb": 6.55,
-    "ast": 4.11,
+    "pts": 18.56,
+    "tpm": 1.6,
+    "reb": 6.05,
+    "ast": 3.75,
     "stl": 1.37,
     "blk": 0.68,
     "tov": 2.64
    },
    "histComps": {
-    "pts": 14.96,
-    "tpm": 1.15,
-    "reb": 6.46,
-    "ast": 4.06,
-    "stl": 1.35,
+    "pts": 15.04,
+    "tpm": 1.16,
+    "reb": 6.5,
+    "ast": 4.08,
+    "stl": 1.36,
     "blk": 0.67,
-    "tov": 2.61
+    "tov": 2.62
+   },
+   "lines": {
+    "pts": [
+     [
+      15.5,
+      0.665,
+      "-245",
+      "+180"
+     ],
+     [
+      16.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      17.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      18.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      19.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      20.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      21.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.48,
+      "-105",
+      "-125"
+     ]
+    ],
+    "reb": [
+     [
+      4.5,
+      0.702,
+      "-295",
+      "+215"
+     ],
+     [
+      5.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      6.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ],
+    "ast": [
+     [
+      3.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      4.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ]
    }
   },
   "james-harden-19890826": {
@@ -5013,16 +6254,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 42.83,
-   "sd": 20.78,
-   "raw": 38.93,
+   "exp": 39.47,
+   "sd": 13.27,
+   "raw": 35.88,
    "hist": 41.18,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 35.8,
    "sdMin": 3.1,
    "role": "titulaire",
@@ -5033,15 +6274,16 @@
    "blow": 0.969,
    "reasons": [
     "back-to-back",
+    "props -8% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.205,
+   "upside": 0.13,
    "sorare": 36.33,
    "comps": {
-    "pts": 21.21,
-    "tpm": 3.21,
-    "reb": 4.35,
-    "ast": 7.66,
+    "pts": 17.61,
+    "tpm": 2.6,
+    "reb": 4.4,
+    "ast": 6.6,
     "stl": 1.24,
     "blk": 0.52,
     "tov": 3.1
@@ -5054,6 +6296,100 @@
     "stl": 1.15,
     "blk": 0.48,
     "tov": 2.89
+   },
+   "lines": {
+    "pts": [
+     [
+      14.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      15.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      16.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      17.5,
+      0.5,
+      "-115",
+      "-115"
+     ],
+     [
+      18.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      19.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      20.5,
+      0.347,
+      "+170",
+      "-230"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.48,
+      "-105",
+      "-125"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.609,
+      "-185",
+      "+140"
+     ],
+     [
+      4.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      5.5,
+      0.303,
+      "+210",
+      "-290"
+     ]
+    ],
+    "ast": [
+     [
+      5.5,
+      0.633,
+      "-210",
+      "+155"
+     ],
+     [
+      6.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      7.5,
+      0.354,
+      "+165",
+      "-220"
+     ]
+    ]
    }
   },
   "jarrett-allen-19980421": {
@@ -5062,16 +6398,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 31.32,
-   "sd": 18.58,
-   "raw": 28.47,
+   "exp": 32.15,
+   "sd": 13.21,
+   "raw": 29.22,
    "hist": 30.12,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 29.6,
    "sdMin": 3.0,
    "role": "titulaire",
@@ -5082,14 +6418,15 @@
    "blow": 0.969,
    "reasons": [
     "back-to-back",
+    "props +3% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.28,
+   "upside": 0.2,
    "sorare": 30.55,
    "comps": {
-    "pts": 12.55,
+    "pts": 11.28,
     "tpm": 0.0,
-    "reb": 8.06,
+    "reb": 8.05,
     "ast": 2.14,
     "stl": 0.61,
     "blk": 1.22,
@@ -5103,6 +6440,66 @@
     "stl": 0.57,
     "blk": 1.14,
     "tov": 0.76
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      9.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      10.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      11.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      12.5,
+      0.417,
+      "+125",
+      "-165"
+     ],
+     [
+      13.5,
+      0.354,
+      "+165",
+      "-220"
+     ]
+    ],
+    "reb": [
+     [
+      6.5,
+      0.677,
+      "-260",
+      "+190"
+     ],
+     [
+      7.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      8.5,
+      0.437,
+      "+115",
+      "-150"
+     ]
+    ]
    }
   },
   "jaylen-clark-20011013": {
@@ -5111,46 +6508,47 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 10.14,
-   "sd": 6.09,
-   "raw": 10.14,
-   "hist": 10.14,
+   "exp": 11.43,
+   "sd": 6.76,
+   "raw": 11.43,
+   "hist": 11.43,
    "usesProps": false,
-   "estMin": 15.2,
+   "estMin": 17,
    "sdMin": 3.0,
    "role": "remplaçant",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 1.02,
    "reasons": [
-    "RotoWire Out"
+    "RotoWire Out",
+    "PROMU titulaire"
    ],
-   "upside": 0.238,
+   "upside": 0.236,
    "sorare": 0.0,
    "comps": {
-    "pts": 3.4,
-    "tpm": 0.4,
-    "reb": 2.2,
-    "ast": 1.4,
-    "stl": 0.6,
+    "pts": 3.8,
+    "tpm": 0.45,
+    "reb": 2.46,
+    "ast": 1.57,
+    "stl": 0.67,
     "blk": 0.0,
-    "tov": 0.2
+    "tov": 0.22
    },
    "histComps": {
-    "pts": 3.48,
-    "tpm": 0.41,
-    "reb": 2.25,
-    "ast": 1.43,
-    "stl": 0.61,
+    "pts": 3.91,
+    "tpm": 0.46,
+    "reb": 2.53,
+    "ast": 1.62,
+    "stl": 0.69,
     "blk": 0.0,
-    "tov": 0.2
+    "tov": 0.23
    }
   },
   "jaylon-tyson-20021202": {
@@ -5159,7 +6557,7 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 0.0,
@@ -5208,15 +6606,15 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 24.85,
+   "exp": 24.98,
    "sd": 17.39,
-   "raw": 23.66,
-   "hist": 24.85,
+   "raw": 23.79,
+   "hist": 24.98,
    "usesProps": false,
    "estMin": 21,
    "sdMin": 9.4,
@@ -5224,13 +6622,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 1.02,
    "reasons": [
     "RotoWire Out"
    ],
    "upside": 0.311,
-   "sorare": 15.76,
+   "sorare": 15.78,
    "comps": {
     "pts": 7.31,
     "tpm": 0.0,
@@ -5241,12 +6639,12 @@
     "tov": 1.09
    },
    "histComps": {
-    "pts": 7.49,
+    "pts": 7.53,
     "tpm": 0.0,
-    "reb": 7.33,
-    "ast": 1.27,
+    "reb": 7.37,
+    "ast": 1.28,
     "stl": 0.64,
-    "blk": 1.92,
+    "blk": 1.93,
     "tov": 1.12
    }
   },
@@ -5256,29 +6654,29 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.0,
-   "pct": 1.0,
-   "pctSrc": "RotoWire : titulaire probable (Ques), probabilité affichée 100%",
-   "exp": 26.35,
+   "pct": 0.25,
+   "pctSrc": "RotoWire : incertain (Ques), probabilité affichée 25%",
+   "exp": 26.49,
    "sd": 14.9,
-   "raw": 26.35,
-   "hist": 26.35,
+   "raw": 26.49,
+   "hist": 26.49,
    "usesProps": false,
    "estMin": 31.6,
    "sdMin": 5.9,
    "role": "titulaire",
-   "starter": true,
+   "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.983,
    "reasons": [
     "back-to-back"
    ],
    "upside": 0.277,
-   "sorare": 26.7,
+   "sorare": 26.76,
    "comps": {
     "pts": 15.27,
     "tpm": 1.75,
@@ -5289,13 +6687,13 @@
     "tov": 1.85
    },
    "histComps": {
-    "pts": 15.07,
-    "tpm": 1.73,
-    "reb": 5.47,
-    "ast": 2.21,
+    "pts": 15.15,
+    "tpm": 1.74,
+    "reb": 5.5,
+    "ast": 2.22,
     "stl": 0.77,
     "blk": 0.29,
-    "tov": 1.83
+    "tov": 1.84
    }
   },
   "julian-strawther-20020418": {
@@ -5304,15 +6702,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 22.55,
+   "exp": 22.66,
    "sd": 12.65,
-   "raw": 22.55,
-   "hist": 22.55,
+   "raw": 22.66,
+   "hist": 22.66,
    "usesProps": false,
    "estMin": 20,
    "sdMin": 4.8,
@@ -5320,13 +6718,13 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
     "back-to-back"
    ],
    "upside": 0.27,
-   "sorare": 13.66,
+   "sorare": 13.72,
    "comps": {
     "pts": 13.06,
     "tpm": 1.66,
@@ -5337,10 +6735,10 @@
     "tov": 1.66
    },
    "histComps": {
-    "pts": 13.89,
+    "pts": 13.96,
     "tpm": 1.77,
-    "reb": 3.86,
-    "ast": 2.2,
+    "reb": 3.88,
+    "ast": 2.21,
     "stl": 0.78,
     "blk": 0.0,
     "tov": 1.77
@@ -5352,15 +6750,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 19.67,
+   "exp": 19.77,
    "sd": 13.57,
-   "raw": 19.67,
-   "hist": 19.67,
+   "raw": 19.77,
+   "hist": 19.77,
    "usesProps": false,
    "estMin": 22,
    "sdMin": 4.9,
@@ -5368,13 +6766,13 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 0.988,
    "reasons": [
     "back-to-back"
    ],
    "upside": 0.251,
-   "sorare": 12.47,
+   "sorare": 12.52,
    "comps": {
     "pts": 4.1,
     "tpm": 0.65,
@@ -5385,13 +6783,13 @@
     "tov": 1.29
    },
    "histComps": {
-    "pts": 4.22,
+    "pts": 4.24,
     "tpm": 0.67,
-    "reb": 3.11,
-    "ast": 3.88,
-    "stl": 2.44,
+    "reb": 3.13,
+    "ast": 3.9,
+    "stl": 2.45,
     "blk": 0.23,
-    "tov": 1.33
+    "tov": 1.34
    }
   },
   "l-j-cryer-20011009": {
@@ -5400,15 +6798,15 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 8.32,
+   "exp": 8.35,
    "sd": 7.35,
-   "raw": 8.32,
-   "hist": 8.0,
+   "raw": 8.35,
+   "hist": 8.03,
    "usesProps": false,
    "estMin": 9,
    "sdMin": 6.5,
@@ -5416,7 +6814,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "banc, joue 39% des matchs",
@@ -5434,9 +6832,9 @@
     "tov": 0.5
    },
    "histComps": {
-    "pts": 5.61,
+    "pts": 5.63,
     "tpm": 1.22,
-    "reb": 1.46,
+    "reb": 1.47,
     "ast": 0.24,
     "stl": 0.0,
     "blk": 0.0,
@@ -5449,46 +6847,141 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.5,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 41.06,
-   "sd": 22.61,
-   "raw": 41.06,
-   "hist": 41.06,
-   "usesProps": false,
+   "exp": 38.5,
+   "sd": 14.62,
+   "raw": 38.5,
+   "hist": 41.27,
+   "usesProps": true,
    "estMin": 34,
    "sdMin": 3.4,
    "role": "titulaire",
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.983,
    "reasons": [
-    "back-to-back"
+    "back-to-back",
+    "props -7% vs historique"
    ],
-   "upside": 0.268,
-   "sorare": 42.3,
+   "upside": 0.182,
+   "sorare": 42.42,
    "comps": {
-    "pts": 23.26,
-    "tpm": 3.92,
-    "reb": 4.93,
-    "ast": 8.22,
+    "pts": 21.31,
+    "tpm": 3.65,
+    "reb": 5.1,
+    "ast": 7.55,
     "stl": 0.63,
     "blk": 0.13,
     "tov": 3.03
    },
    "histComps": {
-    "pts": 22.96,
-    "tpm": 3.87,
-    "reb": 4.87,
-    "ast": 8.11,
-    "stl": 0.62,
+    "pts": 23.08,
+    "tpm": 3.89,
+    "reb": 4.89,
+    "ast": 8.16,
+    "stl": 0.63,
     "blk": 0.13,
-    "tov": 2.99
+    "tov": 3.01
+   },
+   "lines": {
+    "pts": [
+     [
+      17.5,
+      0.692,
+      "-280",
+      "+205"
+     ],
+     [
+      18.5,
+      0.64,
+      "-215",
+      "+160"
+     ],
+     [
+      19.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
+      20.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      21.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      22.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      23.5,
+      0.391,
+      "+140",
+      "-185"
+     ]
+    ],
+    "tpm": [
+     [
+      3.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      4.5,
+      0.308,
+      "+205",
+      "-280"
+     ]
+    ],
+    "reb": [
+     [
+      4.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      5.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "ast": [
+     [
+      6.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      7.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      8.5,
+      0.354,
+      "+165",
+      "-220"
+     ]
+    ]
    }
   },
   "malevy-leons-19990923": {
@@ -5497,46 +6990,46 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
-   "pct": 0.388,
-   "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 3 fois sur ses 10 derniers matchs, compté 39% (recalé sur nos bilans)",
-   "exp": 9.05,
-   "sd": 8.52,
-   "raw": 8.62,
-   "hist": 8.71,
+   "pct": 1.0,
+   "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
+   "exp": 11.55,
+   "sd": 9.88,
+   "raw": 11.0,
+   "hist": 11.1,
    "usesProps": false,
-   "estMin": 7,
+   "estMin": 8.7,
    "sdMin": 5.1,
    "role": "remplaçant",
-   "starter": false,
-   "promoted": false,
+   "starter": true,
+   "promoted": true,
    "b2b": false,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
-    "banc, joue 39% des matchs",
+    "PROMU titulaire",
     "outsider +4%"
    ],
-   "upside": 0.273,
-   "sorare": 14.06,
+   "upside": 0.274,
+   "sorare": 14.08,
    "comps": {
-    "pts": 2.0,
-    "tpm": 0.25,
-    "reb": 1.25,
-    "ast": 0.75,
-    "stl": 0.5,
-    "blk": 0.75,
+    "pts": 2.48,
+    "tpm": 0.31,
+    "reb": 1.55,
+    "ast": 0.93,
+    "stl": 0.62,
+    "blk": 0.93,
     "tov": 0.0
    },
    "histComps": {
-    "pts": 1.95,
-    "tpm": 0.24,
-    "reb": 1.22,
-    "ast": 0.73,
-    "stl": 0.49,
-    "blk": 0.73,
+    "pts": 2.43,
+    "tpm": 0.3,
+    "reb": 1.52,
+    "ast": 0.91,
+    "stl": 0.61,
+    "blk": 0.91,
     "tov": 0.0
    }
   },
@@ -5546,7 +7039,7 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.388,
@@ -5595,15 +7088,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 15.85,
+   "exp": 15.93,
    "sd": 8.55,
-   "raw": 15.85,
-   "hist": 15.85,
+   "raw": 15.93,
+   "hist": 15.93,
    "usesProps": false,
    "estMin": 14.4,
    "sdMin": 3.0,
@@ -5611,13 +7104,13 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
     "back-to-back"
    ],
    "upside": 0.282,
-   "sorare": 12.96,
+   "sorare": 13.03,
    "comps": {
     "pts": 6.96,
     "tpm": 0.39,
@@ -5628,9 +7121,9 @@
     "tov": 0.1
    },
    "histComps": {
-    "pts": 7.4,
-    "tpm": 0.41,
-    "reb": 3.54,
+    "pts": 7.44,
+    "tpm": 0.42,
+    "reb": 3.56,
     "ast": 0.52,
     "stl": 0.52,
     "blk": 0.52,
@@ -5643,16 +7136,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 16.51,
-   "sd": 8.94,
-   "raw": 15.72,
+   "exp": 16.27,
+   "sd": 6.1,
+   "raw": 15.5,
    "hist": 15.88,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 20.2,
    "sdMin": 3.0,
    "role": "remplaçant",
@@ -5663,14 +7156,15 @@
    "blow": 1.028,
    "reasons": [
     "back-to-back",
+    "props -1% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.288,
-   "sorare": 16.73,
+   "upside": 0.198,
+   "sorare": 16.72,
    "comps": {
-    "pts": 8.3,
-    "tpm": 1.5,
-    "reb": 2.4,
+    "pts": 7.95,
+    "tpm": 1.6,
+    "reb": 2.3,
     "ast": 1.8,
     "stl": 0.6,
     "blk": 0.1,
@@ -5684,6 +7178,62 @@
     "stl": 0.59,
     "blk": 0.1,
     "tov": 1.09
+   },
+   "lines": {
+    "pts": [
+     [
+      5.5,
+      0.702,
+      "-295",
+      "+215"
+     ],
+     [
+      6.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      7.5,
+      0.531,
+      "-130",
+      "EVEN"
+     ],
+     [
+      8.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      9.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.48,
+      "-105",
+      "-125"
+     ]
+    ],
+    "reb": [
+     [
+      1.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      2.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ]
    }
   },
   "peyton-watson-20020911": {
@@ -5692,16 +7242,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.1,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 23.7,
-   "sd": 14.72,
-   "raw": 21.55,
+   "exp": 25.05,
+   "sd": 10.78,
+   "raw": 22.78,
    "hist": 22.79,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 25.2,
    "sdMin": 4.5,
    "role": "milieu",
@@ -5712,14 +7262,15 @@
    "blow": 0.98,
    "reasons": [
     "back-to-back",
+    "props +6% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.284,
+   "upside": 0.215,
    "sorare": 24.96,
    "comps": {
-    "pts": 10.68,
-    "tpm": 0.96,
-    "reb": 3.46,
+    "pts": 9.85,
+    "tpm": 1.25,
+    "reb": 3.95,
     "ast": 1.06,
     "stl": 1.25,
     "blk": 0.87,
@@ -5733,6 +7284,68 @@
     "stl": 1.18,
     "blk": 0.82,
     "tov": 0.9
+   },
+   "lines": {
+    "pts": [
+     [
+      7.5,
+      0.671,
+      "-250",
+      "+185"
+     ],
+     [
+      8.5,
+      0.592,
+      "-170",
+      "+130"
+     ],
+     [
+      9.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      10.5,
+      0.446,
+      "+110",
+      "-145"
+     ],
+     [
+      11.5,
+      0.384,
+      "+145",
+      "-190"
+     ],
+     [
+      12.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.36,
+      "+160",
+      "-215"
+     ]
+    ],
+    "reb": [
+     [
+      3.5,
+      0.541,
+      "-135",
+      "+105"
+     ],
+     [
+      4.5,
+      0.375,
+      "+150",
+      "-200"
+     ]
+    ]
    }
   },
   "rudy-gobert-19920626": {
@@ -5741,46 +7354,127 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 3.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 33.66,
-   "sd": 18.2,
-   "raw": 33.66,
-   "hist": 33.66,
-   "usesProps": false,
+   "exp": 29.7,
+   "sd": 11.07,
+   "raw": 29.7,
+   "hist": 33.83,
+   "usesProps": true,
    "estMin": 37,
    "sdMin": 5.7,
    "role": "titulaire",
    "starter": true,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.983,
    "reasons": [
-    "back-to-back"
+    "back-to-back",
+    "props -12% vs historique"
    ],
-   "upside": 0.241,
-   "sorare": 29.83,
+   "upside": 0.19,
+   "sorare": 29.87,
    "comps": {
-    "pts": 13.01,
+    "pts": 11.46,
     "tpm": 0.0,
-    "reb": 12.26,
-    "ast": 3.09,
+    "reb": 10.85,
+    "ast": 2.3,
     "stl": 0.53,
     "blk": 1.07,
     "tov": 1.49
    },
    "histComps": {
-    "pts": 12.84,
+    "pts": 12.91,
     "tpm": 0.0,
-    "reb": 12.1,
-    "ast": 3.05,
-    "stl": 0.52,
+    "reb": 12.16,
+    "ast": 3.07,
+    "stl": 0.53,
     "blk": 1.06,
-    "tov": 1.47
+    "tov": 1.48
+   },
+   "lines": {
+    "pts": [
+     [
+      8.5,
+      0.697,
+      "-290",
+      "+210"
+     ],
+     [
+      9.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      10.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      11.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      12.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      13.5,
+      0.367,
+      "+155",
+      "-210"
+     ],
+     [
+      14.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ],
+    "reb": [
+     [
+      9.5,
+      0.625,
+      "-200",
+      "+150"
+     ],
+     [
+      10.5,
+      0.52,
+      "-125",
+      "-105"
+     ],
+     [
+      11.5,
+      0.417,
+      "+125",
+      "-165"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      2.5,
+      0.408,
+      "+130",
+      "-170"
+     ]
+    ]
    }
   },
   "rui-hachimura-19980208": {
@@ -5789,46 +7483,121 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.5,
    "bonus": 0.1,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 28.29,
-   "sd": 14.47,
-   "raw": 25.72,
-   "hist": 28.29,
-   "usesProps": false,
+   "exp": 27.5,
+   "sd": 9.7,
+   "raw": 25.0,
+   "hist": 28.43,
+   "usesProps": true,
    "estMin": 28,
    "sdMin": 5.6,
    "role": "titulaire",
-   "starter": false,
+   "starter": true,
    "promoted": false,
    "b2b": false,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 0.983,
    "reasons": [
-    "RotoWire Out"
+    "RotoWire Out",
+    "props -3% vs historique"
    ],
-   "upside": 0.232,
-   "sorare": 22.79,
+   "upside": 0.168,
+   "sorare": 22.9,
    "comps": {
-    "pts": 12.83,
-    "tpm": 2.34,
-    "reb": 5.53,
+    "pts": 13.43,
+    "tpm": 1.95,
+    "reb": 5.15,
     "ast": 0.94,
     "stl": 0.84,
     "blk": 0.28,
     "tov": 0.66
    },
    "histComps": {
-    "pts": 13.15,
-    "tpm": 2.4,
-    "reb": 5.67,
-    "ast": 0.96,
-    "stl": 0.86,
+    "pts": 13.21,
+    "tpm": 2.41,
+    "reb": 5.69,
+    "ast": 0.97,
+    "stl": 0.87,
     "blk": 0.29,
     "tov": 0.68
+   },
+   "lines": {
+    "pts": [
+     [
+      10.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      11.5,
+      0.616,
+      "-190",
+      "+145"
+     ],
+     [
+      12.5,
+      0.554,
+      "-145",
+      "+110"
+     ],
+     [
+      13.5,
+      0.49,
+      "-110",
+      "-120"
+     ],
+     [
+      14.5,
+      0.425,
+      "+120",
+      "-160"
+     ],
+     [
+      15.5,
+      0.375,
+      "+150",
+      "-200"
+     ],
+     [
+      16.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "tpm": [
+     [
+      1.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      2.5,
+      0.323,
+      "+190",
+      "-260"
+     ]
+    ],
+    "reb": [
+     [
+      4.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      5.5,
+      0.425,
+      "+120",
+      "-160"
+     ]
+    ]
    }
   },
   "sam-merrill-19960515": {
@@ -5837,16 +7606,16 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "RotoWire : titulaire probable, probabilité affichée 100%",
-   "exp": 23.49,
-   "sd": 16.44,
-   "raw": 22.37,
+   "exp": 23.48,
+   "sd": 11.38,
+   "raw": 22.36,
    "hist": 22.59,
-   "usesProps": false,
+   "usesProps": true,
    "estMin": 29.8,
    "sdMin": 4.5,
    "role": "titulaire",
@@ -5857,15 +7626,16 @@
    "blow": 0.969,
    "reasons": [
     "back-to-back",
+    "props -0% vs historique",
     "outsider +4%"
    ],
-   "upside": 0.317,
+   "upside": 0.26,
    "sorare": 21.11,
    "comps": {
-    "pts": 9.97,
-    "tpm": 2.62,
-    "reb": 2.83,
-    "ast": 2.94,
+    "pts": 9.7,
+    "tpm": 2.4,
+    "reb": 3.05,
+    "ast": 2.0,
     "stl": 1.15,
     "blk": 0.42,
     "tov": 1.05
@@ -5878,6 +7648,82 @@
     "stl": 1.07,
     "blk": 0.39,
     "tov": 0.98
+   },
+   "lines": {
+    "pts": [
+     [
+      7.5,
+      0.66,
+      "-240",
+      "+175"
+     ],
+     [
+      8.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      9.5,
+      0.51,
+      "-120",
+      "-110"
+     ],
+     [
+      10.5,
+      0.437,
+      "+115",
+      "-150"
+     ],
+     [
+      11.5,
+      0.375,
+      "+150",
+      "-200"
+     ],
+     [
+      12.5,
+      0.312,
+      "+200",
+      "-275"
+     ]
+    ],
+    "tpm": [
+     [
+      2.5,
+      0.437,
+      "+115",
+      "-150"
+     ]
+    ],
+    "reb": [
+     [
+      2.5,
+      0.575,
+      "-160",
+      "+120"
+     ],
+     [
+      3.5,
+      0.384,
+      "+145",
+      "-190"
+     ]
+    ],
+    "ast": [
+     [
+      1.5,
+      0.583,
+      "-165",
+      "+125"
+     ],
+     [
+      2.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ]
    }
   },
   "spencer-jones-20010614": {
@@ -5886,15 +7732,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 6.7,
+   "exp": 6.73,
    "sd": 4.6,
-   "raw": 6.7,
-   "hist": 6.7,
+   "raw": 6.73,
+   "hist": 6.73,
    "usesProps": false,
    "estMin": 14.8,
    "sdMin": 4.5,
@@ -5902,7 +7748,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
     "RotoWire Out"
@@ -5919,9 +7765,9 @@
     "tov": 0.4
    },
    "histComps": {
-    "pts": 3.19,
+    "pts": 3.21,
     "tpm": 0.64,
-    "reb": 1.49,
+    "reb": 1.5,
     "ast": 0.43,
     "stl": 0.21,
     "blk": 0.21,
@@ -5934,23 +7780,23 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 4.0,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 44.21,
+   "exp": 44.37,
    "sd": 24.06,
-   "raw": 44.21,
-   "hist": 42.51,
+   "raw": 44.37,
+   "hist": 42.66,
    "usesProps": false,
    "estMin": 32,
    "sdMin": 3.0,
    "role": "titulaire",
-   "starter": true,
+   "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 0.972,
    "reasons": [
     "RotoWire Out",
@@ -5969,13 +7815,13 @@
     "tov": 2.61
    },
    "histComps": {
-    "pts": 27.47,
-    "tpm": 5.04,
-    "reb": 4.3,
-    "ast": 3.78,
+    "pts": 27.57,
+    "tpm": 5.05,
+    "reb": 4.31,
+    "ast": 3.79,
     "stl": 0.73,
     "blk": 0.63,
-    "tov": 2.41
+    "tov": 2.42
    }
   },
   "terrence-shannon-jr-20000730": {
@@ -5984,15 +7830,15 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.05,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 22.9,
+   "exp": 23.02,
    "sd": 11.79,
-   "raw": 21.81,
-   "hist": 22.9,
+   "raw": 21.93,
+   "hist": 23.02,
    "usesProps": false,
    "estMin": 29.6,
    "sdMin": 4.8,
@@ -6000,7 +7846,7 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.983,
    "reasons": [
     "RotoWire Out"
@@ -6017,13 +7863,13 @@
     "tov": 2.08
    },
    "histComps": {
-    "pts": 15.25,
-    "tpm": 1.67,
-    "reb": 2.31,
-    "ast": 2.95,
+    "pts": 15.33,
+    "tpm": 1.68,
+    "reb": 2.32,
+    "ast": 2.97,
     "stl": 0.64,
     "blk": 0.0,
-    "tov": 2.05
+    "tov": 2.06
    }
   },
   "thomas-bryant-19970731": {
@@ -6032,7 +7878,7 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.732,
@@ -6082,15 +7928,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.5,
    "bonus": 0.0,
    "pct": 0.0,
    "pctSrc": "RotoWire : Out ce soir",
-   "exp": 19.78,
+   "exp": 19.88,
    "sd": 11.91,
-   "raw": 19.78,
-   "hist": 19.78,
+   "raw": 19.88,
+   "hist": 19.88,
    "usesProps": false,
    "estMin": 22.8,
    "sdMin": 7.7,
@@ -6098,13 +7944,13 @@
    "starter": false,
    "promoted": false,
    "b2b": false,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
     "RotoWire Out"
    ],
    "upside": 0.263,
-   "sorare": 8.58,
+   "sorare": 8.6,
    "comps": {
     "pts": 6.9,
     "tpm": 0.86,
@@ -6115,12 +7961,12 @@
     "tov": 0.25
    },
    "histComps": {
-    "pts": 7.34,
-    "tpm": 0.91,
-    "reb": 5.37,
+    "pts": 7.37,
+    "tpm": 0.92,
+    "reb": 5.4,
     "ast": 0.27,
     "stl": 0.66,
-    "blk": 1.05,
+    "blk": 1.06,
     "tov": 0.27
    }
   },
@@ -6130,15 +7976,15 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 2.0,
    "bonus": 0.0,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 18.95,
+   "exp": 19.05,
    "sd": 11.1,
-   "raw": 18.95,
-   "hist": 18.95,
+   "raw": 19.05,
+   "hist": 19.05,
    "usesProps": false,
    "estMin": 22.4,
    "sdMin": 5.4,
@@ -6146,7 +7992,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 0.988,
    "reasons": [
     "back-to-back"
@@ -6163,13 +8009,13 @@
     "tov": 1.18
    },
    "histComps": {
-    "pts": 8.27,
-    "tpm": 1.44,
-    "reb": 5.66,
-    "ast": 1.17,
+    "pts": 8.32,
+    "tpm": 1.45,
+    "reb": 5.69,
+    "ast": 1.18,
     "stl": 0.36,
-    "blk": 0.62,
-    "tov": 1.17
+    "blk": 0.63,
+    "tov": 1.18
    }
   },
   "tyrese-proctor-20040401": {
@@ -6178,7 +8024,7 @@
    "opp": "BOS",
    "game": "CLE@BOS:2026-12-28",
    "tip": "2026-12-29T01:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.646,
@@ -6228,15 +8074,15 @@
    "opp": "MIN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.56,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 5 fois sur ses 10 derniers matchs, compté 56% (recalé sur nos bilans)",
-   "exp": 1.81,
+   "exp": 1.82,
    "sd": 1.69,
-   "raw": 1.81,
-   "hist": 1.81,
+   "raw": 1.82,
+   "hist": 1.82,
    "usesProps": false,
    "estMin": 4,
    "sdMin": 3.8,
@@ -6244,7 +8090,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.043,
+   "pace": 1.048,
    "blow": 1.02,
    "reasons": [
     "banc, joue 56% des matchs",
@@ -6277,48 +8123,106 @@
    "opp": "PHX",
    "game": "GSW@PHX:2026-12-28",
    "tip": "2026-12-29T02:00Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.0,
    "pct": 0.818,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN. Fin de banc : entré en jeu 8 fois sur ses 10 derniers matchs, compté 82% (recalé sur nos bilans)",
-   "exp": 12.17,
-   "sd": 9.44,
-   "raw": 12.17,
-   "hist": 11.71,
-   "usesProps": false,
+   "exp": 17.47,
+   "sd": 9.35,
+   "raw": 17.47,
+   "hist": 11.75,
+   "usesProps": true,
    "estMin": 16.2,
    "sdMin": 4.5,
    "role": "remplaçant",
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 0.951,
+   "pace": 0.954,
    "blow": 1.026,
    "reasons": [
     "banc, joue 82% des matchs",
     "back-to-back",
-    "outsider +4%"
+    "props +34% vs historique",
+    "outsider +4%",
+    "élan props +7%"
    ],
-   "upside": 0.25,
-   "sorare": 14.57,
+   "upside": 0.184,
+   "sorare": 14.59,
    "comps": {
-    "pts": 3.92,
-    "tpm": 0.62,
-    "reb": 2.48,
+    "pts": 7.32,
+    "tpm": 0.95,
+    "reb": 2.45,
     "ast": 1.24,
     "stl": 0.72,
     "blk": 0.41,
     "tov": 0.41
    },
    "histComps": {
-    "pts": 3.82,
-    "tpm": 0.6,
-    "reb": 2.42,
+    "pts": 3.84,
+    "tpm": 0.61,
+    "reb": 2.43,
     "ast": 1.21,
     "stl": 0.7,
     "blk": 0.4,
     "tov": 0.4
+   },
+   "lines": {
+    "pts": [
+     [
+      5.5,
+      0.653,
+      "-230",
+      "+170"
+     ],
+     [
+      6.5,
+      0.563,
+      "-150",
+      "+115"
+     ],
+     [
+      7.5,
+      0.48,
+      "-105",
+      "-125"
+     ],
+     [
+      8.5,
+      0.398,
+      "+135",
+      "-180"
+     ],
+     [
+      9.5,
+      0.335,
+      "+180",
+      "-245"
+     ]
+    ],
+    "tpm": [
+     [
+      0.5,
+      0.616,
+      "-190",
+      "+145"
+     ]
+    ],
+    "reb": [
+     [
+      1.5,
+      0.688,
+      "-275",
+      "+200"
+     ],
+     [
+      2.5,
+      0.459,
+      "+105",
+      "-135"
+     ]
+    ]
    }
   },
   "zyon-pullin-20010303": {
@@ -6327,15 +8231,15 @@
    "opp": "DEN",
    "game": "MIN@DEN:2026-12-28",
    "tip": "2026-12-29T03:30Z",
-   "recorded": "2026-12-28T08:01Z",
+   "recorded": "2026-12-28T15:07Z",
    "stars": 1.0,
    "bonus": 0.05,
    "pct": 1.0,
    "pctSrc": "Pas dans la liste des incertains RotoWire, ni blessé chez ESPN",
-   "exp": 13.02,
+   "exp": 13.08,
    "sd": 9.46,
-   "raw": 12.4,
-   "hist": 13.02,
+   "raw": 12.46,
+   "hist": 13.08,
    "usesProps": false,
    "estMin": 14.2,
    "sdMin": 7.0,
@@ -6343,7 +8247,7 @@
    "starter": false,
    "promoted": false,
    "b2b": true,
-   "pace": 1.005,
+   "pace": 1.01,
    "blow": 1.02,
    "reasons": [
     "back-to-back"
@@ -6360,19 +8264,47 @@
     "tov": 0.54
    },
    "histComps": {
-    "pts": 6.07,
-    "tpm": 0.18,
-    "reb": 1.29,
-    "ast": 2.12,
+    "pts": 6.11,
+    "tpm": 0.19,
+    "reb": 1.3,
+    "ast": 2.13,
     "stl": 0.74,
     "blk": 0.09,
-    "tov": 0.55
+    "tov": 0.56
    }
   }
  },
  "teams": {
-  "recorded": "2026-12-28T08:01Z",
+  "recorded": "2026-12-28T15:07Z",
   "list": [
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "evan-mobley-20010618",
+     "jared-mccain-20040220",
+     "miles-bridges-19980321",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Evan Mobley",
+     "Jared McCain",
+     "Miles Bridges",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T01:00Z",
+    "mu": 211.8,
+    "p": {
+     "150": 0.8413,
+     "180": 0.6638,
+     "210": 0.4433,
+     "230": 0.312,
+     "260": 0.1537,
+     "290": 0.0632,
+     "240": 0.2563
+    }
+   },
    {
     "slugs": [
      "nikola-vucevic-19901024",
@@ -6390,71 +8322,99 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 212.1,
+    "mu": 210.4,
     "p": {
-     "150": 0.8207,
-     "180": 0.653,
-     "210": 0.4482,
-     "230": 0.3187,
-     "260": 0.1708,
-     "290": 0.0845,
-     "240": 0.2653
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "lamelo-ball-20010822",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "LaMelo Ball",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 15.5,
-    "lock": "2026-12-29T03:30Z",
-    "mu": 208.2,
-    "p": {
-     "150": 0.804,
-     "180": 0.6313,
-     "210": 0.43,
-     "230": 0.3035,
-     "260": 0.1682,
-     "290": 0.0755,
-     "240": 0.2463
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "James Harden",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 15.5,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 209.8,
-    "p": {
-     "150": 0.8012,
-     "180": 0.63,
-     "210": 0.4302,
-     "230": 0.3033,
-     "260": 0.16,
+     "150": 0.8157,
+     "180": 0.6338,
+     "210": 0.432,
+     "230": 0.3047,
+     "260": 0.1538,
      "290": 0.0648,
-     "240": 0.2507
+     "240": 0.249
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "evan-mobley-20010618",
+     "jared-mccain-20040220",
+     "paul-george-19900502",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Evan Mobley",
+     "Jared McCain",
+     "Paul George",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T01:00Z",
+    "mu": 210.3,
+    "p": {
+     "150": 0.8302,
+     "180": 0.649,
+     "210": 0.436,
+     "230": 0.3038,
+     "260": 0.1463,
+     "290": 0.052,
+     "240": 0.2488
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "jalen-suggs-20010603",
+     "jared-mccain-20040220",
+     "paul-george-19900502",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Jalen Suggs",
+     "Jared McCain",
+     "Paul George",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T01:00Z",
+    "mu": 207.6,
+    "p": {
+     "150": 0.7983,
+     "180": 0.6272,
+     "210": 0.4245,
+     "230": 0.2983,
+     "260": 0.1562,
+     "290": 0.0697,
+     "240": 0.2447
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "jalen-suggs-20010603",
+     "jared-mccain-20040220",
+     "miles-bridges-19980321",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Jalen Suggs",
+     "Jared McCain",
+     "Miles Bridges",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T02:00Z",
+    "mu": 209.0,
+    "p": {
+     "150": 0.8165,
+     "180": 0.631,
+     "210": 0.4242,
+     "230": 0.2975,
+     "260": 0.1525,
+     "290": 0.0645,
+     "240": 0.247
     }
    },
    {
@@ -6474,127 +8434,43 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-29T02:00Z",
-    "mu": 209.0,
+    "mu": 211.2,
     "p": {
-     "150": 0.8115,
-     "180": 0.6388,
-     "210": 0.435,
-     "230": 0.3017,
-     "260": 0.1505,
-     "290": 0.0608,
-     "240": 0.2433
-    }
-   },
-   {
-    "slugs": [
-     "neemias-queta-19990713",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Neemias Queta",
-     "James Harden",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 208.1,
-    "p": {
-     "150": 0.8067,
-     "180": 0.6298,
-     "210": 0.4167,
-     "230": 0.3012,
-     "260": 0.1583,
-     "290": 0.0643,
-     "240": 0.2393
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "james-harden-19890826",
-     "lamelo-ball-20010822",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "James Harden",
-     "LaMelo Ball",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 209.2,
-    "p": {
-     "150": 0.8073,
-     "180": 0.6338,
-     "210": 0.4277,
-     "230": 0.3008,
-     "260": 0.1507,
-     "290": 0.064,
-     "240": 0.2547
+     "150": 0.834,
+     "180": 0.649,
+     "210": 0.4318,
+     "230": 0.297,
+     "260": 0.1492,
+     "290": 0.0588,
+     "240": 0.2503
     }
    },
    {
     "slugs": [
      "brandon-miller-20021122",
-     "immanuel-quickley-19990617",
+     "evan-mobley-20010618",
      "jared-mccain-20040220",
-     "ryan-rollins-20020703",
+     "vj-edgecombe-20050730",
      "cooper-flagg-20061221"
     ],
     "names": [
      "Brandon Miller",
-     "Immanuel Quickley",
+     "Evan Mobley",
      "Jared McCain",
-     "Ryan Rollins",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T00:30Z",
-    "mu": 207.3,
-    "p": {
-     "150": 0.807,
-     "180": 0.6287,
-     "210": 0.4258,
-     "230": 0.3003,
-     "260": 0.1507,
-     "290": 0.0648,
-     "240": 0.2262
-    }
-   },
-   {
-    "slugs": [
-     "santi-aldama-20010110",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "donovan-mitchell-19960907",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Santi Aldama",
-     "Brandon Miller",
-     "Jared McCain",
-     "Donovan Mitchell",
+     "VJ Edgecombe",
      "Cooper Flagg"
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 207.6,
+    "mu": 209.5,
     "p": {
-     "150": 0.804,
-     "180": 0.6258,
-     "210": 0.4247,
-     "230": 0.299,
-     "260": 0.1423,
-     "290": 0.0608,
-     "240": 0.2308
+     "150": 0.8152,
+     "180": 0.6348,
+     "210": 0.43,
+     "230": 0.2968,
+     "260": 0.1427,
+     "290": 0.0603,
+     "240": 0.2385
     }
    },
    {
@@ -6614,295 +8490,99 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-29T02:00Z",
-    "mu": 208.7,
+    "mu": 208.8,
     "p": {
-     "150": 0.8023,
-     "180": 0.611,
-     "210": 0.4183,
-     "230": 0.2973,
-     "260": 0.151,
-     "290": 0.0667,
+     "150": 0.8068,
+     "180": 0.6263,
+     "210": 0.4162,
+     "230": 0.2967,
+     "260": 0.1527,
+     "290": 0.0695,
      "240": 0.241
     }
    },
    {
     "slugs": [
-     "kingston-flemings-20070103",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Kingston Flemings",
-     "James Harden",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 208.6,
-    "p": {
-     "150": 0.8063,
-     "180": 0.6292,
-     "210": 0.4192,
-     "230": 0.2957,
-     "260": 0.1538,
-     "290": 0.0602,
-     "240": 0.2378
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "lamelo-ball-20010822",
-     "brandon-miller-20021122",
-     "jalen-suggs-20010603",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "LaMelo Ball",
-     "Brandon Miller",
-     "Jalen Suggs",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T03:30Z",
-    "mu": 205.3,
-    "p": {
-     "150": 0.7738,
-     "180": 0.6007,
-     "210": 0.4042,
-     "230": 0.2955,
-     "260": 0.1613,
-     "290": 0.0753,
-     "240": 0.2495
-    }
-   },
-   {
-    "slugs": [
-     "brook-lopez-19880401",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Brook Lopez",
-     "James Harden",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 207.4,
-    "p": {
-     "150": 0.8052,
-     "180": 0.621,
-     "210": 0.42,
-     "230": 0.2953,
-     "260": 0.1478,
-     "290": 0.0622,
-     "240": 0.2332
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jalen-suggs-20010603",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "James Harden",
-     "Brandon Miller",
-     "Jalen Suggs",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 206.8,
-    "p": {
-     "150": 0.789,
-     "180": 0.6093,
-     "210": 0.4157,
-     "230": 0.2947,
-     "260": 0.154,
-     "290": 0.0698,
-     "240": 0.2487
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "james-harden-19890826",
      "brandon-miller-20021122",
      "dyson-daniels-20030317",
+     "jared-mccain-20040220",
+     "paul-george-19900502",
      "cooper-flagg-20061221"
     ],
     "names": [
-     "Nikola Vučević",
-     "James Harden",
      "Brandon Miller",
      "Dyson Daniels",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 209.0,
-    "p": {
-     "150": 0.8065,
-     "180": 0.623,
-     "210": 0.4158,
-     "230": 0.294,
-     "260": 0.1533,
-     "290": 0.0662,
-     "240": 0.2457
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "lamelo-ball-20010822",
-     "brandon-miller-20021122",
-     "dyson-daniels-20030317",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "LaMelo Ball",
-     "Brandon Miller",
-     "Dyson Daniels",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T03:30Z",
-    "mu": 207.4,
-    "p": {
-     "150": 0.7892,
-     "180": 0.6043,
-     "210": 0.413,
-     "230": 0.2937,
-     "260": 0.1547,
-     "290": 0.0652,
-     "240": 0.2415
-    }
-   },
-   {
-    "slugs": [
-     "nikola-vucevic-19901024",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "evan-mobley-20010618",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "James Harden",
-     "Brandon Miller",
-     "Evan Mobley",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 207.6,
-    "p": {
-     "150": 0.8007,
-     "180": 0.6252,
-     "210": 0.4182,
-     "230": 0.293,
-     "260": 0.1538,
-     "290": 0.0677,
-     "240": 0.2415
-    }
-   },
-   {
-    "slugs": [
-     "charles-bassey-20001028",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Charles Bassey",
-     "James Harden",
-     "Brandon Miller",
      "Jared McCain",
+     "Paul George",
      "Cooper Flagg"
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 209.5,
+    "mu": 209.8,
     "p": {
-     "150": 0.8145,
-     "180": 0.6307,
-     "210": 0.4197,
-     "230": 0.2918,
-     "260": 0.1422,
-     "290": 0.0593,
-     "240": 0.242
-    }
-   },
-   {
-    "slugs": [
-     "charles-bassey-20001028",
-     "lamelo-ball-20010822",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Charles Bassey",
-     "LaMelo Ball",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T02:00Z",
-    "mu": 208.0,
-    "p": {
-     "150": 0.8015,
-     "180": 0.6203,
-     "210": 0.413,
-     "230": 0.2908,
-     "260": 0.1495,
-     "290": 0.0597,
-     "240": 0.2438
+     "150": 0.8117,
+     "180": 0.644,
+     "210": 0.4313,
+     "230": 0.2948,
+     "260": 0.1522,
+     "290": 0.0657,
+     "240": 0.2572
     }
    },
    {
     "slugs": [
      "brandon-miller-20021122",
-     "evan-mobley-20010618",
+     "immanuel-quickley-19990617",
      "jared-mccain-20040220",
-     "ja-morant-19990810",
+     "ryan-rollins-20020703",
      "cooper-flagg-20061221"
     ],
     "names": [
      "Brandon Miller",
-     "Evan Mobley",
+     "Immanuel Quickley",
      "Jared McCain",
-     "Ja Morant",
+     "Ryan Rollins",
      "Cooper Flagg"
     ],
     "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 207.3,
+    "lock": "2026-12-29T00:30Z",
+    "mu": 208.2,
     "p": {
-     "150": 0.809,
-     "180": 0.6267,
-     "210": 0.4248,
-     "230": 0.2902,
-     "260": 0.1393,
-     "290": 0.0565,
-     "240": 0.246
+     "150": 0.806,
+     "180": 0.6197,
+     "210": 0.4188,
+     "230": 0.2945,
+     "260": 0.1488,
+     "290": 0.065,
+     "240": 0.2287
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "immanuel-quickley-19990617",
+     "jared-mccain-20040220",
+     "paul-george-19900502",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Immanuel Quickley",
+     "Jared McCain",
+     "Paul George",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T00:30Z",
+    "mu": 209.3,
+    "p": {
+     "150": 0.8125,
+     "180": 0.6355,
+     "210": 0.4262,
+     "230": 0.2943,
+     "260": 0.1438,
+     "290": 0.0595,
+     "240": 0.2387
     }
    },
    {
@@ -6922,43 +8602,15 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 207.6,
+    "mu": 209.5,
     "p": {
-     "150": 0.7922,
-     "180": 0.6112,
-     "210": 0.4113,
-     "230": 0.29,
-     "260": 0.1483,
-     "290": 0.064,
-     "240": 0.2343
-    }
-   },
-   {
-    "slugs": [
-     "kingston-flemings-20070103",
-     "lamelo-ball-20010822",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Kingston Flemings",
-     "LaMelo Ball",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T03:30Z",
-    "mu": 207.0,
-    "p": {
-     "150": 0.7992,
-     "180": 0.6197,
-     "210": 0.4217,
-     "230": 0.29,
-     "260": 0.1517,
-     "290": 0.0632,
-     "240": 0.2437
+     "150": 0.8175,
+     "180": 0.6375,
+     "210": 0.4193,
+     "230": 0.2937,
+     "260": 0.1508,
+     "290": 0.0657,
+     "240": 0.2367
     }
    },
    {
@@ -6978,99 +8630,43 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 207.4,
+    "mu": 209.3,
     "p": {
-     "150": 0.7908,
-     "180": 0.6198,
-     "210": 0.4098,
-     "230": 0.2887,
-     "260": 0.1457,
-     "290": 0.0613,
-     "240": 0.2375
+     "150": 0.8118,
+     "180": 0.6265,
+     "210": 0.419,
+     "230": 0.2932,
+     "260": 0.1428,
+     "290": 0.0597,
+     "240": 0.2412
     }
    },
    {
     "slugs": [
-     "nikola-vucevic-19901024",
-     "jalen-suggs-20010603",
+     "brandon-miller-20021122",
+     "jaden-mcdaniels-20000929",
      "jared-mccain-20040220",
-     "donovan-mitchell-19960907",
+     "paul-george-19900502",
      "cooper-flagg-20061221"
     ],
     "names": [
-     "Nikola Vučević",
-     "Jalen Suggs",
+     "Brandon Miller",
+     "Jaden McDaniels",
      "Jared McCain",
-     "Donovan Mitchell",
+     "Paul George",
      "Cooper Flagg"
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 205.7,
+    "mu": 208.2,
     "p": {
-     "150": 0.7858,
-     "180": 0.6077,
-     "210": 0.402,
-     "230": 0.2875,
-     "260": 0.145,
-     "290": 0.0648,
-     "240": 0.229
-    }
-   },
-   {
-    "slugs": [
-     "brook-lopez-19880401",
-     "lamelo-ball-20010822",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Brook Lopez",
-     "LaMelo Ball",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T03:30Z",
-    "mu": 205.8,
-    "p": {
-     "150": 0.7887,
-     "180": 0.6032,
-     "210": 0.4042,
-     "230": 0.2873,
-     "260": 0.1353,
-     "290": 0.054,
-     "240": 0.2345
-    }
-   },
-   {
-    "slugs": [
-     "cameron-johnson-19960303",
-     "james-harden-19890826",
-     "brandon-miller-20021122",
-     "jared-mccain-20040220",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Cameron Johnson",
-     "James Harden",
-     "Brandon Miller",
-     "Jared McCain",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 207.9,
-    "p": {
-     "150": 0.8038,
-     "180": 0.6182,
-     "210": 0.4202,
-     "230": 0.2872,
-     "260": 0.1437,
-     "290": 0.0655,
-     "240": 0.2297
+     "150": 0.8107,
+     "180": 0.6237,
+     "210": 0.4192,
+     "230": 0.292,
+     "260": 0.1392,
+     "290": 0.0582,
+     "240": 0.2318
     }
    },
    {
@@ -7078,27 +8674,195 @@
      "brandon-miller-20021122",
      "evan-mobley-20010618",
      "jared-mccain-20040220",
-     "vj-edgecombe-20050730",
+     "ja-morant-19990810",
      "cooper-flagg-20061221"
     ],
     "names": [
      "Brandon Miller",
      "Evan Mobley",
      "Jared McCain",
-     "VJ Edgecombe",
+     "Ja Morant",
      "Cooper Flagg"
     ],
     "stars": 16.0,
     "lock": "2026-12-29T01:00Z",
-    "mu": 207.5,
+    "mu": 209.2,
     "p": {
-     "150": 0.7925,
-     "180": 0.6217,
-     "210": 0.4183,
+     "150": 0.8125,
+     "180": 0.6372,
+     "210": 0.4275,
+     "230": 0.29,
+     "260": 0.1472,
+     "290": 0.0622,
+     "240": 0.248
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "immanuel-quickley-19990617",
+     "jared-mccain-20040220",
+     "miles-bridges-19980321",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Immanuel Quickley",
+     "Jared McCain",
+     "Miles Bridges",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T00:30Z",
+    "mu": 210.7,
+    "p": {
+     "150": 0.8282,
+     "180": 0.6425,
+     "210": 0.4215,
+     "230": 0.2893,
+     "260": 0.1393,
+     "290": 0.0527,
+     "240": 0.244
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "evan-mobley-20010618",
+     "jared-mccain-20040220",
+     "domantas-sabonis-19960503",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Evan Mobley",
+     "Jared McCain",
+     "Domantas Sabonis",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T01:00Z",
+    "mu": 207.9,
+    "p": {
+     "150": 0.8153,
+     "180": 0.6323,
+     "210": 0.4197,
+     "230": 0.2892,
+     "260": 0.149,
+     "290": 0.062,
+     "240": 0.2278
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "immanuel-quickley-19990617",
+     "jared-mccain-20040220",
+     "ja-morant-19990810",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Immanuel Quickley",
+     "Jared McCain",
+     "Ja Morant",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T00:30Z",
+    "mu": 208.1,
+    "p": {
+     "150": 0.8148,
+     "180": 0.6292,
+     "210": 0.4162,
      "230": 0.2872,
-     "260": 0.1442,
-     "290": 0.063,
-     "240": 0.2343
+     "260": 0.1333,
+     "290": 0.0567,
+     "240": 0.2395
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "dylan-harper-20060302",
+     "jared-mccain-20040220",
+     "miles-bridges-19980321",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Dylan Harper",
+     "Jared McCain",
+     "Miles Bridges",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T02:00Z",
+    "mu": 207.0,
+    "p": {
+     "150": 0.7973,
+     "180": 0.6182,
+     "210": 0.4115,
+     "230": 0.2867,
+     "260": 0.1383,
+     "290": 0.0588,
+     "240": 0.2375
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "immanuel-quickley-19990617",
+     "jared-mccain-20040220",
+     "anthony-black-20040120",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Immanuel Quickley",
+     "Jared McCain",
+     "Anthony Black",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T00:30Z",
+    "mu": 208.5,
+    "p": {
+     "150": 0.807,
+     "180": 0.6182,
+     "210": 0.4168,
+     "230": 0.2865,
+     "260": 0.1447,
+     "290": 0.056,
+     "240": 0.2303
+    }
+   },
+   {
+    "slugs": [
+     "nikola-vucevic-19901024",
+     "collin-murray-boyles-20050610",
+     "brandon-miller-20021122",
+     "jared-mccain-20040220",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Nikola Vučević",
+     "Collin Murray-Boyles",
+     "Brandon Miller",
+     "Jared McCain",
+     "Cooper Flagg"
+    ],
+    "stars": 15.5,
+    "lock": "2026-12-29T00:30Z",
+    "mu": 207.3,
+    "p": {
+     "150": 0.8037,
+     "180": 0.62,
+     "210": 0.4098,
+     "230": 0.2855,
+     "260": 0.147,
+     "290": 0.0602,
+     "240": 0.2345
     }
    },
    {
@@ -7118,71 +8882,127 @@
     ],
     "stars": 16.0,
     "lock": "2026-12-29T00:30Z",
-    "mu": 207.4,
+    "mu": 208.4,
     "p": {
-     "150": 0.8107,
-     "180": 0.6237,
-     "210": 0.4178,
-     "230": 0.2872,
-     "260": 0.1422,
-     "290": 0.0563,
-     "240": 0.2377
+     "150": 0.8073,
+     "180": 0.6208,
+     "210": 0.4135,
+     "230": 0.2848,
+     "260": 0.1398,
+     "290": 0.0595,
+     "240": 0.2342
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "kevin-durant-19880929",
+     "jared-mccain-20040220",
+     "miles-bridges-19980321",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Kevin Durant",
+     "Jared McCain",
+     "Miles Bridges",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T02:00Z",
+    "mu": 207.9,
+    "p": {
+     "150": 0.807,
+     "180": 0.6193,
+     "210": 0.4078,
+     "230": 0.2843,
+     "260": 0.1445,
+     "290": 0.0578,
+     "240": 0.227
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "jaden-mcdaniels-20000929",
+     "jared-mccain-20040220",
+     "ja-morant-19990810",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Jaden McDaniels",
+     "Jared McCain",
+     "Ja Morant",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T03:30Z",
+    "mu": 207.1,
+    "p": {
+     "150": 0.7995,
+     "180": 0.614,
+     "210": 0.4088,
+     "230": 0.2842,
+     "260": 0.1423,
+     "290": 0.0578,
+     "240": 0.2368
+    }
+   },
+   {
+    "slugs": [
+     "brandon-miller-20021122",
+     "brayden-burries-20050918",
+     "jared-mccain-20040220",
+     "paul-george-19900502",
+     "cooper-flagg-20061221"
+    ],
+    "names": [
+     "Brandon Miller",
+     "Brayden Burries",
+     "Jared McCain",
+     "Paul George",
+     "Cooper Flagg"
+    ],
+    "stars": 16.0,
+    "lock": "2026-12-29T01:00Z",
+    "mu": 205.7,
+    "p": {
+     "150": 0.7932,
+     "180": 0.6072,
+     "210": 0.4073,
+     "230": 0.2842,
+     "260": 0.1425,
+     "290": 0.0582,
+     "240": 0.2372
     }
    },
    {
     "slugs": [
      "nikola-vucevic-19901024",
-     "brandon-miller-20021122",
-     "vj-edgecombe-20050730",
-     "donovan-mitchell-19960907",
-     "cooper-flagg-20061221"
-    ],
-    "names": [
-     "Nikola Vučević",
-     "Brandon Miller",
-     "VJ Edgecombe",
-     "Donovan Mitchell",
-     "Cooper Flagg"
-    ],
-    "stars": 16.0,
-    "lock": "2026-12-29T01:00Z",
-    "mu": 206.5,
-    "p": {
-     "150": 0.7947,
-     "180": 0.6142,
-     "210": 0.4068,
-     "230": 0.2872,
-     "260": 0.1455,
-     "290": 0.0612,
-     "240": 0.2343
-    }
-   },
-   {
-    "slugs": [
-     "luguentz-dort-19990419",
-     "lamelo-ball-20010822",
+     "james-harden-19890826",
      "brandon-miller-20021122",
      "jared-mccain-20040220",
      "cooper-flagg-20061221"
     ],
     "names": [
-     "Luguentz Dort",
-     "LaMelo Ball",
+     "Nikola Vučević",
+     "James Harden",
      "Brandon Miller",
      "Jared McCain",
      "Cooper Flagg"
     ],
-    "stars": 16.0,
-    "lock": "2026-12-29T03:30Z",
-    "mu": 205.0,
+    "stars": 15.5,
+    "lock": "2026-12-29T01:00Z",
+    "mu": 206.7,
     "p": {
-     "150": 0.7908,
-     "180": 0.6163,
-     "210": 0.411,
-     "230": 0.2858,
-     "260": 0.1453,
-     "290": 0.0657,
-     "240": 0.2285
+     "150": 0.808,
+     "180": 0.6147,
+     "210": 0.4122,
+     "230": 0.2837,
+     "260": 0.1427,
+     "290": 0.0578,
+     "240": 0.2255
     }
    }
   ]
@@ -7194,15 +9014,15 @@
     "spread_home": -4.6,
     "total": 227.2,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-28T08:01Z"
+    "recorded": "2026-12-28T15:07Z"
    },
    "odds": {
-    "spread_home": -4.5,
+    "spread_home": -4.0,
     "total": 223.5,
     "book": "Pinnacle",
-    "recorded": "2026-12-28T08:01Z",
-    "ml_home": -183,
-    "ml_away": 160
+    "recorded": "2026-12-28T15:07Z",
+    "ml_home": -171,
+    "ml_away": 153
    }
   },
   "CLE@BOS": {
@@ -7211,15 +9031,15 @@
     "spread_home": -9.4,
     "total": 224.0,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-28T08:01Z"
+    "recorded": "2026-12-28T15:07Z"
    },
    "odds": {
     "spread_home": -10.5,
     "total": 222.5,
     "book": "Pinnacle",
-    "recorded": "2026-12-28T08:01Z",
-    "ml_home": -405,
-    "ml_away": 325
+    "recorded": "2026-12-28T15:07Z",
+    "ml_home": -393,
+    "ml_away": 328
    }
   },
   "GSW@PHX": {
@@ -7228,13 +9048,15 @@
     "spread_home": -0.4,
     "total": 226.5,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-28T08:01Z"
+    "recorded": "2026-12-28T15:07Z"
    },
    "odds": {
     "spread_home": -9.5,
-    "total": 218.5,
-    "book": "Bovada",
-    "recorded": "2026-12-28T08:01Z"
+    "total": 219.5,
+    "book": "Pinnacle",
+    "recorded": "2026-12-28T15:07Z",
+    "ml_home": -360,
+    "ml_away": 303
    }
   },
   "MIN@DEN": {
@@ -7243,15 +9065,15 @@
     "spread_home": 2.1,
     "total": 227.9,
     "book": "estimation (matchs joués)",
-    "recorded": "2026-12-28T08:01Z"
+    "recorded": "2026-12-28T15:07Z"
    },
    "odds": {
     "spread_home": -5.5,
-    "total": 230.0,
+    "total": 231.5,
     "book": "Pinnacle",
-    "recorded": "2026-12-28T08:01Z",
-    "ml_home": -207,
-    "ml_away": 179
+    "recorded": "2026-12-28T15:07Z",
+    "ml_home": -204,
+    "ml_away": 181
    }
   }
  },
