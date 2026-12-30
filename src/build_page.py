@@ -50,6 +50,26 @@ def fr_time(tip_utc: str) -> str:
     return f"{JOURS[dt.weekday()]} {dt.day} · {dt:%Hh%M}"
 
 
+def add_night_stars(players, slugs):
+    """Ajoute à chaque ancien match les étoiles du joueur ce soir-là (journal, depuis le 12/11).
+
+    Soir absent du journal : étoiles du soir connu le plus proche, marquées approx (« ~ » dans la page)."""
+    known = {}
+    for f in (ROOT / "journal").glob("20*.json"):
+        j = json.loads(f.read_text(encoding="utf-8"))
+        for slug, r in j["players"].items():
+            known.setdefault(slug, {})[j["night"]] = r["stars"]
+    day = lambda n: datetime.fromisoformat(n).toordinal()
+    for p, slug in zip(players, slugs):
+        mine = known.get(slug, {})
+        for m in p["last"]:
+            if m["n"] in mine:
+                m["st"] = mine[m["n"]]
+            else:
+                m["st"] = mine[min(mine, key=lambda n: abs(day(n) - day(m["n"])))] if mine else p["stars"]
+                m["approx"] = True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nuits", type=int, default=2)
@@ -113,6 +133,10 @@ def main():
             "volK": round(p.get("vol_k", 1.0), 3),
             "l10": p.get("l10_sorare"),
         })
+    try:  # simple affichage : ne doit jamais empêcher la page de sortir
+        add_night_stars(players, [p["slug"] for p in pool])
+    except Exception as e:
+        print(f"Étoiles du soir non ajoutées : {e!r}")
     games = []
     for g in sorted(sched, key=lambda g: g["tip_utc"]):
         key = f"{g['away']}@{g['home']}:{g['night']}"

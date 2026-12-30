@@ -167,13 +167,11 @@ a { color: var(--accent); }
 .tile { background: var(--chip); border-radius: 10px; padding: 7px 8px; min-width: 0; }
 .tile .v { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
 .tile .k { font-size: 11px; line-height: 1.25; color: var(--muted); }
-.spark { display: flex; align-items: flex-end; gap: 3px; height: 92px; position: relative; margin: 10px 0 4px; }
-.spark .bar { flex: 1; min-width: 0; border-radius: 4px 4px 0 0; position: relative; }
-.spark .bar:hover { outline: 2px solid var(--ink); outline-offset: 1px; }
-.spark .proj { position: absolute; left: 0; right: 0; border-top: 2px dashed var(--ink); opacity: .55; pointer-events: none; }
-.spark .proj span { position: absolute; right: 0; top: -17px; font-size: 11px; background: var(--bg); padding: 0 4px; }
 .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 11.5px; color: var(--muted); }
 .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+.legend i.want { width: 14px; height: 2px; border-radius: 0; background: var(--ink); vertical-align: 4px; }
+.lastg { display: block; width: 100%; max-width: 460px; margin: 10px auto 8px; }
+.score.gap { font-size: 13px; min-width: 3.9em; white-space: nowrap; }
 .pbar { background-repeat: no-repeat; }
 .searchwrap { position: relative; }
 .searchwrap input { padding-left: 34px; }
@@ -763,6 +761,58 @@ const n1 = x => (Math.round(x * 10) / 10).toLocaleString("fr-FR");
 const n2 = x => (Math.round(x * 100) / 100).toLocaleString("fr-FR");
 const odd = a => { const s = String(a).trim(); return s.toUpperCase() === "EVEN" ? "+100" : (+s > 0 && !s.startsWith("+") ? "+" + s : s); };
 
+// ---- 15 derniers matchs : score contre 10 pts attendus par étoile, au prix du soir du match ----
+// Mesuré le 30/12 sur 4 064 matchs : moyenne réelle à 1,3 pt de l'attendu, moins de 5 pts à chaque niveau d'étoiles.
+const PTS_PER_STAR = 10;
+// Écart moyen par joueur qu'il faut pour un palier : 5 joueurs, plafond d'étoiles plein,
+// bonus de carte de 5 % (moyenne des équipes proposées). 230 pts = +12, 260 = +18.
+const paceGap = t => Math.round((t / 1.05 - D.baseCap * PTS_PER_STAR) / 5);
+const GAP_TOP = paceGap(D.targets[3]), GAP_HUGE = paceGap(D.targets[4]);
+const GAP_COLORS = [["#e24b4a", "#fff"], ["#f28c4b", "#4a1b0c"], ["#f5cf4f", "#412402"], ["#a5d06a", "#173404"], ["#3f9142", "#fff"]];
+const gapLevel = g => g <= -10 ? 0 : g < -5 ? 1 : g <= 5 ? 2 : g < GAP_TOP ? 3 : 4;
+const sgnGap = g => (g > 0 ? "+" : g < 0 ? "−" : "") + Math.abs(g);
+function lastGames(p) {
+  const ms = [...p.last].reverse().map(m => {
+    const st = m.st !== undefined ? m.st : p.stars;
+    return { ...m, st, approx: m.approx || m.st === undefined, want: st * PTS_PER_STAR, gap: Math.round(m.s - st * PTS_PER_STAR),
+      day: (m.n || m.d).split("-").reverse().slice(0, 2).join("/") };
+  });
+  if (!ms.length) return "";
+  const starTxt = m => (m.approx ? "~" : "") + String(m.st).replace(".", ",");
+  const avg = mean(ms.map(m => m.s - m.want)), won = D.targets.filter(t => avg >= paceGap(t)).length;
+  const W = 346 / Math.max(ms.length, 8), base = 180, H = 140 / Math.max(40, ...ms.map(m => m.s), ...ms.map(m => m.want));
+  let svg = "";
+  ms.forEach((m, i) => {
+    const h = Math.max(2, m.s * H), mid = i * W + W / 2, line = base - m.want * H;
+    const top = base - h > line && base - h - 18 < line ? line - 5 : base - h - 5;  // score au-dessus du trait s'il tombait dessus
+    svg += `<g><title>Nuit du ${m.day} : ${n1(m.s)} pts en ${m.min} min, ${m.want} attendus à ${starTxt(m)}★</title>
+      <rect x="${i * W + 2.5}" y="${base - h}" width="${W - 5}" height="${h}" rx="3" fill="${GAP_COLORS[gapLevel(m.gap)][0]}"/>
+      <text x="${mid}" y="${top}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">${Math.round(m.s)}</text>
+      ${m.gap >= GAP_HUGE ? `<text x="${mid}" y="${top - 13}" text-anchor="middle" font-size="13" fill="var(--good)">✦</text>` : ""}</g>`;
+  });
+  for (let a = 0, b; a < ms.length; a = b) {  // un trait et une étiquette par période au même prix
+    for (b = a + 1; b < ms.length && ms[b].st === ms[a].st;) b++;
+    const x1 = a * W + 1, x2 = b * W - 1, y = base - ms[a].want * H;
+    const label = (ms.slice(a, b).every(m => m.approx) ? "~" : "") + String(ms[a].st).replace(".", ",") + (x2 - x1 > 32 || ms[a].st % 1 === 0 ? "★" : "");
+    svg += `<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" stroke="var(--ink)" stroke-width="2"/>
+      <rect x="${x1}" y="${base + 6}" width="${x2 - x1}" height="20" rx="4" fill="var(--chip)"/>
+      <text x="${(x1 + x2) / 2}" y="${base + 20}" text-anchor="middle" font-size="11.5" fill="var(--ink)">${label}</text>`;
+  }
+  const key = (i, txt) => `<span><i style="background:${GAP_COLORS[i][0]}"></i>${txt}</span>`;
+  return `<h3>${ms.length > 1 ? `${ms.length} derniers matchs` : "Dernier match"}</h3>
+    <div class="card">
+      <div><span class="big">${sgnGap(Math.round(avg))} pts</span> <span class="small muted">par match contre l'attendu · <b>${won ? `rythme palier ${won}` : "sous le rythme du palier 1"}</b></span></div>
+      <div class="small muted">Attendu : ${PTS_PER_STAR} pts par étoile, au prix du soir du match.</div>
+      <svg class="lastg" viewBox="0 0 346 208" role="img" aria-label="Scores des ${ms.length} derniers matchs, du plus ancien au plus récent, comparés à ${PTS_PER_STAR} points attendus par étoile">${svg}</svg>
+      <div class="legend"><span><i class="want"></i>attendu</span>${key(0, "raté")}${key(1, "faible")}${key(2, "normal")}${key(3, "bien")}${key(4, "rythme palier 4")}<span><b class="pct-good">✦</b> rythme palier 5</span></div></div>
+    <table class="t"><tr><th>Nuit du</th><th class="r">Min</th><th class="r">Prix</th><th class="r">Attendu</th><th class="r">Score</th><th class="r">Écart</th></tr>
+      ${[...ms].reverse().map(m => { const [bg, ink] = GAP_COLORS[gapLevel(m.gap)];
+        return `<tr><td>${m.day}</td><td class="r">${m.min}</td><td class="r">${starTxt(m)}★</td><td class="r muted">${m.want}</td><td class="r"><b>${n1(m.s)}</b></td>
+        <td class="r"><span class="score gap" style="background:${bg};color:${ink}">${sgnGap(m.gap)}${m.gap >= GAP_HUGE ? " ✦" : ""}</span></td></tr>`; }).join("")}</table>
+    <div class="src" style="margin-top:6px">Scores bruts, sans bonus de carte.${ms.some(m => m.approx) ? " « ~ » : étoiles de ce soir-là inconnues, celles du soir connu le plus proche." : ""}
+      Rythme palier : écart moyen par joueur qu'il faut à une équipe de ${D.baseCap}★ avec 5 % de bonus de carte (${sgnGap(GAP_TOP)} pour ${D.targets[3]} pts, ${sgnGap(GAP_HUGE)} pour ${D.targets[4]}).</div>`;
+}
+
 function openDetail(id) {
   const p = byId[id], g = G[p.game];
   const raw = p.comps.reduce((a, c) => a + c.pts, 0);
@@ -823,18 +873,7 @@ function openDetail(id) {
       : "Pas encore de cotes : match supposé serré, total moyen de la ligue"}.
       Points attendus de ${p.team} : ${n1(teamPts)}${p.usesProps ? "" : `, d'où × ${n2(p.pace)} de rythme`}.</div>
 
-    <h3>15 derniers matchs (score Sorare recalculé)</h3>
-    ${(() => { const raw0 = p.exp / (1 + p.bonus), ms = [...p.last].reverse(), top = Math.max(raw0, ...ms.map(m => m.s), 10) * 1.1;
-      const day = m => m.d.split("-").reverse().slice(0, 2).join("/");
-      return ms.length ? `<div class="legend"><span><i style="${mixBg("--good", 45)}"></i>au-dessus de la projection</span>
-          <span><i style="background:var(--chip)"></i>à ±10 %</span><span><i style="${mixBg("--bad", 45)}"></i>en dessous</span></div>
-        <div class="spark" role="img" aria-label="Scores des ${ms.length} derniers matchs, du plus ancien au plus récent, comparés à la projection de ${Math.round(raw0)} pts">
-          ${ms.map(m => `<div class="bar" style="height:${Math.max(3, m.s / top * 100)}%;${vsStyle(m.s, raw0)}" title="${day(m)} : ${n1(m.s)} pts en ${m.min} min"></div>`).join("")}
-          <div class="proj" style="bottom:${raw0 / top * 100}%"><span>projection ${Math.round(raw0)}</span></div></div>
-        <div class="src">Du plus ancien (à gauche) au plus récent. Projection sans bonus de carte, pour comparer au score brut.</div>` : ""; })()}
-    <table class="t"><tr><th>Date</th><th class="r">Min</th><th class="r">Score</th></tr>
-      ${p.last.map(m => `<tr><td>${m.d.split("-").reverse().slice(0, 2).join("/")}</td><td class="r">${m.min}</td>
-        <td class="r"><span class="score" style="font-size:13px;${vsStyle(m.s, p.exp / (1 + p.bonus))}">${n1(m.s)}${vsArrow(m.s, p.exp / (1 + p.bonus))}</span></td></tr>`).join("")}</table>
+    ${lastGames(p)}
     <div class="src" style="margin-top:6px">Source : API publique Sorare (stats officielles des matchs), barème Sorare appliqué.</div>`;
   document.getElementById("sheet").classList.add("open");
   document.getElementById("close").onclick = closeDetail;
@@ -1011,6 +1050,7 @@ function renderMethod() {
         <tr><td style="width:34%"><b>Moyenne</b></td><td class="small">Score moyen de l'équipe sur ces simulations. Une équipe peut avoir une meilleure moyenne mais moins de chances de passer un palier élevé, si elle est moins explosive.</td></tr>
         <tr><td style="width:34%"><b>pts (à droite d'un joueur)</b></td><td class="small">Score Sorare estimé s'il joue, bonus de carte compris.</td></tr>
         <tr><td style="width:34%"><b>x/★</b></td><td class="small">Points estimés par étoile dépensée : le rapport qualité-prix du joueur.</td></tr>
+        <tr><td style="width:34%"><b>attendu, rythme palier (fiche joueur)</b></td><td class="small">Attendu : 10 pts par étoile, au prix du soir du match, c'est le match normal. Rythme palier 4 ou 5 : si les 5 joueurs dépassent chacun leur attendu d'autant, l'équipe passe le palier.</td></tr>
         <tr><td style="width:34%"><b>figée</b></td><td class="small">Heure où l'équipe se verrouille : le premier coup d'envoi parmi ses 5 joueurs, heure de Paris.</td></tr>
         <tr><td style="width:34%"><b>Palier</b></td><td class="small">Seuil de points du Set (230, 260, 290…). Le sélecteur en haut change le classement des équipes.</td></tr>
         <tr><td style="width:34%"><b>props</b></td><td class="small">Cotes des bookmakers sur les stats d'un joueur (plus ou moins de X points, rebonds, passes, 3 pts). Sources : Bovada (plusieurs seuils par stat), sinon Pinnacle (un seuil).</td></tr>

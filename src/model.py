@@ -96,6 +96,11 @@ def norm(name: str) -> str:
     return re.sub(r"[^a-z]", "", s)
 
 
+def us_night(utc: str) -> str:
+    """Soir américain d'un match, d'après son heure UTC (coups d'envoi entre 15 h et 4 h UTC)."""
+    return (datetime.fromisoformat(utc.replace("Z", "+00:00")) - timedelta(hours=10)).date().isoformat()
+
+
 def role_of(median_min: float) -> str:
     return "titulaire" if median_min >= 28 else "remplaçant" if median_min <= 20 else "milieu"
 
@@ -199,7 +204,8 @@ def build_player(p, games_hist, bonus, edition, game, lineup, inj_espn, now_utc)
         "sd_min": max(MIN_SD_FLOOR, st.pstdev(mins[:10])),
         "rates": rates, "rate": st.mean(rates), "l5": st.mean(scores[:5]),
         "reasons": reasons, "pct_src": pct_src, "min_rule": min_rule,
-        "last": [{"d": g["basketballGame"]["date"][:10], "min": g["minsPlayed"], "s": round(sc, 1)}
+        # d : date UTC ; n : soir du match aux États-Unis, la clé du journal.
+        "last": [{"d": g["basketballGame"]["date"][:10], "n": us_night(g["basketballGame"]["date"]), "min": g["minsPlayed"], "s": round(sc, 1)}
                  for g, sc in zip(played, scores)],
     }
 
