@@ -1,5 +1,54 @@
 [
  {
+  "date": "2026-12-30",
+  "type": "note",
+  "titre": "Note du lundi (faite le 30/12)",
+  "texte": "Aucune correction du modèle : quatre verdicts conclus, aucune action ne passe le test sur les nuits récentes. La trouvaille : les projections des joueurs sans props sont trop étalées, les petites trop basses et les grosses trop hautes. Rien à décider.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/notes/2026-12-30.md"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "note",
+  "titre": "Verdict ajouté : projections sans props trop étalées",
+  "texte": "Un écart de 10 pts entre deux projections sans props ne vaut plus que 5,1 pts réels (421 joueurs du 21 au 28/12). Les rapprocher de leur moyenne fait passer l'écart quadratique de 9,29 à 9,01 sur le passé. Jugé à partir de ce soir, clos le 11/01 sinon.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "note",
+  "titre": "Verdict ajouté : mélange Sorare sans props",
+  "texte": "Mélanger 25 % de projection Sorare réduit l'erreur de 0,27 pt pour les joueurs sans props (286 joueurs, z 3,1), et de rien pour les autres. Jugé à partir de ce soir sur les seuls joueurs sans props, clos le 11/01 sinon.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "note",
+  "titre": "Verdict ajouté : fourchette des petites projections",
+  "texte": "Sous 10 pts projetés sans props, 48 % des joueurs tombent dans leur fourchette pour 68 % attendus (329 joueurs depuis le 14/12). Jugé à partir de ce soir ; s'il se confirme, un plancher d'écart-type sera testé puis appliqué.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/src/verdicts.py"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "etabli",
+  "titre": "Matchs lents : effet vrai, rien à coder",
+  "texte": "Les remplaçants sans props des matchs lents jouent 2,2 min de plus que prévu (85 joueurs, z 3,01). Mais leur ajouter des minutes dégrade l'erreur moyenne sur les nuits récentes (7,50 à 7,56). Échéance close.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "etabli",
+  "titre": "Fourchette : les petites projections en cause",
+  "texte": "Le défaut vient des joueurs sans props projetés sous 10 pts. Élargir tout le monde dégraderait ceux à 15 pts ou plus, qui comptent pour tes équipes : réglage gardé.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "echeance",
+  "titre": "Plancher des joueurs sans props : la correction tient",
+  "texte": "Depuis le réglage du 14/12, 10 % des joueurs sans props tombent sous leur 10e centile, pour 10 % attendus (717 joueurs). Échéance close.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
   "date": "2026-12-24",
   "type": "echeance",
   "titre": "Report de minutes après blessure : rien à coder",

@@ -37,6 +37,11 @@ LENTBANC_FROM = "2026-12-21"  # verdict « lent_banc » ajouté le 21/12 (passe 
 CHOIX_FROM = "2026-12-21"  # verdict « choix_sans_props » ajouté le 21/12 (passe du lundi) : idem
 MIX_FROM = "2026-12-23"  # verdicts « melange_sorare » et « stars_45 » ajoutés le 23/12 (rejeu des soirs) : jugés seulement sur les nuits suivantes
 
+PENTE_FROM = "2026-12-30"  # verdicts « pente_hist », « melange_hist » et « fourchette_petits » ajoutés le 30/12 : idem
+# Droite réel = a + b x projection des joueurs sans props, apprise sur les nuits du 24/11 au 28/12 (1 643 joueurs).
+# Figée : ne pas la réapprendre tant que le verdict « pente_hist » n'est pas tranché.
+PENTE_A, PENTE_B = 3.48, 0.71
+
 
 def _load():
     nights = []
@@ -261,6 +266,41 @@ def compute():
             f"{st.mean(x for x, _ in big):+.1f} pts en moyenne sur {len(big)} joueurs", z, len(big), len(big) / n_nights,
             "rabaisser ces projections (souvent des remplaçants promus estimés sur leurs meilleurs matchs)"))
 
+    # 5 bis. Projections sans props trop étalées (passe du 30/12) : les basses sont trop basses, les hautes trop hautes.
+    # Trouvé sur le passé : pente réel contre projection 0,84 du 24/11 au 13/12 (793 joueurs), 0,62 du 14 au 20/12 (429),
+    # 0,51 du 21 au 28/12 (421). Jugé en écart quadratique (on corrige une moyenne), seulement à partir du 30/12.
+    nph = [(r, p) for n, r, p in played if n >= PENTE_FROM and not p.get("usesProps") and p.get("exp", 0) > 0]
+    nn_h = max(1, len({b["night"] for b, _ in nights if b["night"] >= PENTE_FROM}))
+    act_pe = ("remplacer la projection des joueurs sans props par PENTE_A + PENTE_B x projection (src/soirs.py), si l'erreur moyenne "
+              "de ceux projetés 15 pts ou plus ne se dégrade pas non plus, à la passe du lundi")
+    q_pe = "Rapprocher les projections sans props de leur moyenne les rend-il plus justes ?"
+    dq = [(r["actual"] - p["exp"]) ** 2 - (r["actual"] - PENTE_A - PENTE_B * p["exp"]) ** 2 for r, p in nph]
+    if len(dq) > 10 and st.stdev(dq) > 0:
+        rm = lambda f: math.sqrt(st.mean((r["actual"] - f(p["exp"])) ** 2 for r, p in nph))
+        out.append(_item("pente_hist", q_pe,
+                         f"écart quadratique {rm(lambda e: e):.2f} -> {rm(lambda e: PENTE_A + PENTE_B * e):.2f} pts sur {len(dq)} "
+                         f"joueurs depuis le {PENTE_FROM[8:]}/{PENTE_FROM[5:7]}",
+                         st.mean(dq) / (st.stdev(dq) / math.sqrt(len(dq))), len(dq), len(dq) / nn_h, act_pe))
+    else:
+        out.append(_item("pente_hist", q_pe, "piste du 30/12 (pente 0,84 puis 0,62 puis 0,51 ; hors échantillon 9,29 -> 9,01 pts depuis "
+                         f"le 21/12, 421 joueurs), jugée à partir du {PENTE_FROM[8:]}/{PENTE_FROM[5:7]} : pas encore assez de cas "
+                         f"({len(dq)})", None, 0, 1, act_pe))
+
+    # 5 ter. Fourchette des petits projetés (passe du 30/12) : sans props sous 10 pts, 47,7 % dans ±1 écart-type depuis le
+    # 14/12 (329 joueurs), contre 76 % à 15 pts ou plus (274). C'est ce qui porte le verdict « fourchette ».
+    pt = [(r, p) for r, p in nph if p["exp"] < 10 and p.get("sd", 0) > 0]
+    act_pt = ("écart-type des joueurs sans props = racine de (8 x (1 + bonus))² + (0,5 x écart-type actuel)² (src/soirs.py), après "
+              "contrôle sur les nuits depuis le 30/12, à la passe du lundi")
+    q_pt = "La fourchette des joueurs sans props projetés sous 10 pts est-elle bien réglée (68 %) ?"
+    if len(pt) > 10:
+        frac = sum(abs(r["actual"] - p["exp"]) <= p["sd"] for r, p in pt) / len(pt)
+        out.append(_item("fourchette_petits", q_pt,
+                         f"{frac:.0%} dans la fourchette sur {len(pt)} joueurs depuis le {PENTE_FROM[8:]}/{PENTE_FROM[5:7]}",
+                         (frac - 0.68) / math.sqrt(0.68 * 0.32 / len(pt)), len(pt), len(pt) / nn_h, act_pt))
+    else:
+        out.append(_item("fourchette_petits", q_pt, "piste du 30/12 (48 % depuis le 14/12, 329 joueurs), jugée à partir du "
+                         f"{PENTE_FROM[8:]}/{PENTE_FROM[5:7]} : pas encore assez de cas ({len(pt)})", None, 0, 1, act_pt))
+
     # 6. Chance de jouer des incertains (moins de 70 %).
     unc = [r for b, _ in nights if b["night"] >= BENCH_RECAL for r in b["joueurs"] if 0 < r["pct"] < 0.7]
     if not unc:
@@ -274,7 +314,7 @@ def compute():
         out.append(_item(
             "presence", "La chance de jouer des incertains est-elle juste ?",
             f"{exp_ / len(unc):.0%} prévu, {obs / len(unc):.0%} ont joué ({len(unc)} joueurs)", z, len(unc),
-            len(unc) / n_nights, "réajuster BENCH_PCT_A et BENCH_PCT_B (règle des fins de banc du 24/11)"))
+            len(unc) / n_nights, "réajuster BENCH_PCT_A et BENCH_PCT_B (testé le 30/12 : pas confirmé hors échantillon, voir l'échéancier)"))
 
     # 7. Rythme (matchs rapides contre lents, toutes nuits) : chantier fermé le 14/12, verdict retiré le 21/12 (il
     # mélangeait les nuits d'avant le retrait d'ADJ_LOW_TOTAL). Remplacé par « lent_banc » ci-dessous.
@@ -295,7 +335,8 @@ def compute():
             "lent_banc", "Les remplaçants sans props des matchs lents font-ils mieux que prévu ?",
             f"écart réduit {st.mean(slow):+.2f} en match lent ({len(slow)} joueurs, {st.mean(dm) if dm else 0:+.1f} min) contre "
             f"{st.mean(rest):+.2f} pour les autres remplaçants sans props ({len(rest)}) depuis le "
-            f"{LENTBANC_FROM[8:]}/{LENTBANC_FROM[5:7]}", z, len(slow), len(slow) / max(1, nn), act_lb))
+            f"{LENTBANC_FROM[8:]}/{LENTBANC_FROM[5:7]}", z, len(slow), len(slow) / max(1, nn),
+            "rien à coder : ajouter des minutes a été testé le 30/12 et dégrade l'erreur moyenne hors échantillon (voir CONNAISSANCES.md)"))
     else:
         out.append(_item("lent_banc", "Les remplaçants sans props des matchs lents font-ils mieux que prévu ?",
                          "piste du 21/12 (+0,96 écart-type et +2,4 min du 14 au 19/12, 76 joueurs, contre +0,16 pour les "
@@ -371,6 +412,21 @@ def compute():
         out.append(_item("melange_sorare", "Mélanger 25 % de projection Sorare à la nôtre la rend-elle plus juste ?",
                          f"piste du 23/12, jugée à partir du {MIX_FROM[8:]}/{MIX_FROM[5:7]} : pas encore assez de cas ({len(mx)})",
                          None, 0, 1, act_mx))
+
+    # 10 bis b. Le même mélange, jugé sur les seuls joueurs sans props, ceux que l'action vise (passe du 30/12). Sur le passé
+    # depuis le 23/12 : 0,27 pt (286 joueurs, z 3,1) sans props, -0,01 (514) avec : le verdict d'ensemble dilue l'effet.
+    mh = [abs(r["actual"] - p["exp"]) - abs(r["actual"] - 0.75 * p["exp"] - 0.25 * p["sorare"] * (1 + p["bonus"]))
+          for r, p in nph if p.get("sorare")]
+    act_mh = ("mélanger 25 % de projection Sorare aux joueurs sans props, à la passe du lundi ; si « pente_hist » conclut aussi, "
+              "appliquer d'abord la pente et n'ajouter le mélange que s'il réduit encore l'écart quadratique")
+    q_mh = "Pour les seuls joueurs sans props, mélanger 25 % de projection Sorare aide-t-il ?"
+    if len(mh) > 10 and st.stdev(mh) > 0:
+        out.append(_item("melange_hist", q_mh, f"erreur réduite de {st.mean(mh):+.2f} pt par joueur ({len(mh)} joueurs) depuis le "
+                         f"{PENTE_FROM[8:]}/{PENTE_FROM[5:7]}", st.mean(mh) / (st.stdev(mh) / math.sqrt(len(mh))), len(mh),
+                         len(mh) / nn_h, act_mh))
+    else:
+        out.append(_item("melange_hist", q_mh, "piste du 30/12 (0,27 pt depuis le 23/12, 286 joueurs, z 3,1), jugée à partir du "
+                         f"{PENTE_FROM[8:]}/{PENTE_FROM[5:7]} : pas encore assez de cas ({len(mh)})", None, 0, 1, act_mh))
 
     # 10 ter. Joueurs à 4,5 ou 5 étoiles projetés 20 pts ou plus : au-dessus de leur projection ? (piste du 23/12)
     s45 = [(r["actual"] - p["exp"]) / (1 + p["bonus"]) for n, r, p in played
@@ -611,18 +667,34 @@ ECHEANCES = [
                  "remplaçants des matchs lents (verdict lent_banc). Appris avant le 14/12, l'écart de minutes aurait le mauvais signe",
      "analyse": "mesurer l'écart de minutes sur les nuits avant le 14/12, le vérifier sur les nuits depuis ; s'il améliore "
                 "l'erreur moyenne, le retirer aux minutes des joueurs sans props non promus à la passe du lundi"},
-    {"date": "2026-12-28", "verdict": None, "sujet": "Queue basse des joueurs sans props après DISP_HIST bas 1,4",
-     "contexte": "appliqué le 14/12 : hors échantillon 16,4 % -> 10,9 % sous le 10e centile depuis le 30/11 (422 joueurs). "
-                 "Une partie de l'excès vient du biais des joueurs sans props depuis le 03/12 (-2,2 pts, 284 joueurs)",
-     "analyse": "relire le verdict queue_basse depuis le 14/12 : entre 7 et 13 %, clore ; au-dessus, distinguer biais et largeur "
-                "avant de toucher DISP_HIST ; sous 7 %, revenir à 1,3"},
-    {"date": "2027-01-04", "verdict": "lent_banc", "sujet": "Remplaçants sans props des matchs lents",
-     "contexte": "passe du lundi 21/12 : du 14 au 19/12, +0,96 écart-type et +2,4 min (76 joueurs) contre +0,16 pour les autres "
-                 "remplaçants sans props (219) ; du 24/11 au 13/12, +0,09 (161) contre +0,00 (476). Rouvre le chantier rythme "
-                 "(fermé le 14/12) sur données nouvelles ; l'effet passe par les minutes, pas par pace_slope",
-     "analyse": "si tranché : mesurer l'écart de minutes des remplaçants sans props des matchs lents avant le 21/12, le vérifier "
-                "depuis, l'ajouter à leurs minutes à la passe du lundi si l'erreur moyenne ne se dégrade pas ; le 04/01 sans "
-                "conclusion, clore"},
+    {"date": "2027-01-11", "verdict": "pente_hist", "sujet": "Projections sans props trop étalées",
+     "contexte": "passe du 30/12 : pente réel contre projection 0,84 (24/11 au 13/12), 0,62 (14 au 20/12), 0,51 (21 au 28/12). Sous 8 pts, "
+                 "+4,1 pts depuis le 14/12 (207 joueurs) ; à 20 pts ou plus, trop haut. Hors échantillon, appris avant le 21/12 : écart "
+                 "quadratique 9,29 -> 9,01 (421 joueurs, z 4,6). Le recalage global refusé le 23/11 portait sur tous les joueurs et 5 "
+                 "nuits ; ici, sans props seulement et données nouvelles. Recoupe hist25 et choix_sans_props",
+     "analyse": "si tranché : appliquer PENTE_A et PENTE_B aux projections sans props dans soirs.py si les 15 pts ou plus ne se dégradent "
+                "pas, puis faire repartir hist25, choix_sans_props, sans_props et fourchette ; le 11/01 sans conclusion, clore"},
+    {"date": "2027-01-11", "verdict": "melange_hist", "sujet": "Mélange Sorare, joueurs sans props seulement",
+     "contexte": "passe du 30/12 : depuis le 23/12, erreur réduite de 0,27 pt sans props (286, z 3,1), rien avec props (-0,01, 514)",
+     "analyse": "si tranché : traiter après pente_hist ; n'ajouter le mélange que s'il réduit encore l'écart quadratique une fois la "
+                "pente appliquée ; le 11/01 sans conclusion, clore"},
+    {"date": "2027-01-11", "verdict": "fourchette_petits", "sujet": "Fourchette des joueurs sans props projetés sous 10 pts",
+     "contexte": "passe du 30/12 : 48 % dans ±1 écart-type depuis le 14/12 (329), contre 76 % à 15 pts ou plus (274). Élargir tout le monde "
+                 "(SD_WIDEN_HIST 1,5) remet l'ensemble à 68 % mais dégrade les 15 pts ou plus, ceux qui entrent dans les équipes",
+     "analyse": "si tranché : appliquer la formule écrite dans le verdict si elle améliore aussi les 15 pts ou plus ; si pente_hist est "
+                "appliqué, la revérifier avec les projections corrigées ; le 11/01 sans conclusion, clore"},
+    {"date": "2027-01-04", "verdict": None, "sujet": "Report de minutes après une blessure : second test",
+     "contexte": "chantier fermé le 24/12, rouvert le 30/12 sur données nouvelles : +3,8 pts depuis le 21/12 (95 joueurs, z 3,8), verdict à "
+                 "z 3,56 (398). Appris avant le 21/12 (+2,0 min) : erreur moyenne 7,91 -> 7,88, écart quadratique 10,28 -> 9,91, mais "
+                 "la coupure du 14/12 disait l'inverse",
+     "analyse": "ajouter 2,0 min (figé) aux joueurs sans props non promus de _fresh_absences sur les nuits depuis le 30/12 : si l'erreur "
+                "moyenne ne se dégrade pas et si l'écart quadratique baisse, appliquer à cette passe ; sinon refermer"},
+    {"date": "2027-01-04", "verdict": None, "sujet": "Chance de jouer des fins de banc",
+     "contexte": "verdict presence conclu (z 2,89) mais porté par les nuits depuis le 14/12 : 57 % ont joué pour 46 % prévus (503 cas à "
+                 "moins de 70 %), contre 46 % pour 48 % avant (485). Appris sur toutes les nuits d'avant le 21/12, le réglage n'aide pas "
+                 "(z -0,2) ; appris sur le 14 au 20/12 seul, il aide (z 2,0)",
+     "analyse": "tester sur les nuits depuis le 30/12 le réglage figé 0,354 + 0,52 x taux d'apparition (appris du 14 au 20/12) contre "
+                "0,13 + 0,86 : l'appliquer si l'erreur de probabilité baisse, sinon garder et clore"},
     {"date": "2027-01-04", "verdict": "choix_sans_props", "sujet": "Joueurs sans props retenus dans les équipes",
      "contexte": "passe du lundi 21/12 : -6,7 pts contre leur projection sur toutes les nuits (71 cas, z -3,4) ; du 14 au 19/12, "
                  "après la piste du 14/12, -8,1 pts (9 cas). Recoupe hist25 et le trou des équipes",
@@ -663,6 +735,14 @@ def _label(e):
 
 A_FAIRE = [_label(e) for e in ECHEANCES]  # lu par build_page.py
 # Chantiers fermés, pour ne pas les rouvrir sans nouvelles données :
+# - 30/12, queue basse après DISP_HIST bas 1,4 : 10 % sous le 10e centile depuis le 14/12 (717 joueurs), pour 10 % attendus. Gardé.
+# - 30/12, remplaçants sans props des matchs lents : effet conclu (z 3,01, 85 joueurs, +2,2 min ; z 2,3 en regroupant par match), mais
+#   ajouter les minutes apprises avant le 21/12 (+0,8) dégrade l'erreur moyenne depuis : 7,50 -> 7,56 (z -0,9) ; écart quadratique
+#   9,70 -> 9,63 (z 1,2). Non codé, échéance close.
+# - 30/12, SD_WIDEN_HIST 1,4 -> 1,5 (verdict fourchette, z -2,63) : écarté, dégrade les joueurs à 15 pts ou plus (z -4,3). Voir
+#   « fourchette_petits ».
+# - 30/12, TEAM_SHRINK et LATE_NEWS_OUT (verdict equipes, z -2,99) : 8 forfaits sur 281 joueurs du lendemain choisis depuis le 23/11
+#   (2,8 %, pour 3 % réglés) ; la pente trop faible vient des sans props (0,43 depuis le 14/12), pas des props (0,88). Gardés.
 # - 24/12, report de minutes après une blessure : effet conclu (z 2,61, +1,5 pt et +1,6 min, 338 joueurs), mais la correction
 #   écrite (ajouter des minutes) dégrade l'erreur moyenne hors échantillon : +1,8 min appris avant le 01/12, 7,42 -> 7,74 depuis
 #   (211 joueurs non promus, z -3,3) ; écart quadratique 9,99 -> 9,94 (z 0,5). La moyenne est tirée par quelques grosses

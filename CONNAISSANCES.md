@@ -26,6 +26,11 @@ Registre tenu par la routine du matin et la passe du lundi (voir METHODE.md). Ch
   - Test hors échantillon, joueurs non promus : +1,8 min apprises avant le 01/12 (97), erreur moyenne depuis 7,42 -> 7,74 (211, z -3,3) ; appris avant le 14/12, 7,66 -> 7,81 (124, z -1,3). Écart quadratique à peu près inchangé (9,99 -> 9,94, z 0,5). Même la moitié de l'ajout dégrade l'erreur moyenne.
   - Explication probable : quelques remplaçants explosent, la plupart ne changent pas (médiane -0,7 pt). Report de minutes non codé, échéance close, verdict toujours suivi.
 
+- **Queue basse sans props : la correction du 14/12 tient** (échéance traitée le 30/12, `python src/verdicts.py`) : 10 % sous le 10e centile depuis le 14/12 (717 joueurs, z -0,09). DISP_HIST bas 1,4 gardé, clos.
+- **Remplaçants sans props des matchs lents : ils font mieux que prévu, mais la correction ne passe pas le test** (verdict « lent_banc » conclu, échéance traitée le 30/12, nuits du 21 au 28/12) : +0,49 écart-type et +2,2 min (85 joueurs) contre +0,12 pour les autres (293), z 3,01 ; en regroupant par match, z 2,3. Test hors échantillon : +0,8 min apprise avant le 21/12, erreur moyenne 7,50 -> 7,56 (z -0,9), écart quadratique 9,70 -> 9,63 (z 1,2). Médiane -0,2 pt : l'écart vient de quelques grosses soirées. Non codé, clos.
+- **Fourchette ±1 écart-type trop étroite, à cause des petites projections sans props** (verdict conclu, z -2,63, passe du 30/12) : depuis le 30/11, 67,2 % avec props (2 079, z -0,7), 63,9 % sans (1 374, z -3,3). Depuis le 14/12, sans props : 47,7 % sous 10 pts projetés (329), 66,4 % de 10 à 15 (247), 76,3 % à 15 ou plus (274). SD_WIDEN_HIST 1,5 remettrait l'ensemble à 68,4 % depuis le 21/12, mais dégrade les 15 pts ou plus (score CRPS, z -4,3) : non appliqué. Suivi par « fourchette_petits ».
+- **Équipes proposées, relu le 30/12** (z -2,99, 41 soirs) : -16 pts par soir. Pente réel contre projection au sein d'un niveau d'étoiles depuis le 14/12 : 0,88 avec props, 0,43 sans. TEAM_SHRINK 0,87 gardé. Forfaits du lendemain parmi les choisis depuis le 23/11 : 8 sur 281 (2,8 %), LATE_NEWS_OUT 3 % gardé.
+
 ## Effets appliqués à moitié le 24/11 (échéance du 30/11, 5 nuits du 24 au 29/11, pas de journal le 26)
 
 - **Petit total (ADJ_LOW_TOTAL 0,98)** : sens inversé. Joueurs des matchs à 220 ou moins : +0,11 écart-type contre -0,08 pour les autres (270 joueurs), z = +2,45, juste sous le seuil. Tranché le 02/12 (z +2,91, voir Établi) : retiré le 05/12.
@@ -51,6 +56,14 @@ Registre tenu par la routine du matin et la passe du lundi (voir METHODE.md). Ch
 - **Corrélation entre joueurs d'un même match, relue le 23/12** : coéquipiers 0,00 (18 367 paires), adversaires -0,01 (20 190). Reste écartée.
 
 ## En cours (tendance ou trop tôt)
+
+Passe du 30/12 (nuits du 21 au 28/12, `journal/`), trouvé en fouillant le passé, rien d'établi :
+
+- **Projections sans props trop étalées** (verdict « pente_hist », jugé à partir du 30/12) : pente réel contre projection 0,84 du 24/11 au 13/12 (793 joueurs), 0,62 du 14 au 20/12 (429), 0,51 du 21 au 28/12 (421) ; avec props 1,00, 0,96, 0,90. Sous 8 pts projetés, +4,1 pts et +2,3 min depuis le 14/12 (207) ; à 20 pts ou plus, -2,6 min (87). Hors échantillon : appris avant le 14/12, erreur moyenne 7,55 -> 7,40 (850, z 4,5) ; avant le 21/12, 7,26 -> 7,13 (421, z 2,0), écart quadratique 9,29 -> 9,01 (z 4,6). Recoupe hist25 et choix_sans_props. Le recalage réfuté le 23/11 portait sur tous les joueurs et 5 nuits.
+- **Mélange Sorare pour les seuls joueurs sans props** (verdict « melange_hist », jugé à partir du 30/12) : depuis le 23/12, erreur réduite de 0,27 pt sans props (286, z 3,1), -0,01 avec (514).
+- **Fins de banc plus souvent en jeu depuis le 14/12** (verdict « presence » conclu, z 2,89) : à moins de 70 % de chance, 57 % ont joué pour 46 % prévus (503), contre 46 % pour 48 % du 24/11 au 13/12 (485). Réglage appris sur les nuits d'avant le 21/12 : pas de gain depuis (z -0,2). BENCH_PCT_A et B gardés, second test le 04/01.
+- **Report de minutes, rouvert sur données nouvelles** : +3,8 pts depuis le 21/12 (95 joueurs non promus, z 3,8). Avec +2,0 min apprises avant : erreur moyenne 7,91 -> 7,88, écart quadratique 10,28 -> 9,91. Second test le 04/01.
+- **Joueurs à 4,5 et 5 étoiles** : -0,3 pt sur les nuits nouvelles (14 cas), pas de confirmation à ce stade.
 
 Rejeu des soirs du 23/12 (31 soirs, projections telles qu'elles étaient en soirée, équipes du soir même) :
 
