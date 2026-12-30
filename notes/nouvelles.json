@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-30",
+  "type": "etabli",
+  "titre": "Fins de banc : ils jouent un peu plus que prévu",
+  "texte": "Les joueurs incertains à moins de 70 % ont joué 51 % du temps pour 47 % prévus (1 140 cas, z 2,89). Mais le réglage appris avant le 21/12 n'apporte pas de gain sur les nuits suivantes : rien ne change, second test le 04/01.",
+  "lien": "https://github.com/Tiroflan/sorare-set-nba/blob/main/CONNAISSANCES.md"
+ },
+ {
+  "date": "2026-12-30",
   "type": "note",
   "titre": "Note du lundi (faite le 30/12)",
   "texte": "Aucune correction du modèle : quatre verdicts conclus, aucune action ne passe le test sur les nuits récentes. La trouvaille : les projections des joueurs sans props sont trop étalées, les petites trop basses et les grosses trop hautes. Rien à décider.",
