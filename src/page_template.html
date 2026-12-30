@@ -810,7 +810,7 @@ function lastGames(p) {
         return `<tr><td>${m.day}</td><td class="r">${m.min}</td><td class="r">${starTxt(m)}★</td><td class="r muted">${m.want}</td><td class="r"><b>${n1(m.s)}</b></td>
         <td class="r"><span class="score gap" style="background:${bg};color:${ink}">${sgnGap(m.gap)}${m.gap >= GAP_HUGE ? " ✦" : ""}</span></td></tr>`; }).join("")}</table>
     <div class="src" style="margin-top:6px">Scores bruts, sans bonus de carte.${ms.some(m => m.approx) ? " « ~ » : étoiles de ce soir-là inconnues, celles du soir connu le plus proche." : ""}
-      Rythme palier : écart moyen par joueur qu'il faut à une équipe de ${D.baseCap}★ avec 5 % de bonus de carte (${sgnGap(GAP_TOP)} pour ${D.targets[3]} pts, ${sgnGap(GAP_HUGE)} pour ${D.targets[4]}).</div>`;
+      Rythme palier : écart moyen par joueur qu'il faut à une équipe de ${D.baseCap}★ avec 5 % de bonus de carte (${sgnGap(GAP_TOP)} pour ${D.targets[3]} pts, ${sgnGap(GAP_HUGE)} pour ${D.targets[4]}).<br>Source : API publique Sorare (stats officielles des matchs), barème Sorare appliqué.</div>`;
 }
 
 function openDetail(id) {
@@ -840,6 +840,7 @@ function openDetail(id) {
       <div class="formula">Historique seul : ${n1(p.hist)} pts${p.usesProps
         ? ` · les cotes attendent ${p.exp >= p.hist ? "+" : "−"}${Math.abs(Math.round((p.exp / p.hist - 1) * 100))} % (projection retenue : les cotes)` : ""}</div>
       ${p.upside !== undefined ? `<div class="formula">Grosse soirée : ${Math.round(p.upside * 100)} % de chances de faire ${Math.round(1.4 * p.exp)} pts ou plus (1,4 fois la projection), s'il joue</div>` : ""}</div>
+    ${lastGames(p)}
     ${(() => { const tags = [...p.reasons, ...(isBoom(p) ? ["explosif"] : []), ...(p.pct < 1 ? [`joue ${Math.round(p.pct * 100)} %`] : []),
         ...(p.bonus > 0 ? [`carte +${Math.round(p.bonus * 100)} %`] : [])];
       return tags.length ? `<h3>Ses tags</h3><div class="plist">${tags.map(r =>
@@ -871,10 +872,7 @@ function openDetail(id) {
     <div class="small">${g.spreadHome !== null
       ? `${g.spreadHome > 0 ? g.away : g.home} favori de ${Math.abs(g.spreadHome)} pts, total ${g.total} (${esc(g.book || "")})`
       : "Pas encore de cotes : match supposé serré, total moyen de la ligue"}.
-      Points attendus de ${p.team} : ${n1(teamPts)}${p.usesProps ? "" : `, d'où × ${n2(p.pace)} de rythme`}.</div>
-
-    ${lastGames(p)}
-    <div class="src" style="margin-top:6px">Source : API publique Sorare (stats officielles des matchs), barème Sorare appliqué.</div>`;
+      Points attendus de ${p.team} : ${n1(teamPts)}${p.usesProps ? "" : `, d'où × ${n2(p.pace)} de rythme`}.</div>`;
   document.getElementById("sheet").classList.add("open");
   document.getElementById("close").onclick = closeDetail;
 }
